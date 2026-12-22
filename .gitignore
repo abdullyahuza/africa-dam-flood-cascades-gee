@@ -19,6 +19,9 @@ venv/
 .vscode/
 .idea/
 
+# Manuscript & submission documents (kept local while under review)
+docs/
+
 # Large raw archives, extracted vectors, GeoTIFF rasters & generated Word documents
 data/raw/*.zip
 data/extracted/
