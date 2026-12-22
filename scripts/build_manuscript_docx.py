@@ -286,29 +286,29 @@ def parse_markdown_to_ooxml(md_text: str) -> tuple[str, list[tuple[str, Path]]]:
             i += 1
             continue
 
-        # Headings
+        # Headings (classic black Elsevier manuscript style)
         if stripped.startswith("# "):
             title = stripped[2:].strip()
-            blocks.append(p_xml(inline_runs_xml(title, base_sz=30, force_bold=True, color="102A43"), align="center", before=60, after=180, line=300, keep_next=True))
+            blocks.append(p_xml(inline_runs_xml(title, base_sz=28, force_bold=True, color="000000"), align="center", before=60, after=180, line=320, keep_next=True))
             i += 1
             continue
 
         if stripped.startswith("## "):
             h2 = stripped[3:].strip()
             in_refs = (h2.lower() == "references")
-            blocks.append(p_xml(inline_runs_xml(h2, base_sz=25, force_bold=True, color="102A43"), align="left", before=240, after=100, line=276, keep_next=True))
+            blocks.append(p_xml(inline_runs_xml(h2, base_sz=24, force_bold=True, color="000000"), align="left", before=240, after=100, line=340, keep_next=True))
             i += 1
             continue
 
         if stripped.startswith("### "):
             h3 = stripped[4:].strip()
-            blocks.append(p_xml(inline_runs_xml(h3, base_sz=23, force_bold=True, color="1E3A5F"), align="left", before=180, after=80, line=276, keep_next=True))
+            blocks.append(p_xml(inline_runs_xml(h3, base_sz=24, force_bold=True, force_italic=True, color="000000"), align="left", before=180, after=80, line=340, keep_next=True))
             i += 1
             continue
 
         if stripped.startswith("#### "):
             h4 = stripped[5:].strip()
-            blocks.append(p_xml(inline_runs_xml(h4, base_sz=22, force_bold=True, force_italic=True, color="222222"), align="left", before=140, after=60, line=276, keep_next=True))
+            blocks.append(p_xml(inline_runs_xml(h4, base_sz=24, force_italic=True, color="000000"), align="left", before=140, after=60, line=340, keep_next=True))
             i += 1
             continue
 
@@ -380,13 +380,20 @@ def parse_markdown_to_ooxml(md_text: str) -> tuple[str, list[tuple[str, Path]]]:
             i += 1
             continue
 
-        # Italic note or caption paragraph
-        if stripped.startswith("*") and stripped.endswith("*") and not stripped.startswith("**"):
-            blocks.append(p_xml(inline_runs_xml(stripped[1:-1], base_sz=19, force_italic=True, color="333333"), align="both", before=40, after=140, line=240))
+        # Top-placed table caption (*Table N. ...*) kept attached to following table
+        if stripped.startswith("*Table ") and stripped.endswith("*"):
+            cap = stripped[1:-1]
+            blocks.append(p_xml(inline_runs_xml(cap, base_sz=21, force_italic=True, color="000000"), align="left", before=180, after=60, line=280, keep_next=True))
             i += 1
             continue
 
-        # Standard paragraph (join consecutive wrapped text lines)
+        # Italic note or caption paragraph
+        if stripped.startswith("*") and stripped.endswith("*") and not stripped.startswith("**"):
+            blocks.append(p_xml(inline_runs_xml(stripped[1:-1], base_sz=20, force_italic=True, color="222222"), align="both", before=40, after=140, line=280))
+            i += 1
+            continue
+
+        # Standard paragraph (classic 12 pt Times New Roman, 1.5 spacing for Elsevier review)
         para_lines = [stripped]
         i += 1
         while i < n:
@@ -397,11 +404,10 @@ def parse_markdown_to_ooxml(md_text: str) -> tuple[str, list[tuple[str, Path]]]:
             i += 1
         para_text = " ".join(para_lines)
         align = "center" if (
-            para_text.startswith("**Target Journal:")
-            or para_text.startswith("**Abdulrazak Yahuza")
+            para_text.startswith("**Abdulrazak Yahuza")
             or para_text.startswith("*Department of Computer Science")
         ) else "both"
-        blocks.append(p_xml(inline_runs_xml(para_text, base_sz=22), align=align, before=0, after=120, line=276))
+        blocks.append(p_xml(inline_runs_xml(para_text, base_sz=24), align=align, before=0, after=120, line=340))
 
     return "".join(blocks), media
 

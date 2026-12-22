@@ -1,7 +1,7 @@
 # Highlights
 
-- Open-source 6-stage GEE and zero-dependency Python dam-cascade flood framework.
-- O(1) pixelwise routing and single-pass reduction cut GEE export times >100×.
-- Multi-sensor fusion boosts Maiduguri urban flood F1 18× over SAR-only mapping.
+- Open six-stage GEE and zero-dependency Python pipeline for dam-failure floods.
+- Pixelwise valley routing and single-pass reduction resolve GEE export timeouts.
+- Optical-SAR fusion lifts Maiduguri urban flood F1 from 0.033 to 0.585.
 - SAR-only footprints underestimate Maiduguri building exposure by 38.9×.
-- Two Ngadda sub-basins concentrate 87.4% of Maiduguri's exposed population.
+- Two Ngadda sub-basins hold 87.4% of Maiduguri's exposed population.
