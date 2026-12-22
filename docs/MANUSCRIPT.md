@@ -1,9 +1,10 @@
 # A Cloud-Native Multi-Sensor Computing Framework for Extreme-Rainfall and Dam-Failure Cascading Urban Flood Hazards in Semi-Arid Africa
 
-**Abdulrazak Yahuza***
+**Abdulrazak Yahuza<sup>1,*</sup>, Francis Eneojo Odubi<sup>1</sup>, Fahad Zayyad Rafindadi<sup>1</sup>, Ismail Muhammed Auwal<sup>2</sup>**
 
-*Department of Computer Science, Kaduna Polytechnic, Kaduna, Nigeria*  
-*Corresponding author. E-mail: yahuzaabdulrazak@gmail.com | ORCID: [Insert ORCID iD]
+<sup>1</sup>*Department of Computer Science, Federal University of Technology and Vocational Studies, Kaduna (formerly Kaduna Polytechnic), Kaduna, Nigeria*  
+<sup>2</sup>*Department of Information Technology, Bayero University Kano, Kano, Nigeria*  
+<sup>*</sup>*Corresponding author. E-mail: yahuza.abdulrazak@kadunapolytechnic.edu.ng (A. Yahuza); francisodubi@kadunapolytechnic.edu.ng (F. E. Odubi); zfrafindadi@kadunapolytechnic.edu.ng (F. Z. Rafindadi); iamuhammad.it@buk.edu.ng (I. M. Auwal)*
 
 ---
 
@@ -169,7 +170,7 @@ We developed, optimized, and independently validated an open-source, six-stage G
 ## Computer Code Availability
 
 - Name of code: `africa-dam-flood-cascades-gee`
-- Developer and contact: Abdulrazak Yahuza, Department of Computer Science, Kaduna Polytechnic, Kaduna, Nigeria (`yahuzaabdulrazak@gmail.com`)
+- Developers and contact: Abdulrazak Yahuza (`yahuza.abdulrazak@kadunapolytechnic.edu.ng`), Francis Eneojo Odubi, Fahad Zayyad Rafindadi, and Ismail Muhammed Auwal — Federal University of Technology and Vocational Studies, Kaduna (formerly Kaduna Polytechnic) and Bayero University Kano, Nigeria
 - Year first available: 2026
 - Hardware/software requirements: Standard desktop with internet access; Google Earth Engine browser Code Editor (`gee/africa_dam_flood_cascades_pipeline.js`) and Python 3.10+ (standard library + Linux `libtiff`/`librsvg`/`libcairo`, zero `pip` packages)
 - Program language & size: JavaScript and Python 3; 4,092 lines (~200 KB: 1,128 lines GEE + 2,964 lines Python)
@@ -177,7 +178,7 @@ We developed, optimized, and independently validated an open-source, six-stage G
 
 ## Data Availability, Authorship, and Competing Interests
 
-All satellite, terrain, hydrological, and exposure datasets are publicly hosted in the GEE Data Catalog; validation vectors are available from Copernicus EMS (`EMSR753`, `EMSR696`) and UNOSAT/HDX (`FL20230912LBY`, `FL20240902NGA`). Exported CSV summaries and audit reports are archived in the GitHub repository. **CRediT:** Abdulrazak Yahuza performed conceptualization, methodology, software, validation, formal analysis, visualization, and writing. **Competing interests:** The author declares no competing financial or personal interests.
+All satellite, terrain, hydrological, and exposure datasets are publicly hosted in the GEE Data Catalog; validation vectors are available from Copernicus EMS (`EMSR753`, `EMSR696`) and UNOSAT/HDX (`FL20230912LBY`, `FL20240902NGA`). Exported CSV summaries and audit reports are archived in the GitHub repository. **CRediT authorship contribution statement:** **Abdulrazak Yahuza:** Conceptualization, Methodology, Software, Formal analysis, Visualization, Writing – original draft. **Francis Eneojo Odubi:** Methodology, Validation, Data curation, Writing – review & editing. **Fahad Zayyad Rafindadi:** Validation, Investigation, Formal analysis, Writing – review & editing. **Ismail Muhammed Auwal:** Supervision, Methodology, Validation, Writing – review & editing. **Competing interests:** The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.
 
 ---
 

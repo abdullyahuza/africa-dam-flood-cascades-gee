@@ -118,7 +118,7 @@ def inline_runs_xml(
 ) -> str:
     """Parse **bold**, *italic*, `code`, <sub>...</sub>, <sup>...</sup> into OOXML runs."""
     text = text.replace(r"\*", "*")
-    token_re = re.compile(r"(<sub>[^<]+</sub>|<sup>[^<]+</sup>|\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)")
+    token_re = re.compile(r"(<sub>[^<]+</sub>|<sup>[^<]+</sup>|\*\*(?:(?!\*\*).)+\*\*|\*[^*]+\*|`[^`]+`)")
     parts = token_re.split(text)
     out = []
     for part in parts:
@@ -138,11 +138,20 @@ def inline_runs_xml(
             vert = "superscript"
             content = part[5:-6]
         elif part.startswith("**") and part.endswith("**") and len(part) > 4:
+            # Handle nested <sup>/<sub> inside bold spans cleanly
+            inner = part[2:-2]
+            if "<sup>" in inner or "<sub>" in inner:
+                out.append(inline_runs_xml(inner, base_sz=base_sz, force_italic=italic, force_bold=True, color=color))
+                continue
             bold = True
-            content = part[2:-2].strip("`")
+            content = inner.strip("`")
         elif part.startswith("*") and part.endswith("*") and len(part) > 2:
+            inner = part[1:-1]
+            if "<sup>" in inner or "<sub>" in inner:
+                out.append(inline_runs_xml(inner, base_sz=base_sz, force_italic=True, force_bold=bold, color=color))
+                continue
             italic = True
-            content = part[1:-1].strip("`")
+            content = inner.strip("`")
         elif part.startswith("`") and part.endswith("`") and len(part) > 2:
             font = "Consolas"
             sz = max(base_sz - 2, 16)
@@ -376,22 +385,25 @@ def parse_markdown_to_ooxml(md_text: str) -> tuple[str, list[tuple[str, Path]]]:
             i += 1
             continue
 
-        # Standard paragraph
+        # Standard paragraph (preserve manual two-space line breaks as separate lines in author/address blocks)
         para_lines = [stripped]
         i += 1
+        is_meta_block = stripped.startswith(("<sup>", "**Abdulrazak", "December ", "The Editors", "Sincerely,", "Abdulrazak Yahuza", "Co-authors:"))
         while i < n:
             nxt = lines[i].strip()
             if not nxt or nxt.startswith(("#", "|", "![", "- ", "* ", "---", "[[EQ", "*Table ")):
+                break
+            if is_meta_block or lines[i - 1].endswith("  "):
                 break
             para_lines.append(nxt)
             i += 1
         para_text = " ".join(para_lines)
         align = "center" if (
             para_text.startswith("**Abdulrazak Yahuza")
-            or para_text.startswith("*Department of Computer Science")
-            or para_text.startswith("*Corresponding author")
+            or para_text.startswith("<sup>")
         ) else "both"
-        blocks.append(p_xml(inline_runs_xml(para_text, base_sz=22), align=align, before=0, after=90, line=264))
+        after_sp = 35 if (para_text.startswith("<sup>") or is_meta_block) else 90
+        blocks.append(p_xml(inline_runs_xml(para_text, base_sz=22), align=align, before=0, after=after_sp, line=264))
 
     return "".join(blocks), media
 
