@@ -1,18 +1,21 @@
 #!/usr/bin/env python3
 """
-Zero-dependency OpenXML (.docx) Academic Manuscript Builder.
+Zero-dependency OpenXML (.docx) Academic Manuscript Builder for
+Computers & Geosciences (Elsevier).
 
-Compiles docs/MANUSCRIPT.md + embedded high-DPI PNG figures from figures/
-into a publication-ready Word document with:
-  - Classic academic typography (Times New Roman 11 pt, 1.15 spacing, justified)
-  - True LaTeX-style booktabs tables (heavy top/bottom rules, mid header rule,
-    no vertical borders, repeating headers, cantSplit)
-  - Properly scaled DrawingML embedded PNG figures with italic captions
-  - Clean Unicode rendering of inline math & symbols
-  - Running header and automatic page numbering
+Features:
+  - Native Office Math (OMML <m:oMathPara>) equations with true fractions,
+    subscripts, and Greek symbols (100% native in MS Word & LibreOffice)
+  - Real Word subscript/superscript runs (<sub>, <sup>)
+  - Classic black-and-white 11 pt Times New Roman, 1.15 spacing, compact layout
+  - Continuous line numbering for peer review
+  - Classic academic booktabs tables with top-placed captions
+  - Scaled DrawingML embedded 300-DPI PNG figures with italic captions
 
-Output:
-  docs/Africa_Dam_Flood_Cascades_Manuscript.docx
+Outputs:
+  - docs/Africa_Dam_Flood_Cascades_Manuscript_CAGEO.docx
+  - docs/Highlights_CAGEO.docx
+  - docs/Cover_Letter_CAGEO.docx
 """
 
 from __future__ import annotations
@@ -33,85 +36,89 @@ COVER_MD = ROOT / "docs" / "COVER_LETTER_CAGEO.md"
 COVER_DOCX = ROOT / "docs" / "Cover_Letter_CAGEO.docx"
 
 EMU_PER_INCH = 914400
-MAX_IMG_WIDTH_IN = 6.35
-MAX_IMG_HEIGHT_IN = 7.6
+MAX_IMG_WIDTH_IN = 5.45
+MAX_IMG_HEIGHT_IN = 4.05
+
+OMML_NS = 'xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math"'
 
 
 def png_dimensions(path: Path) -> tuple[int, int]:
     hdr = path.read_bytes()[:24]
     if hdr[:8] != b"\x89PNG\r\n\x1a\n":
         raise ValueError(f"Not a PNG file: {path}")
-    w, h = struct.unpack(">II", hdr[16:24])
-    return w, h
+    return struct.unpack(">II", hdr[16:24])
 
 
-def clean_math(text: str) -> str:
-    """Convert simple inline LaTeX math snippets to crisp academic Unicode."""
-    repls = [
-        (r"\text{MNDWI}_{\text{post}}", "MNDWI_post"),
-        (r"\text{MNDWI}", "MNDWI"),
-        (r"\text{NDVI}", "NDVI"),
-        (r"\text{BSI}", "BSI"),
-        (r"\text{NDTI}", "NDTI"),
-        (r"\text{TWI}", "TWI"),
-        (r"\text{SPI}", "SPI"),
-        (r"\text{HAND}", "HAND"),
-        (r"\text{VV}_{\text{post}}", "VV_post"),
-        (r"\text{VV}_{\text{pre}}", "VV_pre"),
-        (r"\text{VH}_{\text{post}}", "VH_post"),
-        (r"\text{VH}_{\text{pre}}", "VH_pre"),
-        (r"\text{VV}", "VV"),
-        (r"\text{VH}", "VH"),
-        (r"\text{ dB}", " dB"),
-        (r"\text{ km}", " km"),
-        (r"\text{ m}", " m"),
-        (r"\text{dam\_corridor}", "dam_corridor"),
-        (r"\text{dam}", "dam"),
-        (r"\text{decay}", "decay"),
-        (r"\text{urban}", "urban"),
-        (r"\sigma_{\text{VV}}", "σ_VV"),
-        (r"\sigma_{\text{VH}}", "σ_VH"),
-        (r"\sigma^0", "σ⁰"),
-        (r"\Delta", "Δ"),
-        (r"\kappa", "κ"),
-        (r"\beta", "β"),
-        (r"\le", "≤"),
-        (r"\ge", "≥"),
-        (r"\times", "×"),
-        (r"\cdot", "·"),
-        (r"\in", "∈"),
-        (r"^\circ", "°"),
-        (r"\mathbf{1}", "1"),
-        (r"\left(", "("),
-        (r"\right)", ")"),
-        (r"\!", ""),
-        (r"\;", " "),
-        (r"\ln", "ln"),
-        (r"\tan", "tan"),
-        (r"\exp", "exp"),
-        (r"\max", "max"),
-        (r"_{", "_"),
-        (r"}", ""),
-        (r"{", ""),
-    ]
+# ---------------------------------------------------------------------------
+# Native Word OMML Equation Helpers (renders natively in MS Word / LibreOffice)
+# ---------------------------------------------------------------------------
 
-    def _sub(m: re.Match[str]) -> str:
-        inner = m.group(1)
-        # Convert \frac{a}{b} roughly before stripping braces
-        inner = re.sub(r"\\frac\{([^{}]+)\}\{([^{}]+)\}", r"(\1) / (\2)", inner)
-        for old, new in repls:
-            inner = inner.replace(old, new)
-        return inner.strip()
-
-    text = re.sub(r"\$\$(.+?)\$\$", _sub, text)
-    text = re.sub(r"\$([^$]+?)\$", _sub, text)
-    return text
+def _mr(txt: str, italic: bool = True) -> str:
+    sty = "" if italic else '<m:rPr><m:sty m:val="p"/></m:rPr>'
+    return f'<m:r>{sty}<w:rPr><w:rFonts w:ascii="Cambria Math" w:hAnsi="Cambria Math"/><w:sz w:val="22"/></w:rPr><m:t xml:space="preserve">{escape(txt)}</m:t></m:r>'
 
 
-def inline_runs_xml(text: str, base_sz: int = 22, force_italic: bool = False, force_bold: bool = False, color: str | None = None) -> str:
-    """Parse **bold**, *italic*, `code` into OOXML <w:r> elements."""
-    text = clean_math(text)
-    token_re = re.compile(r"(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)")
+def _msub(base: str, sub: str, base_it: bool = True, sub_it: bool = False) -> str:
+    return f"<m:sSub><m:e>{_mr(base, base_it)}</m:e><m:sub>{_mr(sub, sub_it)}</m:sub></m:sSub>"
+
+
+def _mfrac(num_xml: str, den_xml: str) -> str:
+    return f"<m:f><m:num>{num_xml}</m:num><m:den>{den_xml}</m:den></m:f>"
+
+
+def _mdelim(inner_xml: str, beg: str = "(", end: str = ")") -> str:
+    return f'<m:d><m:dPr><m:begChr m:val="{escape(beg)}"/><m:endChr m:val="{escape(end)}"/></m:dPr><m:e>{inner_xml}</m:e></m:d>'
+
+
+def build_omml_eq_para(eq_inner: str, eq_num: str) -> str:
+    """Centered native Word OMML equation with right-aligned equation number."""
+    return (
+        "<w:p>"
+        '<w:pPr><w:spacing w:before="80" w:after="100" w:line="260" w:lineRule="auto"/>'
+        '<w:jc w:val="center"/></w:pPr>'
+        f"<m:oMathPara {OMML_NS}><m:oMath>{eq_inner}</m:oMath></m:oMathPara>"
+        f'<w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="22"/></w:rPr>'
+        f'<w:t xml:space="preserve">      ({eq_num})</w:t></w:r>'
+        "</w:p>"
+    )
+
+
+def get_display_equation(tag: str) -> str:
+    if tag == "[[EQ1]]":
+        # f_dam = I(z <= z_dam + 5) * [exp(-d_min / L_decay) / (1 + HAND / 8)]
+        lhs = _msub("f", "dam", True, False) + _mr(" = ", False)
+        gate = _mr("I", True) + _mdelim(_mr("z", True) + _mr(" ≤ ", False) + _msub("z", "dam", True, False) + _mr(" + 5", False)) + _mr(" · ", False)
+        num = _mr("exp", False) + _mdelim(_mr("−", False) + _msub("d", "min", True, False) + _mr(" / ", False) + _msub("L", "decay", True, False))
+        den = _mr("1 + HAND / 8", False)
+        return build_omml_eq_para(lhs + gate + _mfrac(num, den), "1")
+
+    if tag == "[[EQ2]]":
+        # Z_urban = max( |VV_post - VV_pre| / max(sigma_VV, 0.75), |VH_post - VH_pre| / max(sigma_VH, 0.75) )
+        lhs = _msub("Z", "urban", True, False) + _mr(" = max", False)
+        num1 = _mdelim(_msub("VV", "post", False, False) + _mr(" − ", False) + _msub("VV", "pre", False, False), "|", "|")
+        den1 = _mr("max", False) + _mdelim(_msub("σ", "VV", True, False) + _mr(", 0.75", False))
+        num2 = _mdelim(_msub("VH", "post", False, False) + _mr(" − ", False) + _msub("VH", "pre", False, False), "|", "|")
+        den2 = _mr("max", False) + _mdelim(_msub("σ", "VH", True, False) + _mr(", 0.75", False))
+        rhs = _mdelim(_mfrac(num1, den1) + _mr(" ,  ", False) + _mfrac(num2, den2))
+        return build_omml_eq_para(lhs + rhs, "2")
+
+    raise ValueError(f"Unknown equation tag: {tag}")
+
+
+# ---------------------------------------------------------------------------
+# Inline Markdown + Subscript/Superscript Parser
+# ---------------------------------------------------------------------------
+
+def inline_runs_xml(
+    text: str,
+    base_sz: int = 22,
+    force_italic: bool = False,
+    force_bold: bool = False,
+    color: str | None = None,
+) -> str:
+    """Parse **bold**, *italic*, `code`, <sub>...</sub>, <sup>...</sup> into OOXML runs."""
+    text = text.replace(r"\*", "*")
+    token_re = re.compile(r"(<sub>[^<]+</sub>|<sup>[^<]+</sup>|\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)")
     parts = token_re.split(text)
     out = []
     for part in parts:
@@ -119,15 +126,23 @@ def inline_runs_xml(text: str, base_sz: int = 22, force_italic: bool = False, fo
             continue
         bold = force_bold
         italic = force_italic
+        vert = None
         font = "Times New Roman"
         sz = base_sz
         content = part
-        if part.startswith("**") and part.endswith("**") and len(part) > 4:
+
+        if part.startswith("<sub>") and part.endswith("</sub>"):
+            vert = "subscript"
+            content = part[5:-6]
+        elif part.startswith("<sup>") and part.endswith("</sup>"):
+            vert = "superscript"
+            content = part[5:-6]
+        elif part.startswith("**") and part.endswith("**") and len(part) > 4:
             bold = True
-            content = part[2:-2]
+            content = part[2:-2].strip("`")
         elif part.startswith("*") and part.endswith("*") and len(part) > 2:
             italic = True
-            content = part[1:-1]
+            content = part[1:-1].strip("`")
         elif part.startswith("`") and part.endswith("`") and len(part) > 2:
             font = "Consolas"
             sz = max(base_sz - 2, 16)
@@ -139,6 +154,8 @@ def inline_runs_xml(text: str, base_sz: int = 22, force_italic: bool = False, fo
             rpr.append("<w:b/>")
         if italic:
             rpr.append("<w:i/>")
+        if vert:
+            rpr.append(f'<w:vertAlign w:val="{vert}"/>')
         if color:
             rpr.append(f'<w:color w:val="{color}"/>')
         out.append(
@@ -151,8 +168,8 @@ def p_xml(
     runs: str,
     align: str = "both",
     before: int = 0,
-    after: int = 120,
-    line: int = 276,
+    after: int = 90,
+    line: int = 264,
     keep_next: bool = False,
     left_indent: int = 0,
     hanging: int = 0,
@@ -168,14 +185,13 @@ def p_xml(
 
 
 def build_booktabs_table(headers: list[str], alignments: list[str], rows: list[list[str]]) -> str:
-    """Create a classic academic booktabs OOXML table (top/mid/bottom rules, no vertical lines)."""
     ncols = len(headers)
-    # Page text width = 9360 dxa (6.5 in)
-    total_w = 9360
-    # Weight column widths gently by max content length
-    col_lens = [max(len(h), *(len(r[i]) if i < len(r) else 1 for r in rows), 5) for i, h in enumerate(headers)]
-    # Cap extreme differences
-    col_lens = [min(max(c, 6), 34) for c in col_lens]
+    total_w = 9792  # 6.8 in (0.85 in L/R margins)
+    col_lens = [
+        max(len(re.sub(r"<[^>]+>", "", h)), *(len(re.sub(r"<[^>]+>", "", r[i])) if i < len(r) else 1 for r in rows), 5)
+        for i, h in enumerate(headers)
+    ]
+    col_lens = [min(max(c, 5), 32) for c in col_lens]
     s_len = sum(col_lens)
     col_ws = [int(total_w * c / s_len) for c in col_lens]
     col_ws[-1] += total_w - sum(col_ws)
@@ -195,8 +211,8 @@ def build_booktabs_table(headers: list[str], alignments: list[str], rows: list[l
         '<w:jc w:val="center"/>'
         f"{tbl_borders}"
         '<w:tblCellMar>'
-        '<w:top w:w="65" w:type="dxa"/><w:bottom w:w="65" w:type="dxa"/>'
-        '<w:left w:w="85" w:type="dxa"/><w:right w:w="85" w:type="dxa"/>'
+        '<w:top w:w="45" w:type="dxa"/><w:bottom w:w="45" w:type="dxa"/>'
+        '<w:left w:w="70" w:type="dxa"/><w:right w:w="70" w:type="dxa"/>'
         "</w:tblCellMar>"
         "</w:tblPr>"
     )
@@ -211,28 +227,19 @@ def build_booktabs_table(headers: list[str], alignments: list[str], rows: list[l
             borders = ""
             shd = ""
             if is_header:
-                borders = (
-                    "<w:tcBorders>"
-                    '<w:bottom w:val="single" w:sz="6" w:space="0" w:color="222222"/>'
-                    "</w:tcBorders>"
-                )
-                shd = '<w:shd w:val="clear" w:color="auto" w:fill="F2F4F7"/>'
+                borders = '<w:tcBorders><w:bottom w:val="single" w:sz="6" w:space="0" w:color="222222"/></w:tcBorders>'
+                shd = '<w:shd w:val="clear" w:color="auto" w:fill="F3F4F6"/>'
             elif not is_last:
-                borders = (
-                    "<w:tcBorders>"
-                    '<w:bottom w:val="single" w:sz="2" w:space="0" w:color="E5E8EC"/>'
-                    "</w:tcBorders>"
-                )
+                borders = '<w:tcBorders><w:bottom w:val="single" w:sz="2" w:space="0" w:color="E5E7EB"/></w:tcBorders>'
             tc_pr = f'<w:tcPr><w:tcW w:w="{col_ws[i]}" w:type="dxa"/>{borders}{shd}<w:vAlign w:val="center"/></w:tcPr>'
-            runs = inline_runs_xml(txt, base_sz=18, force_bold=is_header)
-            para = p_xml(runs, align=jc, before=20, after=20, line=230)
+            runs = inline_runs_xml(txt, base_sz=17, force_bold=is_header)
+            para = p_xml(runs, align=jc, before=15, after=15, line=215)
             tcs.append(f"<w:tc>{tc_pr}{para}</w:tc>")
         return f"<w:tr>{tr_pr}{''.join(tcs)}</w:tr>"
 
     tr_list = [make_row(headers, True, False)]
     for idx, r in enumerate(rows):
         tr_list.append(make_row(r, False, idx == len(rows) - 1))
-
     return f"<w:tbl>{tbl_pr}<w:tblGrid>{grid}</w:tblGrid>{''.join(tr_list)}</w:tbl>"
 
 
@@ -279,36 +286,32 @@ def parse_markdown_to_ooxml(md_text: str) -> tuple[str, list[tuple[str, Path]]]:
     n = len(lines)
 
     while i < n:
-        line = lines[i].rstrip()
-        stripped = line.strip()
-
+        stripped = lines[i].strip()
         if not stripped or stripped == "---":
+            i += 1
+            continue
+
+        # Native OMML display equations
+        if stripped in ("[[EQ1]]", "[[EQ2]]"):
+            blocks.append(get_display_equation(stripped))
             i += 1
             continue
 
         # Headings (classic black Elsevier manuscript style)
         if stripped.startswith("# "):
-            title = stripped[2:].strip()
-            blocks.append(p_xml(inline_runs_xml(title, base_sz=28, force_bold=True, color="000000"), align="center", before=60, after=180, line=320, keep_next=True))
+            blocks.append(p_xml(inline_runs_xml(stripped[2:].strip(), base_sz=26, force_bold=True, color="000000"), align="center", before=40, after=120, line=280, keep_next=True))
             i += 1
             continue
 
         if stripped.startswith("## "):
             h2 = stripped[3:].strip()
             in_refs = (h2.lower() == "references")
-            blocks.append(p_xml(inline_runs_xml(h2, base_sz=24, force_bold=True, color="000000"), align="left", before=240, after=100, line=340, keep_next=True))
+            blocks.append(p_xml(inline_runs_xml(h2, base_sz=23, force_bold=True, color="000000"), align="left", before=180, after=70, line=264, keep_next=True))
             i += 1
             continue
 
         if stripped.startswith("### "):
-            h3 = stripped[4:].strip()
-            blocks.append(p_xml(inline_runs_xml(h3, base_sz=24, force_bold=True, force_italic=True, color="000000"), align="left", before=180, after=80, line=340, keep_next=True))
-            i += 1
-            continue
-
-        if stripped.startswith("#### "):
-            h4 = stripped[5:].strip()
-            blocks.append(p_xml(inline_runs_xml(h4, base_sz=24, force_italic=True, color="000000"), align="left", before=140, after=60, line=340, keep_next=True))
+            blocks.append(p_xml(inline_runs_xml(stripped[4:].strip(), base_sz=22, force_bold=True, force_italic=True, color="000000"), align="left", before=140, after=55, line=264, keep_next=True))
             i += 1
             continue
 
@@ -329,8 +332,14 @@ def parse_markdown_to_ooxml(md_text: str) -> tuple[str, list[tuple[str, Path]]]:
                     h_in = MAX_IMG_HEIGHT_IN
                     w_in = h_in / aspect
                 cx, cy = int(w_in * EMU_PER_INCH), int(h_in * EMU_PER_INCH)
-                blocks.append(p_xml(drawing_xml(rid, 100 + img_counter, cx, cy, img_path.name), align="center", before=160, after=60, line=240, keep_next=True))
-                blocks.append(p_xml(inline_runs_xml(cap, base_sz=19, force_italic=True, color="333333"), align="both", before=20, after=180, line=240))
+                blocks.append(p_xml(drawing_xml(rid, 100 + img_counter, cx, cy, img_path.name), align="center", before=100, after=40, line=240, keep_next=True))
+                blocks.append(p_xml(inline_runs_xml(cap, base_sz=18, force_italic=True, color="222222"), align="both", before=10, after=120, line=230))
+            i += 1
+            continue
+
+        # Top-placed table caption (*Table N. ...*)
+        if stripped.startswith("*Table ") and stripped.endswith("*"):
+            blocks.append(p_xml(inline_runs_xml(stripped[1:-1], base_sz=19, force_italic=True, color="000000"), align="left", before=130, after=45, line=235, keep_next=True))
             i += 1
             continue
 
@@ -338,67 +347,41 @@ def parse_markdown_to_ooxml(md_text: str) -> tuple[str, list[tuple[str, Path]]]:
         if stripped.startswith("|") and i + 1 < n and re.match(r"^\|[\s:|-]+\|$", lines[i + 1].strip()):
             headers = [c.strip() for c in stripped.strip("|").split("|")]
             sep_cells = [c.strip() for c in lines[i + 1].strip().strip("|").split("|")]
-            aligns = []
-            for sc in sep_cells:
-                if sc.startswith(":") and sc.endswith(":"):
-                    aligns.append("center")
-                elif sc.endswith(":"):
-                    aligns.append("right")
-                else:
-                    aligns.append("left")
+            aligns = ["center" if sc.startswith(":") and sc.endswith(":") else ("right" if sc.endswith(":") else "left") for sc in sep_cells]
             i += 2
             rows = []
             while i < n and lines[i].strip().startswith("|"):
                 rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
                 i += 1
             blocks.append(build_booktabs_table(headers, aligns, rows))
-            # Check if next non-empty line is a table caption (*Table N. ...*)
+            # Add gentle spacing paragraph after table unless a note immediately follows
             if i < n and not lines[i].strip():
                 i += 1
-            if i < n and lines[i].strip().startswith("*Table "):
-                cap = lines[i].strip().strip("*")
-                blocks.append(p_xml(inline_runs_xml(cap, base_sz=19, force_italic=True, color="333333"), align="both", before=70, after=180, line=240))
+            if i < n and lines[i].strip().startswith("*Note:"):
+                note = lines[i].strip().lstrip("*")
+                blocks.append(p_xml(inline_runs_xml(note, base_sz=17, force_italic=True, color="333333"), align="both", before=35, after=110, line=220))
                 i += 1
-            continue
-
-        # Display equation block ($$ ... $$)
-        if stripped.startswith("$$") and stripped.endswith("$$"):
-            eq_txt = clean_math(stripped)
-            blocks.append(p_xml(inline_runs_xml(eq_txt, base_sz=21, force_italic=True), align="center", before=80, after=100, line=260))
-            i += 1
-            continue
-
-        # Bullet or numbered list item
-        m_bul = re.match(r"^(\-|\*|\d+\.)\s+(.*)$", stripped)
-        if m_bul:
-            marker, content = m_bul.group(1), m_bul.group(2)
-            if in_refs:
-                blocks.append(p_xml(inline_runs_xml(content, base_sz=20), align="both", before=20, after=80, line=250, left_indent=420, hanging=420))
             else:
-                prefix = "•  " if marker in ("-", "*") else f"{marker}  "
-                blocks.append(p_xml(inline_runs_xml(prefix + content, base_sz=22), align="both", before=20, after=80, line=276, left_indent=420, hanging=240))
+                blocks.append(p_xml("", align="left", before=0, after=60, line=120))
+            continue
+
+        # Bullet / Reference item
+        m_bul = re.match(r"^(\-|\*)\s+(.*)$", stripped)
+        if m_bul:
+            content = m_bul.group(2)
+            if in_refs:
+                blocks.append(p_xml(inline_runs_xml(content, base_sz=18), align="both", before=10, after=45, line=225, left_indent=360, hanging=360))
+            else:
+                blocks.append(p_xml(inline_runs_xml("•  " + content, base_sz=21), align="both", before=15, after=50, line=252, left_indent=360, hanging=200))
             i += 1
             continue
 
-        # Top-placed table caption (*Table N. ...*) kept attached to following table
-        if stripped.startswith("*Table ") and stripped.endswith("*"):
-            cap = stripped[1:-1]
-            blocks.append(p_xml(inline_runs_xml(cap, base_sz=21, force_italic=True, color="000000"), align="left", before=180, after=60, line=280, keep_next=True))
-            i += 1
-            continue
-
-        # Italic note or caption paragraph
-        if stripped.startswith("*") and stripped.endswith("*") and not stripped.startswith("**"):
-            blocks.append(p_xml(inline_runs_xml(stripped[1:-1], base_sz=20, force_italic=True, color="222222"), align="both", before=40, after=140, line=280))
-            i += 1
-            continue
-
-        # Standard paragraph (classic 12 pt Times New Roman, 1.5 spacing for Elsevier review)
+        # Standard paragraph
         para_lines = [stripped]
         i += 1
         while i < n:
             nxt = lines[i].strip()
-            if not nxt or nxt.startswith(("#", "|", "![", "- ", "* ", "---", "$$")) or re.match(r"^\d+\.\s+", nxt):
+            if not nxt or nxt.startswith(("#", "|", "![", "- ", "* ", "---", "[[EQ", "*Table ")):
                 break
             para_lines.append(nxt)
             i += 1
@@ -406,8 +389,9 @@ def parse_markdown_to_ooxml(md_text: str) -> tuple[str, list[tuple[str, Path]]]:
         align = "center" if (
             para_text.startswith("**Abdulrazak Yahuza")
             or para_text.startswith("*Department of Computer Science")
+            or para_text.startswith("*Corresponding author")
         ) else "both"
-        blocks.append(p_xml(inline_runs_xml(para_text, base_sz=24), align=align, before=0, after=120, line=340))
+        blocks.append(p_xml(inline_runs_xml(para_text, base_sz=22), align=align, before=0, after=90, line=264))
 
     return "".join(blocks), media
 
@@ -417,7 +401,7 @@ def write_docx(
     media: list[tuple[str, Path]],
     out_path: Path,
     line_numbers: bool = True,
-    header_text: str = "Cloud-Native Multi-Sensor Assessment of Dam-Failure Flood Cascades (Computers &amp; Geosciences)",
+    header_text: str = "Cloud-Native Multi-Sensor Assessment of Dam-Failure Flood Cascades",
 ) -> None:
     content_types = (
         '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
@@ -430,14 +414,12 @@ def write_docx(
         '<Override PartName="/word/footer1.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/>'
         "</Types>"
     )
-
     root_rels = (
         '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
         '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
         '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/>'
         "</Relationships>"
     )
-
     doc_rels_items = [
         '<Relationship Id="rIdHdr1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/header" Target="header1.xml"/>',
         '<Relationship Id="rIdFtr1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer" Target="footer1.xml"/>',
@@ -452,16 +434,14 @@ def write_docx(
         + "".join(doc_rels_items)
         + "</Relationships>"
     )
-
     header_xml = (
         '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
         '<w:hdr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
         '<w:p><w:pPr><w:jc w:val="right"/></w:pPr>'
         '<w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="17"/><w:i/><w:color w:val="666666"/></w:rPr>'
-        f'<w:t>{header_text}</w:t>'
+        f"<w:t>{header_text}</w:t>"
         "</w:r></w:p></w:hdr>"
     )
-
     footer_xml = (
         '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
         '<w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
@@ -479,14 +459,15 @@ def write_docx(
     document_xml = (
         '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
         '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" '
-        'xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">'
+        'xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" '
+        f"{OMML_NS}>"
         "<w:body>"
         f"{body_xml}"
         "<w:sectPr>"
         '<w:headerReference w:type="default" r:id="rIdHdr1"/>'
         '<w:footerReference w:type="default" r:id="rIdFtr1"/>'
         '<w:pgSz w:w="12240" w:h="15840"/>'
-        '<w:pgMar w:top="1260" w:right="1368" w:bottom="1260" w:left="1368" w:header="720" w:footer="720" w:gutter="0"/>'
+        '<w:pgMar w:top="1080" w:right="1224" w:bottom="1080" w:left="1224" w:header="640" w:footer="640" w:gutter="0"/>'
         f"{ln_xml}"
         "</w:sectPr>"
         "</w:body></w:document>"
@@ -505,30 +486,26 @@ def write_docx(
 
 
 def main() -> int:
-    # 1. Main line-numbered manuscript for Computers & Geosciences
     md_text = MD_PATH.read_text(encoding="utf-8")
     body_xml, media = parse_markdown_to_ooxml(md_text)
     write_docx(body_xml, media, OUT_DOCX, line_numbers=True)
-    print(f"[OK] Built {OUT_DOCX.relative_to(ROOT)} ({OUT_DOCX.stat().st_size/1e6:.2f} MB, {len(media)} figures, line-numbered)")
+    print(f"[OK] Built {OUT_DOCX.relative_to(ROOT)} ({OUT_DOCX.stat().st_size/1e6:.2f} MB, {len(media)} figures, native OMML equations)")
 
-    # 2. Highlights (.docx) with strict <= 85-character Elsevier validation
     if HIGHLIGHTS_MD.exists():
         hl_text = HIGHLIGHTS_MD.read_text(encoding="utf-8")
         for line in hl_text.splitlines():
             if line.strip().startswith("- "):
                 bullet = line.strip()[2:].strip()
                 if len(bullet) > 85:
-                    raise ValueError(f"Highlight exceeds Elsevier 85-char limit ({len(bullet)} chars): {bullet}")
-                print(f"  [HL OK {len(bullet):2d}/85] {bullet}")
+                    raise ValueError(f"Highlight exceeds 85-char limit ({len(bullet)}): {bullet}")
         hl_body, hl_media = parse_markdown_to_ooxml(hl_text)
-        write_docx(hl_body, hl_media, HIGHLIGHTS_DOCX, line_numbers=False, header_text="Highlights — Computers &amp; Geosciences")
+        write_docx(hl_body, hl_media, HIGHLIGHTS_DOCX, line_numbers=False, header_text="Highlights")
         print(f"[OK] Built {HIGHLIGHTS_DOCX.relative_to(ROOT)}")
 
-    # 3. Cover Letter (.docx)
     if COVER_MD.exists():
         cv_text = COVER_MD.read_text(encoding="utf-8")
         cv_body, cv_media = parse_markdown_to_ooxml(cv_text)
-        write_docx(cv_body, cv_media, COVER_DOCX, line_numbers=False, header_text="Cover Letter — Computers &amp; Geosciences")
+        write_docx(cv_body, cv_media, COVER_DOCX, line_numbers=False, header_text="Cover Letter")
         print(f"[OK] Built {COVER_DOCX.relative_to(ROOT)}")
 
     return 0
