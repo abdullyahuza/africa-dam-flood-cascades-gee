@@ -26,7 +26,11 @@ from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent.parent
 MD_PATH = ROOT / "docs" / "MANUSCRIPT.md"
-OUT_DOCX = ROOT / "docs" / "Africa_Dam_Flood_Cascades_Manuscript.docx"
+OUT_DOCX = ROOT / "docs" / "Africa_Dam_Flood_Cascades_Manuscript_CAGEO.docx"
+HIGHLIGHTS_MD = ROOT / "docs" / "HIGHLIGHTS.md"
+HIGHLIGHTS_DOCX = ROOT / "docs" / "Highlights_CAGEO.docx"
+COVER_MD = ROOT / "docs" / "COVER_LETTER_CAGEO.md"
+COVER_DOCX = ROOT / "docs" / "Cover_Letter_CAGEO.docx"
 
 EMU_PER_INCH = 914400
 MAX_IMG_WIDTH_IN = 6.35
@@ -392,13 +396,23 @@ def parse_markdown_to_ooxml(md_text: str) -> tuple[str, list[tuple[str, Path]]]:
             para_lines.append(nxt)
             i += 1
         para_text = " ".join(para_lines)
-        align = "center" if para_text.startswith("**Target Journal:") else "both"
+        align = "center" if (
+            para_text.startswith("**Target Journal:")
+            or para_text.startswith("**Abdulrazak Yahuza")
+            or para_text.startswith("*Department of Computer Science")
+        ) else "both"
         blocks.append(p_xml(inline_runs_xml(para_text, base_sz=22), align=align, before=0, after=120, line=276))
 
     return "".join(blocks), media
 
 
-def write_docx(body_xml: str, media: list[tuple[str, Path]], out_path: Path) -> None:
+def write_docx(
+    body_xml: str,
+    media: list[tuple[str, Path]],
+    out_path: Path,
+    line_numbers: bool = True,
+    header_text: str = "Cloud-Native Multi-Sensor Assessment of Dam-Failure Flood Cascades (Computers &amp; Geosciences)",
+) -> None:
     content_types = (
         '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
         '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'
@@ -438,7 +452,7 @@ def write_docx(body_xml: str, media: list[tuple[str, Path]], out_path: Path) -> 
         '<w:hdr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
         '<w:p><w:pPr><w:jc w:val="right"/></w:pPr>'
         '<w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="17"/><w:i/><w:color w:val="666666"/></w:rPr>'
-        '<w:t>Cascading Dam-Failure Urban Flood Hazards in Semi-Arid Africa (Maiduguri 2024 &amp; Derna 2023)</w:t>'
+        f'<w:t>{header_text}</w:t>'
         "</w:r></w:p></w:hdr>"
     )
 
@@ -455,6 +469,7 @@ def write_docx(body_xml: str, media: list[tuple[str, Path]], out_path: Path) -> 
         "</w:p></w:ftr>"
     )
 
+    ln_xml = '<w:lnNumType w:countBy="1" w:restart="continuous"/>' if line_numbers else ""
     document_xml = (
         '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
         '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" '
@@ -466,6 +481,7 @@ def write_docx(body_xml: str, media: list[tuple[str, Path]], out_path: Path) -> 
         '<w:footerReference w:type="default" r:id="rIdFtr1"/>'
         '<w:pgSz w:w="12240" w:h="15840"/>'
         '<w:pgMar w:top="1260" w:right="1368" w:bottom="1260" w:left="1368" w:header="720" w:footer="720" w:gutter="0"/>'
+        f"{ln_xml}"
         "</w:sectPr>"
         "</w:body></w:document>"
     )
@@ -483,10 +499,32 @@ def write_docx(body_xml: str, media: list[tuple[str, Path]], out_path: Path) -> 
 
 
 def main() -> int:
+    # 1. Main line-numbered manuscript for Computers & Geosciences
     md_text = MD_PATH.read_text(encoding="utf-8")
     body_xml, media = parse_markdown_to_ooxml(md_text)
-    write_docx(body_xml, media, OUT_DOCX)
-    print(f"[OK] Built {OUT_DOCX.relative_to(ROOT)} ({OUT_DOCX.stat().st_size/1e6:.2f} MB, {len(media)} embedded figures)")
+    write_docx(body_xml, media, OUT_DOCX, line_numbers=True)
+    print(f"[OK] Built {OUT_DOCX.relative_to(ROOT)} ({OUT_DOCX.stat().st_size/1e6:.2f} MB, {len(media)} figures, line-numbered)")
+
+    # 2. Highlights (.docx) with strict <= 85-character Elsevier validation
+    if HIGHLIGHTS_MD.exists():
+        hl_text = HIGHLIGHTS_MD.read_text(encoding="utf-8")
+        for line in hl_text.splitlines():
+            if line.strip().startswith("- "):
+                bullet = line.strip()[2:].strip()
+                if len(bullet) > 85:
+                    raise ValueError(f"Highlight exceeds Elsevier 85-char limit ({len(bullet)} chars): {bullet}")
+                print(f"  [HL OK {len(bullet):2d}/85] {bullet}")
+        hl_body, hl_media = parse_markdown_to_ooxml(hl_text)
+        write_docx(hl_body, hl_media, HIGHLIGHTS_DOCX, line_numbers=False, header_text="Highlights — Computers &amp; Geosciences")
+        print(f"[OK] Built {HIGHLIGHTS_DOCX.relative_to(ROOT)}")
+
+    # 3. Cover Letter (.docx)
+    if COVER_MD.exists():
+        cv_text = COVER_MD.read_text(encoding="utf-8")
+        cv_body, cv_media = parse_markdown_to_ooxml(cv_text)
+        write_docx(cv_body, cv_media, COVER_DOCX, line_numbers=False, header_text="Cover Letter — Computers &amp; Geosciences")
+        print(f"[OK] Built {COVER_DOCX.relative_to(ROOT)}")
+
     return 0
 
 
