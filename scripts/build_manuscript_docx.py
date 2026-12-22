@@ -1,0 +1,494 @@
+#!/usr/bin/env python3
+"""
+Zero-dependency OpenXML (.docx) Academic Manuscript Builder.
+
+Compiles docs/MANUSCRIPT.md + embedded high-DPI PNG figures from figures/
+into a publication-ready Word document with:
+  - Classic academic typography (Times New Roman 11 pt, 1.15 spacing, justified)
+  - True LaTeX-style booktabs tables (heavy top/bottom rules, mid header rule,
+    no vertical borders, repeating headers, cantSplit)
+  - Properly scaled DrawingML embedded PNG figures with italic captions
+  - Clean Unicode rendering of inline math & symbols
+  - Running header and automatic page numbering
+
+Output:
+  docs/Africa_Dam_Flood_Cascades_Manuscript.docx
+"""
+
+from __future__ import annotations
+
+import re
+import struct
+import sys
+import zipfile
+from pathlib import Path
+from xml.sax.saxutils import escape
+
+ROOT = Path(__file__).resolve().parent.parent
+MD_PATH = ROOT / "docs" / "MANUSCRIPT.md"
+OUT_DOCX = ROOT / "docs" / "Africa_Dam_Flood_Cascades_Manuscript.docx"
+
+EMU_PER_INCH = 914400
+MAX_IMG_WIDTH_IN = 6.35
+MAX_IMG_HEIGHT_IN = 7.6
+
+
+def png_dimensions(path: Path) -> tuple[int, int]:
+    hdr = path.read_bytes()[:24]
+    if hdr[:8] != b"\x89PNG\r\n\x1a\n":
+        raise ValueError(f"Not a PNG file: {path}")
+    w, h = struct.unpack(">II", hdr[16:24])
+    return w, h
+
+
+def clean_math(text: str) -> str:
+    """Convert simple inline LaTeX math snippets to crisp academic Unicode."""
+    repls = [
+        (r"\text{MNDWI}_{\text{post}}", "MNDWI_post"),
+        (r"\text{MNDWI}", "MNDWI"),
+        (r"\text{NDVI}", "NDVI"),
+        (r"\text{BSI}", "BSI"),
+        (r"\text{NDTI}", "NDTI"),
+        (r"\text{TWI}", "TWI"),
+        (r"\text{SPI}", "SPI"),
+        (r"\text{HAND}", "HAND"),
+        (r"\text{VV}_{\text{post}}", "VV_post"),
+        (r"\text{VV}_{\text{pre}}", "VV_pre"),
+        (r"\text{VH}_{\text{post}}", "VH_post"),
+        (r"\text{VH}_{\text{pre}}", "VH_pre"),
+        (r"\text{VV}", "VV"),
+        (r"\text{VH}", "VH"),
+        (r"\text{ dB}", " dB"),
+        (r"\text{ km}", " km"),
+        (r"\text{ m}", " m"),
+        (r"\text{dam\_corridor}", "dam_corridor"),
+        (r"\text{dam}", "dam"),
+        (r"\text{decay}", "decay"),
+        (r"\text{urban}", "urban"),
+        (r"\sigma_{\text{VV}}", "σ_VV"),
+        (r"\sigma_{\text{VH}}", "σ_VH"),
+        (r"\sigma^0", "σ⁰"),
+        (r"\Delta", "Δ"),
+        (r"\kappa", "κ"),
+        (r"\beta", "β"),
+        (r"\le", "≤"),
+        (r"\ge", "≥"),
+        (r"\times", "×"),
+        (r"\cdot", "·"),
+        (r"\in", "∈"),
+        (r"^\circ", "°"),
+        (r"\mathbf{1}", "1"),
+        (r"\left(", "("),
+        (r"\right)", ")"),
+        (r"\!", ""),
+        (r"\;", " "),
+        (r"\ln", "ln"),
+        (r"\tan", "tan"),
+        (r"\exp", "exp"),
+        (r"\max", "max"),
+        (r"_{", "_"),
+        (r"}", ""),
+        (r"{", ""),
+    ]
+
+    def _sub(m: re.Match[str]) -> str:
+        inner = m.group(1)
+        # Convert \frac{a}{b} roughly before stripping braces
+        inner = re.sub(r"\\frac\{([^{}]+)\}\{([^{}]+)\}", r"(\1) / (\2)", inner)
+        for old, new in repls:
+            inner = inner.replace(old, new)
+        return inner.strip()
+
+    text = re.sub(r"\$\$(.+?)\$\$", _sub, text)
+    text = re.sub(r"\$([^$]+?)\$", _sub, text)
+    return text
+
+
+def inline_runs_xml(text: str, base_sz: int = 22, force_italic: bool = False, force_bold: bool = False, color: str | None = None) -> str:
+    """Parse **bold**, *italic*, `code` into OOXML <w:r> elements."""
+    text = clean_math(text)
+    token_re = re.compile(r"(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`)")
+    parts = token_re.split(text)
+    out = []
+    for part in parts:
+        if not part:
+            continue
+        bold = force_bold
+        italic = force_italic
+        font = "Times New Roman"
+        sz = base_sz
+        content = part
+        if part.startswith("**") and part.endswith("**") and len(part) > 4:
+            bold = True
+            content = part[2:-2]
+        elif part.startswith("*") and part.endswith("*") and len(part) > 2:
+            italic = True
+            content = part[1:-1]
+        elif part.startswith("`") and part.endswith("`") and len(part) > 2:
+            font = "Consolas"
+            sz = max(base_sz - 2, 16)
+            content = part[1:-1]
+
+        rpr = [f'<w:rFonts w:ascii="{font}" w:hAnsi="{font}" w:cs="{font}"/>']
+        rpr.append(f'<w:sz w:val="{sz}"/><w:szCs w:val="{sz}"/>')
+        if bold:
+            rpr.append("<w:b/>")
+        if italic:
+            rpr.append("<w:i/>")
+        if color:
+            rpr.append(f'<w:color w:val="{color}"/>')
+        out.append(
+            f'<w:r><w:rPr>{"".join(rpr)}</w:rPr><w:t xml:space="preserve">{escape(content)}</w:t></w:r>'
+        )
+    return "".join(out)
+
+
+def p_xml(
+    runs: str,
+    align: str = "both",
+    before: int = 0,
+    after: int = 120,
+    line: int = 276,
+    keep_next: bool = False,
+    left_indent: int = 0,
+    hanging: int = 0,
+) -> str:
+    ppr = [f'<w:spacing w:before="{before}" w:after="{after}" w:line="{line}" w:lineRule="auto"/>']
+    ppr.append(f'<w:jc w:val="{align}"/>')
+    if keep_next:
+        ppr.append("<w:keepNext/>")
+    if left_indent or hanging:
+        ind = f'w:left="{left_indent}"' + (f' w:hanging="{hanging}"' if hanging else "")
+        ppr.append(f"<w:ind {ind}/>")
+    return f'<w:p><w:pPr>{"".join(ppr)}</w:pPr>{runs}</w:p>'
+
+
+def build_booktabs_table(headers: list[str], alignments: list[str], rows: list[list[str]]) -> str:
+    """Create a classic academic booktabs OOXML table (top/mid/bottom rules, no vertical lines)."""
+    ncols = len(headers)
+    # Page text width = 9360 dxa (6.5 in)
+    total_w = 9360
+    # Weight column widths gently by max content length
+    col_lens = [max(len(h), *(len(r[i]) if i < len(r) else 1 for r in rows), 5) for i, h in enumerate(headers)]
+    # Cap extreme differences
+    col_lens = [min(max(c, 6), 34) for c in col_lens]
+    s_len = sum(col_lens)
+    col_ws = [int(total_w * c / s_len) for c in col_lens]
+    col_ws[-1] += total_w - sum(col_ws)
+
+    grid = "".join(f'<w:gridCol w:w="{w}"/>' for w in col_ws)
+    tbl_borders = (
+        "<w:tblBorders>"
+        '<w:top w:val="single" w:sz="12" w:space="0" w:color="111111"/>'
+        '<w:bottom w:val="single" w:sz="12" w:space="0" w:color="111111"/>'
+        '<w:left w:val="none"/><w:right w:val="none"/>'
+        '<w:insideH w:val="none"/><w:insideV w:val="none"/>'
+        "</w:tblBorders>"
+    )
+    tbl_pr = (
+        "<w:tblPr>"
+        f'<w:tblW w:w="{total_w}" w:type="dxa"/>'
+        '<w:jc w:val="center"/>'
+        f"{tbl_borders}"
+        '<w:tblCellMar>'
+        '<w:top w:w="65" w:type="dxa"/><w:bottom w:w="65" w:type="dxa"/>'
+        '<w:left w:w="85" w:type="dxa"/><w:right w:w="85" w:type="dxa"/>'
+        "</w:tblCellMar>"
+        "</w:tblPr>"
+    )
+
+    def make_row(cells: list[str], is_header: bool, is_last: bool) -> str:
+        tr_pr = "<w:trPr><w:cantSplit/>" + ("<w:tblHeader/>" if is_header else "") + "</w:trPr>"
+        tcs = []
+        for i in range(ncols):
+            txt = cells[i] if i < len(cells) else ""
+            al = alignments[i] if i < len(alignments) else "left"
+            jc = {"left": "left", "right": "right", "center": "center"}.get(al, "left")
+            borders = ""
+            shd = ""
+            if is_header:
+                borders = (
+                    "<w:tcBorders>"
+                    '<w:bottom w:val="single" w:sz="6" w:space="0" w:color="222222"/>'
+                    "</w:tcBorders>"
+                )
+                shd = '<w:shd w:val="clear" w:color="auto" w:fill="F2F4F7"/>'
+            elif not is_last:
+                borders = (
+                    "<w:tcBorders>"
+                    '<w:bottom w:val="single" w:sz="2" w:space="0" w:color="E5E8EC"/>'
+                    "</w:tcBorders>"
+                )
+            tc_pr = f'<w:tcPr><w:tcW w:w="{col_ws[i]}" w:type="dxa"/>{borders}{shd}<w:vAlign w:val="center"/></w:tcPr>'
+            runs = inline_runs_xml(txt, base_sz=18, force_bold=is_header)
+            para = p_xml(runs, align=jc, before=20, after=20, line=230)
+            tcs.append(f"<w:tc>{tc_pr}{para}</w:tc>")
+        return f"<w:tr>{tr_pr}{''.join(tcs)}</w:tr>"
+
+    tr_list = [make_row(headers, True, False)]
+    for idx, r in enumerate(rows):
+        tr_list.append(make_row(r, False, idx == len(rows) - 1))
+
+    return f"<w:tbl>{tbl_pr}<w:tblGrid>{grid}</w:tblGrid>{''.join(tr_list)}</w:tbl>"
+
+
+def drawing_xml(rid: str, doc_pr_id: int, cx: int, cy: int, name: str) -> str:
+    return (
+        "<w:r><w:drawing>"
+        '<wp:inline distT="0" distB="0" distL="0" distR="0" '
+        'xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing">'
+        f'<wp:extent cx="{cx}" cy="{cy}"/>'
+        f'<wp:docPr id="{doc_pr_id}" name="{escape(name)}"/>'
+        "<wp:cNvGraphicFramePr>"
+        '<a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/>'
+        "</wp:cNvGraphicFramePr>"
+        '<a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">'
+        '<a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">'
+        '<pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">'
+        "<pic:nvPicPr>"
+        f'<pic:cNvPr id="{doc_pr_id}" name="{escape(name)}"/>'
+        "<pic:cNvPicPr/>"
+        "</pic:nvPicPr>"
+        "<pic:blipFill>"
+        f'<a:blip r:embed="{rid}" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"/>'
+        "<a:stretch><a:fillRect/></a:stretch>"
+        "</pic:blipFill>"
+        "<pic:spPr>"
+        f'<a:xfrm><a:off x="0" y="0"/><a:ext cx="{cx}" cy="{cy}"/></a:xfrm>'
+        '<a:prstGeom prst="rect"><a:avLst/></a:prstGeom>'
+        "</pic:spPr>"
+        "</pic:pic>"
+        "</a:graphicData>"
+        "</a:graphic>"
+        "</wp:inline>"
+        "</w:drawing></w:r>"
+    )
+
+
+def parse_markdown_to_ooxml(md_text: str) -> tuple[str, list[tuple[str, Path]]]:
+    lines = md_text.splitlines()
+    blocks: list[str] = []
+    media: list[tuple[str, Path]] = []
+    img_counter = 0
+    in_refs = False
+    i = 0
+    n = len(lines)
+
+    while i < n:
+        line = lines[i].rstrip()
+        stripped = line.strip()
+
+        if not stripped or stripped == "---":
+            i += 1
+            continue
+
+        # Headings
+        if stripped.startswith("# "):
+            title = stripped[2:].strip()
+            blocks.append(p_xml(inline_runs_xml(title, base_sz=30, force_bold=True, color="102A43"), align="center", before=60, after=180, line=300, keep_next=True))
+            i += 1
+            continue
+
+        if stripped.startswith("## "):
+            h2 = stripped[3:].strip()
+            in_refs = (h2.lower() == "references")
+            blocks.append(p_xml(inline_runs_xml(h2, base_sz=25, force_bold=True, color="102A43"), align="left", before=240, after=100, line=276, keep_next=True))
+            i += 1
+            continue
+
+        if stripped.startswith("### "):
+            h3 = stripped[4:].strip()
+            blocks.append(p_xml(inline_runs_xml(h3, base_sz=23, force_bold=True, color="1E3A5F"), align="left", before=180, after=80, line=276, keep_next=True))
+            i += 1
+            continue
+
+        if stripped.startswith("#### "):
+            h4 = stripped[5:].strip()
+            blocks.append(p_xml(inline_runs_xml(h4, base_sz=22, force_bold=True, force_italic=True, color="222222"), align="left", before=140, after=60, line=276, keep_next=True))
+            i += 1
+            continue
+
+        # Image block: ![caption](rel_path)
+        m_img = re.match(r"^!\[([^\]]*)\]\(([^)]+)\)$", stripped)
+        if m_img:
+            cap, rel = m_img.group(1), m_img.group(2)
+            img_path = (MD_PATH.parent / rel).resolve()
+            if img_path.exists():
+                img_counter += 1
+                rid = f"rIdImg{img_counter}"
+                media.append((rid, img_path))
+                pw, ph = png_dimensions(img_path)
+                aspect = ph / pw
+                w_in = MAX_IMG_WIDTH_IN
+                h_in = w_in * aspect
+                if h_in > MAX_IMG_HEIGHT_IN:
+                    h_in = MAX_IMG_HEIGHT_IN
+                    w_in = h_in / aspect
+                cx, cy = int(w_in * EMU_PER_INCH), int(h_in * EMU_PER_INCH)
+                blocks.append(p_xml(drawing_xml(rid, 100 + img_counter, cx, cy, img_path.name), align="center", before=160, after=60, line=240, keep_next=True))
+                blocks.append(p_xml(inline_runs_xml(cap, base_sz=19, force_italic=True, color="333333"), align="both", before=20, after=180, line=240))
+            i += 1
+            continue
+
+        # Markdown Table
+        if stripped.startswith("|") and i + 1 < n and re.match(r"^\|[\s:|-]+\|$", lines[i + 1].strip()):
+            headers = [c.strip() for c in stripped.strip("|").split("|")]
+            sep_cells = [c.strip() for c in lines[i + 1].strip().strip("|").split("|")]
+            aligns = []
+            for sc in sep_cells:
+                if sc.startswith(":") and sc.endswith(":"):
+                    aligns.append("center")
+                elif sc.endswith(":"):
+                    aligns.append("right")
+                else:
+                    aligns.append("left")
+            i += 2
+            rows = []
+            while i < n and lines[i].strip().startswith("|"):
+                rows.append([c.strip() for c in lines[i].strip().strip("|").split("|")])
+                i += 1
+            blocks.append(build_booktabs_table(headers, aligns, rows))
+            # Check if next non-empty line is a table caption (*Table N. ...*)
+            if i < n and not lines[i].strip():
+                i += 1
+            if i < n and lines[i].strip().startswith("*Table "):
+                cap = lines[i].strip().strip("*")
+                blocks.append(p_xml(inline_runs_xml(cap, base_sz=19, force_italic=True, color="333333"), align="both", before=70, after=180, line=240))
+                i += 1
+            continue
+
+        # Display equation block ($$ ... $$)
+        if stripped.startswith("$$") and stripped.endswith("$$"):
+            eq_txt = clean_math(stripped)
+            blocks.append(p_xml(inline_runs_xml(eq_txt, base_sz=21, force_italic=True), align="center", before=80, after=100, line=260))
+            i += 1
+            continue
+
+        # Bullet or numbered list item
+        m_bul = re.match(r"^(\-|\*|\d+\.)\s+(.*)$", stripped)
+        if m_bul:
+            marker, content = m_bul.group(1), m_bul.group(2)
+            if in_refs:
+                blocks.append(p_xml(inline_runs_xml(content, base_sz=20), align="both", before=20, after=80, line=250, left_indent=420, hanging=420))
+            else:
+                prefix = "•  " if marker in ("-", "*") else f"{marker}  "
+                blocks.append(p_xml(inline_runs_xml(prefix + content, base_sz=22), align="both", before=20, after=80, line=276, left_indent=420, hanging=240))
+            i += 1
+            continue
+
+        # Italic note or caption paragraph
+        if stripped.startswith("*") and stripped.endswith("*") and not stripped.startswith("**"):
+            blocks.append(p_xml(inline_runs_xml(stripped[1:-1], base_sz=19, force_italic=True, color="333333"), align="both", before=40, after=140, line=240))
+            i += 1
+            continue
+
+        # Standard paragraph (join consecutive wrapped text lines)
+        para_lines = [stripped]
+        i += 1
+        while i < n:
+            nxt = lines[i].strip()
+            if not nxt or nxt.startswith(("#", "|", "![", "- ", "* ", "---", "$$")) or re.match(r"^\d+\.\s+", nxt):
+                break
+            para_lines.append(nxt)
+            i += 1
+        para_text = " ".join(para_lines)
+        align = "center" if para_text.startswith("**Target Journal:") else "both"
+        blocks.append(p_xml(inline_runs_xml(para_text, base_sz=22), align=align, before=0, after=120, line=276))
+
+    return "".join(blocks), media
+
+
+def write_docx(body_xml: str, media: list[tuple[str, Path]], out_path: Path) -> None:
+    content_types = (
+        '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+        '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">'
+        '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>'
+        '<Default Extension="xml" ContentType="application/xml"/>'
+        '<Default Extension="png" ContentType="image/png"/>'
+        '<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/>'
+        '<Override PartName="/word/header1.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.header+xml"/>'
+        '<Override PartName="/word/footer1.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.footer+xml"/>'
+        "</Types>"
+    )
+
+    root_rels = (
+        '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+        '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+        '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/>'
+        "</Relationships>"
+    )
+
+    doc_rels_items = [
+        '<Relationship Id="rIdHdr1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/header" Target="header1.xml"/>',
+        '<Relationship Id="rIdFtr1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/footer" Target="footer1.xml"/>',
+    ]
+    for rid, img_path in media:
+        doc_rels_items.append(
+            f'<Relationship Id="{rid}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/image" Target="media/{img_path.name}"/>'
+        )
+    doc_rels = (
+        '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+        '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'
+        + "".join(doc_rels_items)
+        + "</Relationships>"
+    )
+
+    header_xml = (
+        '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+        '<w:hdr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+        '<w:p><w:pPr><w:jc w:val="right"/></w:pPr>'
+        '<w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="17"/><w:i/><w:color w:val="666666"/></w:rPr>'
+        '<w:t>Cascading Dam-Failure Urban Flood Hazards in Semi-Arid Africa (Maiduguri 2024 &amp; Derna 2023)</w:t>'
+        "</w:r></w:p></w:hdr>"
+    )
+
+    footer_xml = (
+        '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+        '<w:ftr xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+        '<w:p><w:pPr><w:jc w:val="center"/></w:pPr>'
+        '<w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="18"/><w:color w:val="444444"/></w:rPr>'
+        '<w:fldChar w:fldCharType="begin"/></w:r>'
+        '<w:r><w:instrText xml:space="preserve"> PAGE </w:instrText></w:r>'
+        '<w:r><w:fldChar w:fldCharType="separate"/></w:r>'
+        '<w:r><w:t>1</w:t></w:r>'
+        '<w:r><w:fldChar w:fldCharType="end"/></w:r>'
+        "</w:p></w:ftr>"
+    )
+
+    document_xml = (
+        '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>'
+        '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" '
+        'xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">'
+        "<w:body>"
+        f"{body_xml}"
+        "<w:sectPr>"
+        '<w:headerReference w:type="default" r:id="rIdHdr1"/>'
+        '<w:footerReference w:type="default" r:id="rIdFtr1"/>'
+        '<w:pgSz w:w="12240" w:h="15840"/>'
+        '<w:pgMar w:top="1260" w:right="1368" w:bottom="1260" w:left="1368" w:header="720" w:footer="720" w:gutter="0"/>'
+        "</w:sectPr>"
+        "</w:body></w:document>"
+    )
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(out_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+        zf.writestr("[Content_Types].xml", content_types)
+        zf.writestr("_rels/.rels", root_rels)
+        zf.writestr("word/_rels/document.xml.rels", doc_rels)
+        zf.writestr("word/document.xml", document_xml)
+        zf.writestr("word/header1.xml", header_xml)
+        zf.writestr("word/footer1.xml", footer_xml)
+        for _, img_path in media:
+            zf.write(img_path, arcname=f"word/media/{img_path.name}")
+
+
+def main() -> int:
+    md_text = MD_PATH.read_text(encoding="utf-8")
+    body_xml, media = parse_markdown_to_ooxml(md_text)
+    write_docx(body_xml, media, OUT_DOCX)
+    print(f"[OK] Built {OUT_DOCX.relative_to(ROOT)} ({OUT_DOCX.stat().st_size/1e6:.2f} MB, {len(media)} embedded figures)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

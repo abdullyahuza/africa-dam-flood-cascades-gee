@@ -1,0 +1,30 @@
+# OS / Windows WSL metadata & partial downloads
+*:Zone.Identifier
+*.crdownload
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Temporary / editor files
+*.tmp
+*.swp
+*~
+.vscode/
+.idea/
+
+# Large raw archives, extracted vectors, GeoTIFF rasters & generated Word documents
+data/raw/*.zip
+data/extracted/
+data/processed/gee_upload/*.zip
+outputs/*.zip
+outputs/*.tif
+outputs/*.tiff
+outputs/_archive/
+*.docx

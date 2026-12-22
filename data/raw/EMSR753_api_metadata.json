@@ -1,0 +1,22 @@
+{
+  "code": "EMSR753",
+  "countries": [
+    {
+      "short_name": "Nigeria"
+    }
+  ],
+  "category": {
+    "slug": "flood",
+    "name": "Flood"
+  },
+  "name": "Flood in Borno, Nigeria",
+  "centroid": "POINT (13.278606000000002 11.722374999999998)",
+  "activationTime": "2024-09-10T15:04:00",
+  "lastUpdate": "2024-09-26T09:50:25",
+  "drmPhase": "response",
+  "closed": true,
+  "n_aois": 1,
+  "n_products": 2,
+  "search_snippet": "On the 10 September 2024, a flood due to dam overflow is reported to have affected Borno, Nigeria. The flood has destroyed tens of houses in Maiduguri.Copernicus EMS Rapid Mapping is requested to provide initial roughestimation,  flood extent and damage assessment emergency mapping.",
+  "past_items_search_text": ""
+}

@@ -1,0 +1,22 @@
+{
+  "code": "EMSR696",
+  "countries": [
+    {
+      "short_name": "Libya"
+    }
+  ],
+  "category": {
+    "slug": "flood",
+    "name": "Flood"
+  },
+  "name": "Flood in Libya",
+  "centroid": "POINT (22.619999999999994 32.719999999999985)",
+  "activationTime": "2023-09-12T10:37:00",
+  "lastUpdate": "2023-11-28T09:25:50",
+  "drmPhase": "response",
+  "closed": true,
+  "n_aois": 8,
+  "n_products": 8,
+  "search_snippet": "On the 10 September 2023, Mediterranean storm Daniel caused devastating floods in Libya, sweeping away entire neighborhoods in multiple coastal towns in the North East of the country. It also caused the destruction of two dams  upstream of Derna town, triggering a wave of flash floods that hit th...",
+  "past_items_search_text": ""
+}

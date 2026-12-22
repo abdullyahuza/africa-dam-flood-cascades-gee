@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="520" viewBox="0 0 1240 520">
+<style>
+  text { font-family: 'DejaVu Sans', Arial, sans-serif; fill: #1a1a1a; }
+  .title { font-size: 16px; font-weight: 700; }
+  .ptitle { font-size: 12.5px; font-weight: 700; }
+  .axis { font-size: 10.5px; fill: #333; }
+  .tick { font-size: 9.5px; fill: #444; }
+  .val { font-size: 9px; font-weight: 700; fill: #111; }
+  .legend { font-size: 10px; fill: #222; }
+</style>
+<rect width="1240" height="520" fill="#ffffff"/>
+<text x="620.0" y="28" text-anchor="middle" class="title">HydroBASINS Hotspot Concentration &amp; Multi-Sensor Exposure Accounting (Stage 5)</text>
+<rect x="136" y="72" width="510" height="370" fill="#fafbfc" stroke="#cccccc" stroke-width="0.9"/>
+<text x="81" y="60" class="ptitle">(a) Maiduguri Top-8 HydroBASINS L12 Sub-Basins: Exposed Population &amp; Buildings</text>
+<line x1="136.0" y1="72" x2="136.0" y2="442" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="136.0" y="457" text-anchor="middle" class="tick">0k</text>
+<line x1="251.9" y1="72" x2="251.9" y2="442" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="251.9" y="457" text-anchor="middle" class="tick">50k</text>
+<line x1="367.8" y1="72" x2="367.8" y2="442" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="367.8" y="457" text-anchor="middle" class="tick">100k</text>
+<line x1="483.7" y1="72" x2="483.7" y2="442" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="483.7" y="457" text-anchor="middle" class="tick">150k</text>
+<line x1="599.6" y1="72" x2="599.6" y2="442" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="599.6" y="457" text-anchor="middle" class="tick">200k</text>
+<line x1="136" y1="442" x2="646" y2="442" stroke="#333" stroke-width="1.1"/>
+<line x1="136" y1="72" x2="136" y2="442" stroke="#333" stroke-width="1.1"/>
+<text x="391.0" y="478" text-anchor="middle" class="axis">Exposed Residents (WorldPop 2020) — Buildings Annotated in Parentheses</text>
+<rect x="136" y="79.0" width="448.1" height="16.6" fill="#c0392b" opacity="0.9"/>
+<rect x="136" y="97.7" width="40.0" height="14.2" fill="#7f8c8d" opacity="0.85"/>
+<text x="578.1" y="93.7" text-anchor="end" class="val" fill="#ffffff">193,304 pop (33,373 bldgs)</text>
+<text x="128" y="98.7" text-anchor="end" class="tick" font-weight="700">1121927710 ★</text>
+<rect x="136" y="125.2" width="107.3" height="16.6" fill="#c0392b" opacity="0.9"/>
+<rect x="136" y="143.9" width="35.4" height="14.2" fill="#7f8c8d" opacity="0.85"/>
+<text x="249.3" y="139.9" text-anchor="start" class="val" fill="#1a1a1a">46,287 pop (6,575 bldgs)</text>
+<text x="128" y="144.9" text-anchor="end" class="tick" font-weight="700">1120740150 ★</text>
+<rect x="136" y="171.5" width="27.1" height="16.6" fill="#c0392b" opacity="0.9"/>
+<rect x="136" y="190.2" width="1.5" height="14.2" fill="#7f8c8d" opacity="0.85"/>
+<text x="169.1" y="186.2" text-anchor="start" class="val" fill="#1a1a1a">11,671 pop (2,807 bldgs)</text>
+<text x="128" y="191.2" text-anchor="end" class="tick" font-weight="400">1120743680</text>
+<rect x="136" y="217.8" width="15.9" height="16.6" fill="#c0392b" opacity="0.9"/>
+<rect x="136" y="236.4" width="12.8" height="14.2" fill="#7f8c8d" opacity="0.85"/>
+<text x="157.9" y="232.4" text-anchor="start" class="val" fill="#1a1a1a">6,846 pop (88 bldgs)</text>
+<text x="128" y="237.4" text-anchor="end" class="tick" font-weight="400">1120745070</text>
+<rect x="136" y="264.0" width="11.0" height="16.6" fill="#c0392b" opacity="0.9"/>
+<rect x="136" y="282.6" width="2.8" height="14.2" fill="#7f8c8d" opacity="0.85"/>
+<text x="153.0" y="278.6" text-anchor="start" class="val" fill="#1a1a1a">4,759 pop (0 bldgs)</text>
+<text x="128" y="283.6" text-anchor="end" class="tick" font-weight="400">1120739290</text>
+<rect x="136" y="310.2" width="8.1" height="16.6" fill="#c0392b" opacity="0.9"/>
+<rect x="136" y="328.9" width="3.4" height="14.2" fill="#7f8c8d" opacity="0.85"/>
+<text x="150.1" y="324.9" text-anchor="start" class="val" fill="#1a1a1a">3,510 pop (450 bldgs)</text>
+<text x="128" y="329.9" text-anchor="end" class="tick" font-weight="400">1120740290</text>
+<rect x="136" y="356.5" width="5.6" height="16.6" fill="#c0392b" opacity="0.9"/>
+<rect x="136" y="375.1" width="1.5" height="14.2" fill="#7f8c8d" opacity="0.85"/>
+<text x="147.6" y="371.1" text-anchor="start" class="val" fill="#1a1a1a">2,411 pop (550 bldgs)</text>
+<text x="128" y="376.1" text-anchor="end" class="tick" font-weight="400">1120743670</text>
+<rect x="136" y="402.8" width="5.6" height="16.6" fill="#c0392b" opacity="0.9"/>
+<rect x="136" y="421.4" width="1.5" height="14.2" fill="#7f8c8d" opacity="0.85"/>
+<text x="147.6" y="417.4" text-anchor="start" class="val" fill="#1a1a1a">2,410 pop (482 bldgs)</text>
+<text x="128" y="422.4" text-anchor="end" class="tick" font-weight="400">1121925950</text>
+<rect x="334" y="242" width="302" height="72" rx="4" fill="#fff5f5" stroke="#c0392b" stroke-width="1"/>
+<text x="344" y="260" class="val" fill="#a93226">★ Extreme Spatial Concentration:</text>
+<text x="344" y="276" class="tick">Top 2 Ngadda sub-basins (1121927710, 1120740150)</text>
+<text x="344" y="291" class="tick">concentrate 87.4% of exposed people (239.6k)</text>
+<text x="344" y="306" class="tick">and 85.7% of exposed buildings (39,948).</text>
+<rect x="444" y="330" width="192" height="44" rx="3" fill="#fff" stroke="#d0d7de"/>
+<rect x="452" y="339" width="12" height="9" fill="#c0392b"/><text x="469" y="347" class="legend">Hybrid Cascade Exposure</text>
+<rect x="452" y="356" width="12" height="9" fill="#7f8c8d"/><text x="469" y="364" class="legend">S1 SAR-Only Exposure</text>
+<rect x="720" y="72" width="480" height="370" fill="#fafbfc" stroke="#cccccc" stroke-width="0.9"/>
+<text x="720" y="60" class="ptitle">(b) SAR-Only Underestimation &amp; Cross-Site Exposure Summary</text>
+<rect x="734" y="84.0" width="452" height="79.0" rx="4" fill="#ffffff" stroke="#dce2e8"/>
+<text x="744" y="100.0" class="val" fill="#1a1a1a">Maiduguri Exposed Population (WorldPop 2020)</text>
+<text x="744" y="117.0" class="tick">SAR-Only</text>
+<rect x="815" y="108.0" width="44.1" height="11" rx="2" fill="#7f8c8d"/>
+<text x="865.1" y="117.0" class="tick">41,651</text>
+<text x="744" y="133.0" class="tick" font-weight="700">Hybrid</text>
+<rect x="815" y="124.0" width="290.0" height="12" rx="2" fill="#c0392b"/>
+<text x="1111.0" y="134.0" class="val" fill="#c0392b">274,091</text>
+<text x="744" y="151.0" class="tick" fill="#c0392b" font-weight="600">→ 6.6× higher under Hybrid</text>
+<rect x="734" y="173.0" width="452" height="79.0" rx="4" fill="#ffffff" stroke="#dce2e8"/>
+<text x="744" y="189.0" class="val" fill="#1a1a1a">Maiduguri Exposed Buildings (Open Buildings v3)</text>
+<text x="744" y="206.0" class="tick">SAR-Only</text>
+<rect x="815" y="197.0" width="7.5" height="11" rx="2" fill="#7f8c8d"/>
+<text x="828.5" y="206.0" class="tick">1,199</text>
+<text x="744" y="222.0" class="tick" font-weight="700">Hybrid</text>
+<rect x="815" y="213.0" width="290.0" height="12" rx="2" fill="#2471a3"/>
+<text x="1111.0" y="223.0" class="val" fill="#2471a3">46,622</text>
+<text x="744" y="240.0" class="tick" fill="#2471a3" font-weight="600">→ 38.9× higher under Hybrid (273.3 ha)</text>
+<rect x="734" y="262.0" width="452" height="79.0" rx="4" fill="#ffffff" stroke="#dce2e8"/>
+<text x="744" y="278.0" class="val" fill="#1a1a1a">Derna Exposed Population (WorldPop 2020)</text>
+<text x="744" y="295.0" class="tick">SAR-Only</text>
+<rect x="815" y="286.0" width="254.8" height="11" rx="2" fill="#7f8c8d"/>
+<text x="1075.8" y="295.0" class="tick">2,392</text>
+<text x="744" y="311.0" class="tick" font-weight="700">Hybrid</text>
+<rect x="815" y="302.0" width="290.0" height="12" rx="2" fill="#d95f02"/>
+<text x="1111.0" y="312.0" class="val" fill="#d95f02">2,723</text>
+<text x="744" y="329.0" class="tick" fill="#d95f02" font-weight="600">→ +14% Hybrid (compact coastal wadi)</text>
+<rect x="734" y="351.0" width="452" height="79.0" rx="4" fill="#ffffff" stroke="#dce2e8"/>
+<text x="744" y="367.0" class="val" fill="#1a1a1a">Derna Structural Impact (EMS / UNOSAT — OBv3 = 0)</text>
+<text x="744" y="384.0" class="tick">UNOSAT PHR</text>
+<rect x="815" y="375.0" width="161.6" height="11" rx="2" fill="#7f8c8d"/>
+<text x="982.6" y="384.0" class="tick">2,217</text>
+<text x="744" y="400.0" class="tick" font-weight="700">EMS Graded</text>
+<rect x="815" y="391.0" width="290.0" height="12" rx="2" fill="#6c3483"/>
+<text x="1111.0" y="401.0" class="val" fill="#6c3483">3,979</text>
+<text x="744" y="418.0" class="tick" fill="#6c3483" font-weight="600">→ EMS: 3,979 graded (876 destroyed); PHR: 2,217</text>
+<text x="620.0" y="506" text-anchor="middle" class="tick">Note: Google Open Buildings v3 excludes Libya (0 footprints in Derna); Derna structural impact is anchored to audited Copernicus EMSR696 and UNOSAT FL20230912LBY vectors.</text>
+</svg>

@@ -1,0 +1,77 @@
+{
+  "generated_utc": "2026-12-21T22:08:35Z",
+  "downloads": [
+    {
+      "label": "CEMS EMSR753 (EMSR753_AOI01_GRA_PRODUCT_v1.zip)",
+      "url": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR753/AOI01/GRA_PRODUCT/EMSR753_AOI01_GRA_PRODUCT_v1.zip",
+      "file": "data/raw/EMSR753_AOI01_GRA_PRODUCT_v1.zip",
+      "bytes": 15801736,
+      "sha256": "2b6e2fb39d4275d19aac4fc94a0b504510ce225a0a983b988879b2e6f90490a0",
+      "status": "cached"
+    },
+    {
+      "label": "CEMS EMSR753 (EMSR753_AOI01_GRA_MONIT01_v1.zip)",
+      "url": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR753/AOI01/GRA_MONIT01/EMSR753_AOI01_GRA_MONIT01_v1.zip",
+      "file": "data/raw/EMSR753_AOI01_GRA_MONIT01_v1.zip",
+      "bytes": 18395658,
+      "sha256": "640784cfaf3b6776f737b179f705369d5ddf489269460f0e294e14e26aeae83c",
+      "status": "cached"
+    },
+    {
+      "label": "CEMS EMSR696 (EMSR696_AOI01_GRA_PRODUCT_v1.zip)",
+      "url": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR696/AOI01/GRA_PRODUCT/EMSR696_AOI01_GRA_PRODUCT_v1.zip",
+      "file": "data/raw/EMSR696_AOI01_GRA_PRODUCT_v1.zip",
+      "bytes": 8563418,
+      "sha256": "1e3f9ab3f162fb0c3bc2a5e770f4572161a3737c344bf039e8707e3139539be5",
+      "status": "cached"
+    },
+    {
+      "label": "HDX Flood impact assessment in Derna dams, East Province, Libya",
+      "url": "https://unosat.org/static/unosat_filesystem/3677/FL20230912LBY_SHP.zip",
+      "file": "data/raw/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya.zip",
+      "bytes": 19232653,
+      "sha256": "738ee613d6734b98a4a72d856d45deb2070e67c0a8df980a6c4677da2f819197",
+      "status": "cached"
+    },
+    {
+      "label": "HDX Flood impact assessment in Derna City, East Province, Libya",
+      "url": "https://unosat.org/static/unosat_filesystem/3671/FL20230912LBY_SHP.zip",
+      "final_url": "https://unosat.org/static/unosat_filesystem/3671/FL20230912LBY_SHP.zip",
+      "file": "data/raw/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya.zip",
+      "bytes": 19232653,
+      "content_type": "application/zip",
+      "sha256": "738ee613d6734b98a4a72d856d45deb2070e67c0a8df980a6c4677da2f819197",
+      "status": "downloaded"
+    },
+    {
+      "label": "HDX Flood impact assessment in Derna City centre, East Province, Libya",
+      "url": "https://unosat.org/static/unosat_filesystem/3672/FL20230912LBY_SHP.zip",
+      "final_url": "https://unosat.org/static/unosat_filesystem/3672/FL20230912LBY_SHP.zip",
+      "file": "data/raw/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya.zip",
+      "bytes": 19232653,
+      "content_type": "application/zip",
+      "sha256": "738ee613d6734b98a4a72d856d45deb2070e67c0a8df980a6c4677da2f819197",
+      "status": "downloaded"
+    },
+    {
+      "label": "HDX UNOSAT Live Web map - Floods in Nigeria, 2024",
+      "url": "https://unosat.org/static/unosat_filesystem/3961/FL20240902NGA_SHP.zip",
+      "final_url": "https://unosat.org/static/unosat_filesystem/3961/FL20240902NGA_SHP.zip",
+      "file": "data/raw/FL20240902NGA_unosat-live-web-map-floods-in-nigeria-2024.zip",
+      "bytes": 2385296,
+      "content_type": "application/zip",
+      "sha256": "547c2ace72492cc294ff6af0a78191273c3b6b99921ccaff1edb5120bdc8c95b",
+      "status": "downloaded"
+    },
+    {
+      "label": "HDX Satellite detected water extents from 5 to 9 September 2024 over Nigeria",
+      "url": "https://unosat.org/static/unosat_filesystem/3963/FL20240902NGA_SHP.zip",
+      "final_url": "https://unosat.org/static/unosat_filesystem/3963/FL20240902NGA_SHP.zip",
+      "file": "data/raw/FL20240902NGA_satellite-detected-water-extents-from-5-to-9-september-2024-over-nigeria.zip",
+      "bytes": 2385296,
+      "content_type": "application/zip",
+      "sha256": "547c2ace72492cc294ff6af0a78191273c3b6b99921ccaff1edb5120bdc8c95b",
+      "status": "downloaded"
+    }
+  ]
+}

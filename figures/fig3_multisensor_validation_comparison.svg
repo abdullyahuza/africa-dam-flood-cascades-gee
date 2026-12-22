@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520">
+<style>
+  text { font-family: 'DejaVu Sans', Arial, sans-serif; fill: #1a1a1a; }
+  .title { font-size: 16px; font-weight: 700; }
+  .ptitle { font-size: 12.5px; font-weight: 700; }
+  .axis { font-size: 10.5px; fill: #333; }
+  .tick { font-size: 9.5px; fill: #444; }
+  .val { font-size: 8.5px; font-weight: 700; fill: #111; }
+  .legend { font-size: 10px; fill: #222; }
+</style>
+<rect width="1280" height="520" fill="#ffffff"/>
+<text x="640.0" y="28" text-anchor="middle" class="title">Independent Operational Validation: SAR-Only vs. Optical &amp; Multi-Sensor Hybrid (Stage 4)</text>
+<rect x="345" y="42" width="13" height="10" rx="1.5" fill="#7f8c8d"/>
+<text x="363" y="51" class="legend">S1 SAR Only</text>
+<rect x="500" y="42" width="13" height="10" rx="1.5" fill="#5dade2"/>
+<text x="518" y="51" class="legend">S2 Water Only</text>
+<rect x="655" y="42" width="13" height="10" rx="1.5" fill="#2471a3"/>
+<text x="673" y="51" class="legend">S1+S2 Water</text>
+<rect x="810" y="42" width="13" height="10" rx="1.5" fill="#c0392b"/>
+<text x="828" y="51" class="legend">Hybrid Cascade</text>
+<rect x="68" y="92" width="410" height="345" fill="#fafbfc" stroke="#cccccc" stroke-width="0.9"/>
+<text x="68" y="82" class="ptitle">(a) Maiduguri vs. EMSR753 (73.5 km², 100% Standing Water)</text>
+<line x1="68" y1="437.0" x2="478" y2="437.0" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="61" y="440.5" text-anchor="end" class="tick">0.00</text>
+<line x1="68" y1="360.3" x2="478" y2="360.3" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="61" y="363.8" text-anchor="end" class="tick">0.20</text>
+<line x1="68" y1="283.7" x2="478" y2="283.7" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="61" y="287.2" text-anchor="end" class="tick">0.40</text>
+<line x1="68" y1="207.0" x2="478" y2="207.0" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="61" y="210.5" text-anchor="end" class="tick">0.60</text>
+<line x1="68" y1="130.3" x2="478" y2="130.3" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="61" y="133.8" text-anchor="end" class="tick">0.80</text>
+<line x1="68" y1="437" x2="478" y2="437" stroke="#333" stroke-width="1.1"/>
+<line x1="68" y1="92" x2="68" y2="437" stroke="#333" stroke-width="1.1"/>
+<text x="26" y="264.5" text-anchor="middle" class="axis" transform="rotate(-90 26 264.5)">F1-Score (Solid) &amp; IoU (Dot)</text>
+<rect x="80.0" y="281.7" width="18.1" height="155.3" fill="#7f8c8d" opacity="0.9"/>
+<circle cx="89.1" cy="339.6" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="89.1" y="276.7" text-anchor="middle" class="val">0.41</text>
+<rect x="100.1" y="179.3" width="18.1" height="257.7" fill="#5dade2" opacity="0.9"/>
+<circle cx="109.2" cy="242.9" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="120.2" y="169.5" width="18.1" height="267.5" fill="#2471a3" opacity="0.9"/>
+<circle cx="129.3" cy="231.6" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="140.4" y="158.6" width="18.1" height="278.4" fill="#c0392b" opacity="0.9"/>
+<circle cx="149.4" cy="218.5" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="149.4" y="153.6" text-anchor="middle" class="val">0.73</text>
+<text x="119.2" y="453" text-anchor="middle" class="tick">All AOI</text>
+<rect x="182.5" y="424.2" width="18.1" height="12.8" fill="#7f8c8d" opacity="0.9"/>
+<circle cx="191.6" cy="430.5" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="191.6" y="419.2" text-anchor="middle" class="val">0.03</text>
+<rect x="202.6" y="263.5" width="18.1" height="173.5" fill="#5dade2" opacity="0.9"/>
+<circle cx="211.7" cy="324.8" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="222.8" y="260.1" width="18.1" height="176.9" fill="#2471a3" opacity="0.9"/>
+<circle cx="231.8" cy="322.0" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="242.9" y="212.9" width="18.1" height="224.1" fill="#c0392b" opacity="0.9"/>
+<circle cx="251.9" cy="278.7" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="251.9" y="207.9" text-anchor="middle" class="val">0.58</text>
+<text x="221.8" y="453" text-anchor="middle" class="tick">Urban Core</text>
+<rect x="285.0" y="241.9" width="18.1" height="195.1" fill="#7f8c8d" opacity="0.9"/>
+<circle cx="294.1" cy="306.1" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="294.1" y="236.9" text-anchor="middle" class="val">0.51</text>
+<rect x="305.1" y="146.9" width="18.1" height="290.1" fill="#5dade2" opacity="0.9"/>
+<circle cx="314.2" cy="203.6" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="325.2" y="134.5" width="18.1" height="302.5" fill="#2471a3" opacity="0.9"/>
+<circle cx="334.3" cy="187.1" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="345.4" y="134.4" width="18.1" height="302.6" fill="#c0392b" opacity="0.9"/>
+<circle cx="354.4" cy="187.1" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="354.4" y="129.4" text-anchor="middle" class="val">0.79</text>
+<text x="324.2" y="453" text-anchor="middle" class="tick">Cropland</text>
+<rect x="387.5" y="220.7" width="18.1" height="216.3" fill="#7f8c8d" opacity="0.9"/>
+<circle cx="396.6" cy="286.3" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="396.6" y="215.7" text-anchor="middle" class="val">0.56</text>
+<rect x="407.6" y="147.5" width="18.1" height="289.5" fill="#5dade2" opacity="0.9"/>
+<circle cx="416.7" cy="204.5" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="427.8" y="137.4" width="18.1" height="299.6" fill="#2471a3" opacity="0.9"/>
+<circle cx="436.8" cy="191.2" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="447.9" y="137.0" width="18.1" height="300.0" fill="#c0392b" opacity="0.9"/>
+<circle cx="456.9" cy="190.5" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="456.9" y="132.0" text-anchor="middle" class="val">0.78</text>
+<text x="426.8" y="453" text-anchor="middle" class="tick">Bare / Veg</text>
+<rect x="165" y="106" width="136" height="32" rx="3" fill="#fff5f5" stroke="#c0392b" stroke-width="1"/>
+<text x="233" y="119" text-anchor="middle" class="val" fill="#a93226">Urban F1: 0.03 → 0.59</text>
+<text x="233" y="132" text-anchor="middle" class="val" fill="#a93226">(18× gain over SAR-only)</text>
+<rect x="544" y="92" width="410" height="345" fill="#fafbfc" stroke="#cccccc" stroke-width="0.9"/>
+<text x="544" y="82" class="ptitle">(b) Derna vs. EMSR696 (96.6% Flood Trace) &amp; UNOSAT PHR</text>
+<line x1="544" y1="437.0" x2="954" y2="437.0" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="537" y="440.5" text-anchor="end" class="tick">0.00</text>
+<line x1="544" y1="368.0" x2="954" y2="368.0" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="537" y="371.5" text-anchor="end" class="tick">0.10</text>
+<line x1="544" y1="299.0" x2="954" y2="299.0" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="537" y="302.5" text-anchor="end" class="tick">0.20</text>
+<line x1="544" y1="230.0" x2="954" y2="230.0" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="537" y="233.5" text-anchor="end" class="tick">0.30</text>
+<line x1="544" y1="161.0" x2="954" y2="161.0" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="537" y="164.5" text-anchor="end" class="tick">0.40</text>
+<line x1="544" y1="92.0" x2="954" y2="92.0" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="537" y="95.5" text-anchor="end" class="tick">0.50</text>
+<line x1="544" y1="437" x2="954" y2="437" stroke="#333" stroke-width="1.1"/>
+<line x1="544" y1="92" x2="544" y2="437" stroke="#333" stroke-width="1.1"/>
+<text x="502" y="264.5" text-anchor="middle" class="axis" transform="rotate(-90 502 264.5)">F1-Score (Solid) &amp; IoU (Dot)</text>
+<rect x="556.0" y="258.0" width="18.1" height="179.0" fill="#7f8c8d" opacity="0.9"/>
+<circle cx="565.1" cy="334.2" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="565.1" y="253.0" text-anchor="middle" class="val">0.26</text>
+<rect x="576.1" y="412.6" width="18.1" height="24.4" fill="#5dade2" opacity="0.9"/>
+<circle cx="585.2" cy="424.6" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="596.2" y="254.3" width="18.1" height="182.7" fill="#2471a3" opacity="0.9"/>
+<circle cx="605.3" cy="331.7" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="616.4" y="197.0" width="18.1" height="240.0" fill="#c0392b" opacity="0.9"/>
+<circle cx="625.4" cy="291.8" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="625.4" y="192.0" text-anchor="middle" class="val">0.35</text>
+<text x="595.2" y="453" text-anchor="middle" class="tick">EMS All</text>
+<rect x="658.5" y="299.7" width="18.1" height="137.3" fill="#7f8c8d" opacity="0.9"/>
+<circle cx="667.6" cy="360.7" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="667.6" y="294.7" text-anchor="middle" class="val">0.20</text>
+<rect x="678.6" y="426.8" width="18.1" height="10.2" fill="#5dade2" opacity="0.9"/>
+<circle cx="687.7" cy="431.9" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="698.8" y="299.2" width="18.1" height="137.8" fill="#2471a3" opacity="0.9"/>
+<circle cx="707.8" cy="360.5" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="718.9" y="257.8" width="18.1" height="179.2" fill="#c0392b" opacity="0.9"/>
+<circle cx="727.9" cy="334.0" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="727.9" y="252.8" text-anchor="middle" class="val">0.26</text>
+<text x="697.8" y="453" text-anchor="middle" class="tick">EMS Urban</text>
+<rect x="761.0" y="227.0" width="18.1" height="210.0" fill="#7f8c8d" opacity="0.9"/>
+<circle cx="770.1" cy="313.2" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="770.1" y="222.0" text-anchor="middle" class="val">0.30</text>
+<rect x="781.1" y="401.1" width="18.1" height="35.9" fill="#5dade2" opacity="0.9"/>
+<circle cx="790.2" cy="418.6" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="801.2" y="221.8" width="18.1" height="215.2" fill="#2471a3" opacity="0.9"/>
+<circle cx="810.3" cy="309.5" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="821.4" y="157.7" width="18.1" height="279.3" fill="#c0392b" opacity="0.9"/>
+<circle cx="830.4" cy="261.9" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="830.4" y="152.7" text-anchor="middle" class="val">0.40</text>
+<text x="800.2" y="453" text-anchor="middle" class="tick">EMS Wadi</text>
+<rect x="863.5" y="297.6" width="18.1" height="139.4" fill="#7f8c8d" opacity="0.9"/>
+<circle cx="872.6" cy="359.5" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="872.6" y="292.6" text-anchor="middle" class="val">0.20</text>
+<rect x="883.6" y="427.7" width="18.1" height="9.3" fill="#5dade2" opacity="0.9"/>
+<circle cx="892.7" cy="432.3" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="903.8" y="297.7" width="18.1" height="139.3" fill="#2471a3" opacity="0.9"/>
+<circle cx="912.8" cy="359.5" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<rect x="923.9" y="226.5" width="18.1" height="210.5" fill="#c0392b" opacity="0.9"/>
+<circle cx="932.9" cy="312.8" r="3.0" fill="#ffffff" stroke="#111111" stroke-width="1.2"/>
+<text x="932.9" y="221.5" text-anchor="middle" class="val">0.31</text>
+<text x="902.8" y="453" text-anchor="middle" class="tick">UNOSAT PHR</text>
+<rect x="556" y="106" width="182" height="32" rx="3" fill="#fff5f5" stroke="#c0392b" stroke-width="1"/>
+<text x="647" y="119" text-anchor="middle" class="val" fill="#a93226">S2 Water F1 = 0.035 (receded)</text>
+<text x="647" y="132" text-anchor="middle" class="val" fill="#a93226">Hybrid: +42% EMS / +61% PHR IoU</text>
+<rect x="1016" y="92" width="238" height="345" fill="#fafbfc" stroke="#cccccc" stroke-width="0.9"/>
+<text x="1016" y="82" class="ptitle">(c) Damaged Building Hit Rate (%)</text>
+<line x1="1016" y1="437.0" x2="1254" y2="437.0" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="1010" y="440.5" text-anchor="end" class="tick">0%</text>
+<line x1="1016" y1="374.3" x2="1254" y2="374.3" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="1010" y="377.8" text-anchor="end" class="tick">10%</text>
+<line x1="1016" y1="311.5" x2="1254" y2="311.5" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="1010" y="315.0" text-anchor="end" class="tick">20%</text>
+<line x1="1016" y1="248.8" x2="1254" y2="248.8" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="1010" y="252.3" text-anchor="end" class="tick">30%</text>
+<line x1="1016" y1="186.1" x2="1254" y2="186.1" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="1010" y="189.6" text-anchor="end" class="tick">40%</text>
+<line x1="1016" y1="123.4" x2="1254" y2="123.4" stroke="#e3e7ec" stroke-width="0.8"/>
+<text x="1010" y="126.9" text-anchor="end" class="tick">50%</text>
+<line x1="1016" y1="437" x2="1254" y2="437" stroke="#333" stroke-width="1.1"/>
+<line x1="1016" y1="92" x2="1016" y2="437" stroke="#333" stroke-width="1.1"/>
+<rect x="1034.0" y="433.2" width="26" height="3.8" fill="#7f8c8d" opacity="0.92"/>
+<text x="1047.0" y="428.2" text-anchor="middle" class="val">0.6%</text>
+<rect x="1064.0" y="230.1" width="26" height="206.9" fill="#c0392b" opacity="0.92"/>
+<text x="1077.0" y="225.1" text-anchor="middle" class="val">33.0%</text>
+<rect x="1094.0" y="148.1" width="26" height="288.9" fill="#e67e22" opacity="0.92"/>
+<text x="1107.0" y="143.1" text-anchor="middle" class="val">46.1%</text>
+<text x="1075.5" y="452" text-anchor="middle" class="tick">Maiduguri</text>
+<text x="1075.5" y="464" text-anchor="middle" class="tick">(n=1,837)</text>
+<rect x="1153.0" y="360.2" width="26" height="76.8" fill="#7f8c8d" opacity="0.92"/>
+<text x="1166.0" y="355.2" text-anchor="middle" class="val">12.2%</text>
+<rect x="1183.0" y="337.4" width="26" height="99.6" fill="#c0392b" opacity="0.92"/>
+<text x="1196.0" y="332.4" text-anchor="middle" class="val">15.9%</text>
+<rect x="1213.0" y="241.5" width="26" height="195.5" fill="#e67e22" opacity="0.92"/>
+<text x="1226.0" y="236.5" text-anchor="middle" class="val">31.2%</text>
+<text x="1194.5" y="452" text-anchor="middle" class="tick">Derna</text>
+<text x="1194.5" y="464" text-anchor="middle" class="tick">(n=3,979)</text>
+<rect x="1134" y="104" width="110" height="52" rx="3" fill="#fff" fill-opacity="0.93" stroke="#d0d7de"/>
+<rect x="1141" y="111" width="10" height="9" fill="#7f8c8d"/>
+<text x="1155" y="119" class="tick">SAR Only</text>
+<rect x="1141" y="126" width="10" height="9" fill="#c0392b"/>
+<text x="1155" y="134" class="tick">Hybrid Exact</text>
+<rect x="1141" y="141" width="10" height="9" fill="#e67e22"/>
+<text x="1155" y="149" class="tick">Hybrid (30 m)</text>
+<text x="640.0" y="506" text-anchor="middle" class="tick">Bars show F1-score; white circles show IoU/CSI. Panels (a) and (b) use distinct Y-scales to resolve Derna rapid-recession differences clearly.</text>
+</svg>

@@ -1,0 +1,8110 @@
+{
+  "total_shapefiles_audited": 107,
+  "gee_upload_packages": [
+    {
+      "asset_name": "EMSR696_derna_aoi",
+      "source_shp": "data/extracted/EMSR696_AOI01_GRA_PRODUCT_v1/EMSR696_AOI01_GRA_PRODUCT_areaOfInterestA_v1.shp",
+      "source_crs": "EPSG:4326 (WGS 84)",
+      "output_zip": "data/processed/gee_upload/EMSR696_derna_aoi.zip",
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "bbox_wgs84": [
+        22.519743,
+        32.656073,
+        22.687942,
+        32.807573
+      ],
+      "fields": [
+        "emsr_id",
+        "glide_no",
+        "area_id",
+        "locality",
+        "map_type"
+      ]
+    },
+    {
+      "asset_name": "EMSR696_derna_damage",
+      "source_shp": "data/extracted/EMSR696_AOI01_GRA_PRODUCT_v1/EMSR696_AOI01_GRA_PRODUCT_builtUpP_v1.shp",
+      "source_crs": "EPSG:4326 (WGS 84)",
+      "output_zip": "data/processed/gee_upload/EMSR696_derna_damage.zip",
+      "shape_type": "Point",
+      "num_shapes": 3979,
+      "bbox_wgs84": [
+        22.533466,
+        32.664321,
+        22.68461,
+        32.799914
+      ],
+      "fields": [
+        "obj_type",
+        "name",
+        "info",
+        "simplified",
+        "damage_gra",
+        "det_method",
+        "notation",
+        "or_src_id",
+        "dmg_src_id",
+        "cd_value"
+      ]
+    },
+    {
+      "asset_name": "EMSR696_derna_flood",
+      "source_shp": "data/extracted/EMSR696_AOI01_GRA_PRODUCT_v1/EMSR696_AOI01_GRA_PRODUCT_observedEventA_v1.shp",
+      "source_crs": "EPSG:4326 (WGS 84)",
+      "output_zip": "data/processed/gee_upload/EMSR696_derna_flood.zip",
+      "shape_type": "Polygon",
+      "num_shapes": 26,
+      "bbox_wgs84": [
+        22.523024,
+        32.657485,
+        22.686749,
+        32.802443
+      ],
+      "fields": [
+        "event_type",
+        "obj_desc",
+        "det_method",
+        "notation",
+        "dmg_src_id",
+        "area"
+      ]
+    },
+    {
+      "asset_name": "EMSR753_maiduguri_aoi",
+      "source_shp": "data/extracted/EMSR753_AOI01_GRA_MONIT01_v1/EMSR753_AOI01_GRA_MONIT01_areaOfInterestA_v1.shp",
+      "source_crs": "EPSG:4326 (WGS 84)",
+      "output_zip": "data/processed/gee_upload/EMSR753_maiduguri_aoi.zip",
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "bbox_wgs84": [
+        13.115377,
+        11.716951,
+        13.296228,
+        11.89568
+      ],
+      "fields": [
+        "emsr_id",
+        "glide_no",
+        "area_id",
+        "locality",
+        "map_type"
+      ]
+    },
+    {
+      "asset_name": "EMSR753_maiduguri_dam",
+      "source_shp": "data/extracted/EMSR753_AOI01_GRA_MONIT01_v1/EMSR753_AOI01_GRA_MONIT01_facilitiesL_v1.shp",
+      "source_crs": "EPSG:4326 (WGS 84)",
+      "output_zip": "data/processed/gee_upload/EMSR753_maiduguri_dam.zip",
+      "shape_type": "PolyLine",
+      "num_shapes": 1,
+      "bbox_wgs84": [
+        13.278238,
+        11.722248,
+        13.279939,
+        11.723499
+      ],
+      "fields": [
+        "obj_type",
+        "name",
+        "info",
+        "simplified",
+        "damage_gra",
+        "det_method",
+        "notation",
+        "or_src_id",
+        "dmg_src_id",
+        "cd_value"
+      ]
+    },
+    {
+      "asset_name": "EMSR753_maiduguri_damage",
+      "source_shp": "data/extracted/EMSR753_AOI01_GRA_MONIT01_v1/EMSR753_AOI01_GRA_MONIT01_builtUpA_v1.shp",
+      "source_crs": "EPSG:4326 (WGS 84)",
+      "output_zip": "data/processed/gee_upload/EMSR753_maiduguri_damage.zip",
+      "shape_type": "Polygon",
+      "num_shapes": 1837,
+      "bbox_wgs84": [
+        13.120476,
+        11.730819,
+        13.286145,
+        11.890994
+      ],
+      "fields": [
+        "obj_type",
+        "name",
+        "info",
+        "simplified",
+        "damage_gra",
+        "det_method",
+        "notation",
+        "or_src_id",
+        "dmg_src_id",
+        "cd_value",
+        "real"
+      ]
+    },
+    {
+      "asset_name": "EMSR753_maiduguri_flood",
+      "source_shp": "data/extracted/EMSR753_AOI01_GRA_MONIT01_v1/EMSR753_AOI01_GRA_MONIT01_observedEventA_v1.shp",
+      "source_crs": "EPSG:4326 (WGS 84)",
+      "output_zip": "data/processed/gee_upload/EMSR753_maiduguri_flood.zip",
+      "shape_type": "Polygon",
+      "num_shapes": 58,
+      "bbox_wgs84": [
+        13.122767,
+        11.717026,
+        13.296228,
+        11.895677
+      ],
+      "fields": [
+        "event_type",
+        "obj_desc",
+        "det_method",
+        "notation",
+        "dmg_src_id",
+        "area"
+      ]
+    },
+    {
+      "asset_name": "FL20230912LBY_derna_phr_flood",
+      "source_shp": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/PHR_20230913_FloodExtent_Derna.shp",
+      "source_crs": "EPSG:4326 (WGS 84)",
+      "output_zip": "data/processed/gee_upload/FL20230912LBY_derna_phr_flood.zip",
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "bbox_wgs84": [
+        22.576261,
+        32.659028,
+        22.654384,
+        32.774756
+      ],
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area"
+      ]
+    },
+    {
+      "asset_name": "FL20230912LBY_derna_phr_structures",
+      "source_shp": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/PHR_20230913_AffectedStructure_Derna.shp",
+      "source_crs": "EPSG:4326 (WGS 84)",
+      "output_zip": "data/processed/gee_upload/FL20230912LBY_derna_phr_structures.zip",
+      "shape_type": "Point",
+      "num_shapes": 2217,
+      "bbox_wgs84": [
+        22.622788,
+        32.751865,
+        22.653667,
+        32.773737
+      ],
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu",
+        "d_SiteID",
+        "d_SensorID",
+        "d_Confiden",
+        "d_FieldVal",
+        "d_Main_Dam",
+        "d_Grouped_",
+        "d_StaffID"
+      ]
+    },
+    {
+      "asset_name": "FL20230912LBY_derna_s2_flood",
+      "source_shp": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/S2_20230912_FloodExtent_Derna.shp",
+      "source_crs": "EPSG:4326 (WGS 84)",
+      "output_zip": "data/processed/gee_upload/FL20230912LBY_derna_s2_flood.zip",
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "bbox_wgs84": [
+        22.626344,
+        32.749977,
+        22.654384,
+        32.774756
+      ],
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ]
+    },
+    {
+      "asset_name": "FL20230912LBY_derna_s2_infra",
+      "source_shp": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/S2_20230912_AffectedInfrastructure_Derna.shp",
+      "source_crs": "EPSG:4326 (WGS 84)",
+      "output_zip": "data/processed/gee_upload/FL20230912LBY_derna_s2_infra.zip",
+      "shape_type": "Point",
+      "num_shapes": 8,
+      "bbox_wgs84": [
+        22.577038,
+        32.659456,
+        22.652217,
+        32.766848
+      ],
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu"
+      ]
+    },
+    {
+      "asset_name": "FL20240902NGA_nigeria_viirs_prebreach_flood",
+      "source_shp": "data/extracted/FL20240902NGA_satellite-detected-water-extents-from-5-to-9-september-2024-over-nigeria/FL20240902NGA_SHP/VIIRS_20240905_20240909_MaximumFloodExtent_NGA.shp",
+      "source_crs": "EPSG:4326 (WGS 84)",
+      "output_zip": "data/processed/gee_upload/FL20240902NGA_nigeria_viirs_prebreach_flood.zip",
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "bbox_wgs84": [
+        2.707716,
+        4.452384,
+        14.674944,
+        13.893984
+      ],
+      "fields": [
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode"
+      ]
+    }
+  ],
+  "all_layers": [
+    {
+      "path": "data/extracted/EMSR696_AOI01_GRA_PRODUCT_v1/EMSR696_AOI01_GRA_PRODUCT_areaOfInterestA_v1.shp",
+      "name": "EMSR696_AOI01_GRA_PRODUCT_areaOfInterestA_v1",
+      "size_bytes": 748,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.519743,
+        32.656073,
+        22.687942,
+        32.807573
+      ],
+      "bbox_wgs84": [
+        22.519743,
+        32.656073,
+        22.687942,
+        32.807573
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "emsr_id",
+        "glide_no",
+        "area_id",
+        "locality",
+        "map_type"
+      ],
+      "value_counts": {
+        "emsr_id": {
+          "EMSR696": 1
+        },
+        "glide_no": {
+          "FL-2023-000170-LBY": 1
+        },
+        "area_id": {
+          "01": 1
+        },
+        "locality": {
+          "Derna": 1
+        },
+        "map_type": {
+          "Grading": 1
+        }
+      },
+      "recommended_gee_asset": "EMSR696_derna_aoi"
+    },
+    {
+      "path": "data/extracted/EMSR696_AOI01_GRA_PRODUCT_v1/EMSR696_AOI01_GRA_PRODUCT_builtUpP_v1.shp",
+      "name": "EMSR696_AOI01_GRA_PRODUCT_builtUpP_v1",
+      "size_bytes": 111512,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 3979,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.533466,
+        32.664321,
+        22.68461,
+        32.799914
+      ],
+      "bbox_wgs84": [
+        22.533466,
+        32.664321,
+        22.68461,
+        32.799914
+      ],
+      "dbf_num_records": 3979,
+      "fields": [
+        "obj_type",
+        "name",
+        "info",
+        "simplified",
+        "damage_gra",
+        "det_method",
+        "notation",
+        "or_src_id",
+        "dmg_src_id",
+        "cd_value"
+      ],
+      "value_counts": {
+        "obj_type": {
+          "11-Residential Buildings": 3925,
+          "12-Non-residential Buildings": 54
+        },
+        "name": {
+          "Unknown": 3979
+        },
+        "info": {
+          "997-Not Applicable": 3925,
+          "127-Other non-residential buildings": 35,
+          "1280-Cemetery": 7,
+          "1263-School, university and research buildings": 7,
+          "1272-Buildings used as places of worship and for religious activities": 3,
+          "1211-Hotel buildings": 1,
+          "1264-Hospital or institutional care buildings": 1
+        },
+        "simplified": {
+          "Residential": 3925,
+          "Non residential": 46,
+          "School, university and research buildings": 7,
+          "Hospital or institutional care buildings": 1
+        },
+        "damage_gra": {
+          "Damaged": 3100,
+          "Destroyed": 876,
+          "Possibly damaged": 3
+        },
+        "det_method": {
+          "Photo-interpretation": 3979
+        },
+        "notation": {
+          "Building point": 3979
+        },
+        "or_src_id": {
+          "4": 3563,
+          "3": 363,
+          "994": 50,
+          "2": 3
+        },
+        "dmg_src_id": {
+          "4": 3592,
+          "3": 387
+        },
+        "cd_value": {
+          "Not Applicable": 3979
+        }
+      },
+      "recommended_gee_asset": "EMSR696_derna_damage"
+    },
+    {
+      "path": "data/extracted/EMSR696_AOI01_GRA_PRODUCT_v1/EMSR696_AOI01_GRA_PRODUCT_facilitiesA_v1.shp",
+      "name": "EMSR696_AOI01_GRA_PRODUCT_facilitiesA_v1",
+      "size_bytes": 2820,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 16,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.566513,
+        32.746603,
+        22.666598,
+        32.788221
+      ],
+      "bbox_wgs84": [
+        22.566513,
+        32.746603,
+        22.666598,
+        32.788221
+      ],
+      "dbf_num_records": 16,
+      "fields": [
+        "obj_type",
+        "name",
+        "info",
+        "simplified",
+        "damage_gra",
+        "det_method",
+        "notation",
+        "or_src_id",
+        "dmg_src_id",
+        "cd_value"
+      ],
+      "value_counts": {
+        "obj_type": {
+          "24-Other Civil Engineering Works": 14,
+          "215-Harbours, waterways, dams and other waterworks": 2
+        },
+        "name": {
+          "Unknown": 16
+        },
+        "info": {
+          "2411-Sports grounds": 11,
+          "2412-Other sport and recreation constructions": 3,
+          "2152-Dams": 2
+        },
+        "simplified": {
+          "Sport and recreation constructions": 14,
+          "Dam": 2
+        },
+        "damage_gra": {
+          "Possibly damaged": 10,
+          "Destroyed": 6
+        },
+        "det_method": {
+          "Photo-interpretation": 16
+        },
+        "notation": {
+          "Not Applicable": 16
+        },
+        "or_src_id": {
+          "994": 11,
+          "1": 5
+        },
+        "dmg_src_id": {
+          "4": 16
+        },
+        "cd_value": {
+          "Not Applicable": 16
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/EMSR696_AOI01_GRA_PRODUCT_v1/EMSR696_AOI01_GRA_PRODUCT_facilitiesL_v1.shp",
+      "name": "EMSR696_AOI01_GRA_PRODUCT_facilitiesL_v1",
+      "size_bytes": 1676,
+      "shape_type_code": 3,
+      "shape_type": "PolyLine",
+      "num_shapes": 7,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.521214,
+        32.658748,
+        22.668906,
+        32.793807
+      ],
+      "bbox_wgs84": [
+        22.521214,
+        32.658748,
+        22.668906,
+        32.793807
+      ],
+      "dbf_num_records": 7,
+      "fields": [
+        "obj_type",
+        "name",
+        "info",
+        "simplified",
+        "damage_gra",
+        "det_method",
+        "notation",
+        "or_src_id",
+        "dmg_src_id",
+        "cd_value"
+      ],
+      "value_counts": {
+        "obj_type": {
+          "22-Pipelines, Communication and Electricity Lines": 6,
+          "215-Harbours, waterways, dams and other waterworks": 1
+        },
+        "name": {
+          "Unknown": 7
+        },
+        "info": {
+          "2214-Long-distance electricity lines": 6,
+          "2152-Dams": 1
+        },
+        "simplified": {
+          "Long-distance pipelines or lines": 6,
+          "Dam": 1
+        },
+        "damage_gra": {
+          "Possibly damaged": 6,
+          "Destroyed": 1
+        },
+        "det_method": {
+          "Photo-interpretation": 7
+        },
+        "notation": {
+          "Not Applicable": 7
+        },
+        "or_src_id": {
+          "994": 7
+        },
+        "dmg_src_id": {
+          "4": 7
+        },
+        "cd_value": {
+          "Not Applicable": 7
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/EMSR696_AOI01_GRA_PRODUCT_v1/EMSR696_AOI01_GRA_PRODUCT_imageFootprintA_v1.shp",
+      "name": "EMSR696_AOI01_GRA_PRODUCT_imageFootprintA_v1",
+      "size_bytes": 22092,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 39,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.514424,
+        32.650789,
+        22.693294,
+        32.81178
+      ],
+      "bbox_wgs84": [
+        22.514424,
+        32.650789,
+        22.693294,
+        32.81178
+      ],
+      "dbf_num_records": 39,
+      "fields": [
+        "obj_type",
+        "or_src_id"
+      ],
+      "value_counts": {
+        "obj_type": {
+          "Not Analysed": 35,
+          "Image Footprint": 4
+        },
+        "or_src_id": {
+          "4": 36,
+          "1": 1,
+          "2": 1,
+          "3": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/EMSR696_AOI01_GRA_PRODUCT_v1/EMSR696_AOI01_GRA_PRODUCT_observedEventA_v1.shp",
+      "name": "EMSR696_AOI01_GRA_PRODUCT_observedEventA_v1",
+      "size_bytes": 34024,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 26,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.523024,
+        32.657485,
+        22.686749,
+        32.802443
+      ],
+      "bbox_wgs84": [
+        22.523024,
+        32.657485,
+        22.686749,
+        32.802443
+      ],
+      "dbf_num_records": 26,
+      "fields": [
+        "event_type",
+        "obj_desc",
+        "det_method",
+        "notation",
+        "dmg_src_id",
+        "area"
+      ],
+      "value_counts": {
+        "event_type": {
+          "5-Flood": 26
+        },
+        "obj_desc": {
+          "Flash flood": 26
+        },
+        "det_method": {
+          "Photo-interpretation": 26
+        },
+        "notation": {
+          "Flood trace": 19,
+          "Flooded area": 7
+        },
+        "dmg_src_id": {
+          "4": 26
+        },
+        "area": {
+          "1.40698950027e-001": 1,
+          "1.49789457289e-001": 1,
+          "3.15954056607e+000": 1,
+          "5.54677181767e+000": 1,
+          "4.99723591967e+000": 1,
+          "6.58880954386e-001": 1,
+          "6.68506833312e+000": 1,
+          "2.66311813280e-001": 1,
+          "4.21386127215e-001": 1,
+          "3.29627337839e-001": 1,
+          "5.48277704556e-001": 1,
+          "8.98648989902e+000": 1
+        }
+      },
+      "recommended_gee_asset": "EMSR696_derna_flood"
+    },
+    {
+      "path": "data/extracted/EMSR696_AOI01_GRA_PRODUCT_v1/EMSR696_AOI01_GRA_PRODUCT_transportationA_v1.shp",
+      "name": "EMSR696_AOI01_GRA_PRODUCT_transportationA_v1",
+      "size_bytes": 364,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.650882,
+        32.759699,
+        22.658587,
+        32.766756
+      ],
+      "bbox_wgs84": [
+        22.650882,
+        32.759699,
+        22.658587,
+        32.766756
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "obj_type",
+        "name",
+        "info",
+        "simplified",
+        "damage_gra",
+        "det_method",
+        "notation",
+        "or_src_id",
+        "dmg_src_id",
+        "cd_value"
+      ],
+      "value_counts": {
+        "obj_type": {
+          "215-Harbours, waterways, dams and other waterworks": 1
+        },
+        "name": {
+          "Derna Port": 1
+        },
+        "info": {
+          "21510-Harbours": 1
+        },
+        "simplified": {
+          "Harbour": 1
+        },
+        "damage_gra": {
+          "Damaged": 1
+        },
+        "det_method": {
+          "Photo-interpretation": 1
+        },
+        "notation": {
+          "Not Applicable": 1
+        },
+        "or_src_id": {
+          "994": 1
+        },
+        "dmg_src_id": {
+          "3": 1
+        },
+        "cd_value": {
+          "Not Applicable": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/EMSR696_AOI01_GRA_PRODUCT_v1/EMSR696_AOI01_GRA_PRODUCT_transportationL_v1.shp",
+      "name": "EMSR696_AOI01_GRA_PRODUCT_transportationL_v1",
+      "size_bytes": 62388,
+      "shape_type_code": 3,
+      "shape_type": "PolyLine",
+      "num_shapes": 348,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.520081,
+        32.656552,
+        22.684619,
+        32.804406
+      ],
+      "bbox_wgs84": [
+        22.520081,
+        32.656552,
+        22.684619,
+        32.804406
+      ],
+      "dbf_num_records": 348,
+      "fields": [
+        "obj_type",
+        "name",
+        "info",
+        "simplified",
+        "damage_gra",
+        "det_method",
+        "notation",
+        "or_src_id",
+        "dmg_src_id",
+        "cd_value"
+      ],
+      "value_counts": {
+        "obj_type": {
+          "211-Highways, Streets and Roads": 329,
+          "214-Bridges, Elevated Highways, Tunnels and Subways": 19
+        },
+        "name": {
+          "Unknown": 348
+        },
+        "info": {
+          "21122-Local Road": 253,
+          "2111-Highways": 34,
+          "21120-Primary Road": 29,
+          "2141-Bridges and elevated highways": 19,
+          "21124-Cart Track": 8,
+          "21121-Secondary Road": 5
+        },
+        "simplified": {
+          "Local roads": 253,
+          "Highway": 34,
+          "Main roads": 34,
+          "Bridges and elevated highways": 19,
+          "Tracks": 8
+        },
+        "damage_gra": {
+          "Possibly damaged": 238,
+          "Destroyed": 89,
+          "Damaged": 21
+        },
+        "det_method": {
+          "Photo-interpretation": 348
+        },
+        "notation": {
+          "Not Applicable": 348
+        },
+        "or_src_id": {
+          "994": 330,
+          "1": 18
+        },
+        "dmg_src_id": {
+          "4": 348
+        },
+        "cd_value": {
+          "Not Applicable": 348
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/EMSR753_AOI01_GRA_MONIT01_v1/EMSR753_AOI01_GRA_MONIT01_areaOfInterestA_v1.shp",
+      "name": "EMSR753_AOI01_GRA_MONIT01_areaOfInterestA_v1",
+      "size_bytes": 844,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        13.115377,
+        11.716951,
+        13.296228,
+        11.89568
+      ],
+      "bbox_wgs84": [
+        13.115377,
+        11.716951,
+        13.296228,
+        11.89568
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "emsr_id",
+        "glide_no",
+        "area_id",
+        "locality",
+        "map_type"
+      ],
+      "value_counts": {
+        "emsr_id": {
+          "EMSR753": 1
+        },
+        "glide_no": {
+          "Not Applicable": 1
+        },
+        "area_id": {
+          "01": 1
+        },
+        "locality": {
+          "Maiduguri": 1
+        },
+        "map_type": {
+          "Grading-Monit01": 1
+        }
+      },
+      "recommended_gee_asset": "EMSR753_maiduguri_aoi"
+    },
+    {
+      "path": "data/extracted/EMSR753_AOI01_GRA_MONIT01_v1/EMSR753_AOI01_GRA_MONIT01_builtUpA_v1.shp",
+      "name": "EMSR753_AOI01_GRA_MONIT01_builtUpA_v1",
+      "size_bytes": 1202192,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1837,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        13.120476,
+        11.730819,
+        13.286145,
+        11.890994
+      ],
+      "bbox_wgs84": [
+        13.120476,
+        11.730819,
+        13.286145,
+        11.890994
+      ],
+      "dbf_num_records": 1837,
+      "fields": [
+        "obj_type",
+        "name",
+        "info",
+        "simplified",
+        "damage_gra",
+        "det_method",
+        "notation",
+        "or_src_id",
+        "dmg_src_id",
+        "cd_value",
+        "real"
+      ],
+      "value_counts": {
+        "obj_type": {
+          "11-Residential Buildings": 1829,
+          "12-Non-residential Buildings": 8
+        },
+        "name": {
+          "Unknown": 1829,
+          "Monday Market": 3,
+          "University Of Maiduguri Teaching Hospital": 3,
+          "Kullogumna Primary School": 1,
+          "Federal Government College": 1
+        },
+        "info": {
+          "997-Not Applicable": 1829,
+          "123-Wholesale and retail trade buildings": 3,
+          "1264-Hospital or institutional care buildings": 3,
+          "1263-School, university and research buildings": 2
+        },
+        "simplified": {
+          "Residential": 1829,
+          "Non residential": 3,
+          "Hospital or institutional care buildings": 3,
+          "School, university and research buildings": 2
+        },
+        "damage_gra": {
+          "Possibly damaged": 1834,
+          "Damaged": 3
+        },
+        "det_method": {
+          "Photo-interpretation": 1837
+        },
+        "notation": {
+          "Building block": 1837
+        },
+        "or_src_id": {
+          "994": 1781,
+          "1": 56
+        },
+        "dmg_src_id": {
+          "3": 1187,
+          "2": 650
+        },
+        "cd_value": {
+          "Not Applicable": 1837
+        },
+        "real": {
+          "Not Applicable": 1837
+        }
+      },
+      "recommended_gee_asset": "EMSR753_maiduguri_damage"
+    },
+    {
+      "path": "data/extracted/EMSR753_AOI01_GRA_MONIT01_v1/EMSR753_AOI01_GRA_MONIT01_facilitiesA_v1.shp",
+      "name": "EMSR753_AOI01_GRA_MONIT01_facilitiesA_v1",
+      "size_bytes": 300,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        13.180764,
+        11.86235,
+        13.18144,
+        11.863106
+      ],
+      "bbox_wgs84": [
+        13.180764,
+        11.86235,
+        13.18144,
+        11.863106
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "obj_type",
+        "name",
+        "info",
+        "simplified",
+        "damage_gra",
+        "det_method",
+        "notation",
+        "or_src_id",
+        "dmg_src_id",
+        "cd_value"
+      ],
+      "value_counts": {
+        "obj_type": {
+          "24-Other Civil Engineering Works": 1
+        },
+        "name": {
+          "Unknown": 1
+        },
+        "info": {
+          "2412-Other sport and recreation constructions": 1
+        },
+        "simplified": {
+          "Sport and recreation constructions": 1
+        },
+        "damage_gra": {
+          "Possibly damaged": 1
+        },
+        "det_method": {
+          "Photo-interpretation": 1
+        },
+        "notation": {
+          "Not Applicable": 1
+        },
+        "or_src_id": {
+          "994": 1
+        },
+        "dmg_src_id": {
+          "3": 1
+        },
+        "cd_value": {
+          "Not Applicable": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/EMSR753_AOI01_GRA_MONIT01_v1/EMSR753_AOI01_GRA_MONIT01_facilitiesL_v1.shp",
+      "name": "EMSR753_AOI01_GRA_MONIT01_facilitiesL_v1",
+      "size_bytes": 220,
+      "shape_type_code": 3,
+      "shape_type": "PolyLine",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        13.278238,
+        11.722248,
+        13.279939,
+        11.723499
+      ],
+      "bbox_wgs84": [
+        13.278238,
+        11.722248,
+        13.279939,
+        11.723499
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "obj_type",
+        "name",
+        "info",
+        "simplified",
+        "damage_gra",
+        "det_method",
+        "notation",
+        "or_src_id",
+        "dmg_src_id",
+        "cd_value"
+      ],
+      "value_counts": {
+        "obj_type": {
+          "215-Harbours, waterways, dams and other waterworks": 1
+        },
+        "name": {
+          "Unknown": 1
+        },
+        "info": {
+          "2152-Dams": 1
+        },
+        "simplified": {
+          "Dam": 1
+        },
+        "damage_gra": {
+          "Destroyed": 1
+        },
+        "det_method": {
+          "Photo-interpretation": 1
+        },
+        "notation": {
+          "Not Applicable": 1
+        },
+        "or_src_id": {
+          "994": 1
+        },
+        "dmg_src_id": {
+          "2": 1
+        },
+        "cd_value": {
+          "Not Applicable": 1
+        }
+      },
+      "recommended_gee_asset": "EMSR753_maiduguri_dam"
+    },
+    {
+      "path": "data/extracted/EMSR753_AOI01_GRA_MONIT01_v1/EMSR753_AOI01_GRA_MONIT01_imageFootprintA_v1.shp",
+      "name": "EMSR753_AOI01_GRA_MONIT01_imageFootprintA_v1",
+      "size_bytes": 42424,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 30,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        13.110796,
+        11.707787,
+        13.296931,
+        11.895681
+      ],
+      "bbox_wgs84": [
+        13.110796,
+        11.707787,
+        13.296931,
+        11.895681
+      ],
+      "dbf_num_records": 30,
+      "fields": [
+        "obj_type",
+        "or_src_id"
+      ],
+      "value_counts": {
+        "obj_type": {
+          "Not Analysed": 27,
+          "Image Footprint": 3
+        },
+        "or_src_id": {
+          "3": 20,
+          "997": 8,
+          "1": 1,
+          "4": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/EMSR753_AOI01_GRA_MONIT01_v1/EMSR753_AOI01_GRA_MONIT01_observedEventA_v1.shp",
+      "name": "EMSR753_AOI01_GRA_MONIT01_observedEventA_v1",
+      "size_bytes": 588416,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 58,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        13.122767,
+        11.717026,
+        13.296228,
+        11.895677
+      ],
+      "bbox_wgs84": [
+        13.122767,
+        11.717026,
+        13.296228,
+        11.895677
+      ],
+      "dbf_num_records": 58,
+      "fields": [
+        "event_type",
+        "obj_desc",
+        "det_method",
+        "notation",
+        "dmg_src_id",
+        "area"
+      ],
+      "value_counts": {
+        "event_type": {
+          "5-Flood": 58
+        },
+        "obj_desc": {
+          "Riverine flood": 58
+        },
+        "det_method": {
+          "Photo-interpretation": 58
+        },
+        "notation": {
+          "Flooded area": 58
+        },
+        "dmg_src_id": {
+          "3": 58
+        },
+        "area": {
+          "7086.619272": 1,
+          "1.195986": 1,
+          "1.451957": 1,
+          "0.015249": 1,
+          "0.012420": 1,
+          "0.019062": 1,
+          "0.219830": 1,
+          "0.124413": 1,
+          "0.029995": 1,
+          "0.027170": 1,
+          "0.004849": 1,
+          "0.022206": 1
+        }
+      },
+      "recommended_gee_asset": "EMSR753_maiduguri_flood"
+    },
+    {
+      "path": "data/extracted/EMSR753_AOI01_GRA_MONIT01_v1/EMSR753_AOI01_GRA_MONIT01_transportationL_v1.shp",
+      "name": "EMSR753_AOI01_GRA_MONIT01_transportationL_v1",
+      "size_bytes": 471040,
+      "shape_type_code": 3,
+      "shape_type": "PolyLine",
+      "num_shapes": 2763,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        13.123591,
+        11.718291,
+        13.296204,
+        11.89566
+      ],
+      "bbox_wgs84": [
+        13.123591,
+        11.718291,
+        13.296204,
+        11.89566
+      ],
+      "dbf_num_records": 2763,
+      "fields": [
+        "obj_type",
+        "name",
+        "info",
+        "simplified",
+        "damage_gra",
+        "det_method",
+        "notation",
+        "or_src_id",
+        "dmg_src_id",
+        "cd_value"
+      ],
+      "value_counts": {
+        "obj_type": {
+          "211-Highways, Streets and Roads": 2743,
+          "212-Railways": 20
+        },
+        "name": {
+          "Unknown": 2730,
+          "Kashim Ibrahim Road": 8,
+          "Muna Kumburi GDSS": 5,
+          "B-8": 3,
+          "Shehu Laminu Way": 2,
+          "B-8800": 2,
+          "B-8801": 2,
+          "B-8802": 2,
+          "B-86": 2,
+          "Damboa Road": 2,
+          "B-8700": 1,
+          "B-81": 1
+        },
+        "info": {
+          "21122-Local Road": 2018,
+          "21124-Cart Track": 560,
+          "21121-Secondary Road": 65,
+          "21123-No Driveway": 38,
+          "21120-Primary Road": 32,
+          "2111-Highways": 30,
+          "2121-Long-distance railways": 20
+        },
+        "simplified": {
+          "Local roads": 2018,
+          "Tracks": 598,
+          "Main roads": 97,
+          "Highway": 30,
+          "Railways": 20
+        },
+        "damage_gra": {
+          "Possibly damaged": 2760,
+          "Destroyed": 3
+        },
+        "det_method": {
+          "Photo-interpretation": 2734,
+          "Not Applicable": 29
+        },
+        "notation": {
+          "Not Applicable": 2763
+        },
+        "or_src_id": {
+          "994": 2763
+        },
+        "dmg_src_id": {
+          "3": 1756,
+          "2": 1007
+        },
+        "cd_value": {
+          "Not Applicable": 2763
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/EMSR753_AOI01_GRA_PRODUCT_v1/EMSR753_AOI01_GRA_PRODUCT_areaOfInterestA_v1.shp",
+      "name": "EMSR753_AOI01_GRA_PRODUCT_areaOfInterestA_v1",
+      "size_bytes": 908,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        13.132013,
+        11.717329,
+        13.288308,
+        11.861111
+      ],
+      "bbox_wgs84": [
+        13.132013,
+        11.717329,
+        13.288308,
+        11.861111
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "emsr_id",
+        "glide_no",
+        "area_id",
+        "locality",
+        "map_type"
+      ],
+      "value_counts": {
+        "emsr_id": {
+          "EMSR753": 1
+        },
+        "glide_no": {
+          "Not Applicable": 1
+        },
+        "area_id": {
+          "01": 1
+        },
+        "locality": {
+          "Maiduguri": 1
+        },
+        "map_type": {
+          "Grading": 1
+        }
+      },
+      "recommended_gee_asset": "EMSR753_maiduguri_aoi"
+    },
+    {
+      "path": "data/extracted/EMSR753_AOI01_GRA_PRODUCT_v1/EMSR753_AOI01_GRA_PRODUCT_builtUpA_v1.shp",
+      "name": "EMSR753_AOI01_GRA_PRODUCT_builtUpA_v1",
+      "size_bytes": 435592,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 580,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        13.145931,
+        11.730819,
+        13.269184,
+        11.859848
+      ],
+      "bbox_wgs84": [
+        13.145931,
+        11.730819,
+        13.269184,
+        11.859848
+      ],
+      "dbf_num_records": 580,
+      "fields": [
+        "obj_type",
+        "name",
+        "info",
+        "simplified",
+        "damage_gra",
+        "det_method",
+        "notation",
+        "or_src_id",
+        "dmg_src_id",
+        "cd_value",
+        "real"
+      ],
+      "value_counts": {
+        "obj_type": {
+          "11-Residential Buildings": 573,
+          "12-Non-residential Buildings": 7
+        },
+        "name": {
+          "Unknown": 573,
+          "Monday Market": 3,
+          "University Of Maiduguri Teaching Hospital": 3,
+          "Kullogumna Primary School": 1
+        },
+        "info": {
+          "997-Not Applicable": 573,
+          "123-Wholesale and retail trade buildings": 3,
+          "1264-Hospital or institutional care buildings": 3,
+          "1263-School, university and research buildings": 1
+        },
+        "simplified": {
+          "Residential": 573,
+          "Non residential": 3,
+          "Hospital or institutional care buildings": 3,
+          "School, university and research buildings": 1
+        },
+        "damage_gra": {
+          "Possibly damaged": 577,
+          "Damaged": 3
+        },
+        "det_method": {
+          "Photo-interpretation": 580
+        },
+        "notation": {
+          "Building block": 580
+        },
+        "or_src_id": {
+          "994": 576,
+          "1": 4
+        },
+        "dmg_src_id": {
+          "2": 580
+        },
+        "cd_value": {
+          "Not Applicable": 580
+        },
+        "real": {
+          "Not Applicable": 580
+        }
+      },
+      "recommended_gee_asset": "EMSR753_maiduguri_damage"
+    },
+    {
+      "path": "data/extracted/EMSR753_AOI01_GRA_PRODUCT_v1/EMSR753_AOI01_GRA_PRODUCT_facilitiesL_v1.shp",
+      "name": "EMSR753_AOI01_GRA_PRODUCT_facilitiesL_v1",
+      "size_bytes": 220,
+      "shape_type_code": 3,
+      "shape_type": "PolyLine",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        13.278238,
+        11.722248,
+        13.279939,
+        11.723499
+      ],
+      "bbox_wgs84": [
+        13.278238,
+        11.722248,
+        13.279939,
+        11.723499
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "obj_type",
+        "name",
+        "info",
+        "simplified",
+        "damage_gra",
+        "det_method",
+        "notation",
+        "or_src_id",
+        "dmg_src_id",
+        "cd_value"
+      ],
+      "value_counts": {
+        "obj_type": {
+          "215-Harbours, waterways, dams and other waterworks": 1
+        },
+        "name": {
+          "Unknown": 1
+        },
+        "info": {
+          "2152-Dams": 1
+        },
+        "simplified": {
+          "Dam": 1
+        },
+        "damage_gra": {
+          "Destroyed": 1
+        },
+        "det_method": {
+          "Photo-interpretation": 1
+        },
+        "notation": {
+          "Not Applicable": 1
+        },
+        "or_src_id": {
+          "994": 1
+        },
+        "dmg_src_id": {
+          "2": 1
+        },
+        "cd_value": {
+          "Not Applicable": 1
+        }
+      },
+      "recommended_gee_asset": "EMSR753_maiduguri_dam"
+    },
+    {
+      "path": "data/extracted/EMSR753_AOI01_GRA_PRODUCT_v1/EMSR753_AOI01_GRA_PRODUCT_imageFootprintA_v1.shp",
+      "name": "EMSR753_AOI01_GRA_PRODUCT_imageFootprintA_v1",
+      "size_bytes": 156600,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 54,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        13.127426,
+        11.716881,
+        13.28875,
+        11.86569
+      ],
+      "bbox_wgs84": [
+        13.127426,
+        11.716881,
+        13.28875,
+        11.86569
+      ],
+      "dbf_num_records": 54,
+      "fields": [
+        "obj_type",
+        "or_src_id"
+      ],
+      "value_counts": {
+        "obj_type": {
+          "Not Analysed": 50,
+          "Image Footprint": 2,
+          "Not Analysed - No data": 2
+        },
+        "or_src_id": {
+          "2": 52,
+          "1": 2
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/EMSR753_AOI01_GRA_PRODUCT_v1/EMSR753_AOI01_GRA_PRODUCT_observedEventA_v1.shp",
+      "name": "EMSR753_AOI01_GRA_PRODUCT_observedEventA_v1",
+      "size_bytes": 452900,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 27,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        13.146131,
+        11.717471,
+        13.286545,
+        11.859609
+      ],
+      "bbox_wgs84": [
+        13.146131,
+        11.717471,
+        13.286545,
+        11.859609
+      ],
+      "dbf_num_records": 27,
+      "fields": [
+        "event_type",
+        "obj_desc",
+        "det_method",
+        "notation",
+        "dmg_src_id",
+        "area"
+      ],
+      "value_counts": {
+        "event_type": {
+          "5-Flood": 27
+        },
+        "obj_desc": {
+          "Riverine flood": 27
+        },
+        "det_method": {
+          "Photo-interpretation": 27
+        },
+        "notation": {
+          "Flooded area": 27
+        },
+        "dmg_src_id": {
+          "2": 27
+        },
+        "area": {
+          "2.397388": 1,
+          "0.015249": 1,
+          "0.012420": 1,
+          "0.019062": 1,
+          "0.219830": 1,
+          "0.124413": 1,
+          "0.029995": 1,
+          "0.027170": 1,
+          "0.004849": 1,
+          "0.022206": 1,
+          "0.010668": 1,
+          "0.005549": 1
+        }
+      },
+      "recommended_gee_asset": "EMSR753_maiduguri_flood"
+    },
+    {
+      "path": "data/extracted/EMSR753_AOI01_GRA_PRODUCT_v1/EMSR753_AOI01_GRA_PRODUCT_transportationL_v1.shp",
+      "name": "EMSR753_AOI01_GRA_PRODUCT_transportationL_v1",
+      "size_bytes": 123176,
+      "shape_type_code": 3,
+      "shape_type": "PolyLine",
+      "num_shapes": 742,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        13.146981,
+        11.718579,
+        13.28422,
+        11.859445
+      ],
+      "bbox_wgs84": [
+        13.146981,
+        11.718579,
+        13.28422,
+        11.859445
+      ],
+      "dbf_num_records": 742,
+      "fields": [
+        "obj_type",
+        "name",
+        "info",
+        "simplified",
+        "damage_gra",
+        "det_method",
+        "notation",
+        "or_src_id",
+        "dmg_src_id",
+        "cd_value"
+      ],
+      "value_counts": {
+        "obj_type": {
+          "211-Highways, Streets and Roads": 742
+        },
+        "name": {
+          "Unknown": 733,
+          "Kashim Ibrahim Road": 6,
+          "Muna Kumburi GDSS": 1,
+          "Damboa Road": 1,
+          "Gidan YanManguno": 1
+        },
+        "info": {
+          "21122-Local Road": 595,
+          "21124-Cart Track": 63,
+          "21121-Secondary Road": 44,
+          "2111-Highways": 14,
+          "21120-Primary Road": 14,
+          "21123-No Driveway": 12
+        },
+        "simplified": {
+          "Local roads": 595,
+          "Tracks": 75,
+          "Main roads": 58,
+          "Highway": 14
+        },
+        "damage_gra": {
+          "Possibly damaged": 739,
+          "Destroyed": 3
+        },
+        "det_method": {
+          "Photo-interpretation": 742
+        },
+        "notation": {
+          "Not Applicable": 742
+        },
+        "or_src_id": {
+          "994": 742
+        },
+        "dmg_src_id": {
+          "2": 742
+        },
+        "cd_value": {
+          "Not Applicable": 742
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/PHR_20230913_AffectedStructure_Derna.shp",
+      "name": "PHR_20230913_AffectedStructure_Derna",
+      "size_bytes": 62176,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 2217,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.622788,
+        32.751865,
+        22.653667,
+        32.773737
+      ],
+      "bbox_wgs84": [
+        22.622788,
+        32.751865,
+        22.653667,
+        32.773737
+      ],
+      "dbf_num_records": 2217,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu",
+        "d_SiteID",
+        "d_SensorID",
+        "d_Confiden",
+        "d_FieldVal",
+        "d_Main_Dam",
+        "d_Grouped_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230913": 2217
+        },
+        "SensorID": {
+          "35": 2217
+        },
+        "Main_Damag": {
+          "13": 2217
+        },
+        "d_SensorID": {
+          "Pleiades": 2217
+        }
+      },
+      "recommended_gee_asset": "FL20230912LBY_derna_phr_structures"
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/PHR_20230913_AnalysisExtent_Al_Tamimi.shp",
+      "name": "PHR_20230913_AnalysisExtent_Al_Tamimi",
+      "size_bytes": 332,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        23.01973,
+        32.304061,
+        23.141618,
+        32.472386
+      ],
+      "bbox_wgs84": [
+        23.01973,
+        32.304061,
+        23.141618,
+        32.472386
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_SensorID",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230913": 1
+        },
+        "SensorID": {
+          "35": 1
+        },
+        "Area_m2": {
+          "1.46713223317e+08": 1
+        },
+        "GlobalID": {
+          "{4BF776C3-4CC6-4B41-BA9C-73FEA285398A}": 1
+        },
+        "StaffID": {
+          "219": 1
+        },
+        "EventCode": {
+          "FL20230912LBY": 1
+        },
+        "Area_ha": {
+          "1.46713e+04": 1
+        },
+        "SHAPE_Leng": {
+          "4.54143082122e-01": 1
+        },
+        "SHAPE_Area": {
+          "1.40606013378e-02": 1
+        },
+        "d_SensorID": {
+          "Pleiades": 1
+        },
+        "d_StaffID": {
+          "SS": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/PHR_20230913_DamagedStructure_Al_Tamimi.shp",
+      "name": "PHR_20230913_DamagedStructure_Al_Tamimi",
+      "size_bytes": 3684,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 128,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        23.050874,
+        32.323127,
+        23.100592,
+        32.447172
+      ],
+      "bbox_wgs84": [
+        23.050874,
+        32.323127,
+        23.100592,
+        32.447172
+      ],
+      "dbf_num_records": 128,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu",
+        "d_SiteID",
+        "d_SensorID",
+        "d_Confiden",
+        "d_FieldVal",
+        "d_Main_Dam",
+        "d_Grouped_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230913": 128
+        },
+        "SensorID": {
+          "35": 128
+        },
+        "Main_Damag": {
+          "13": 112,
+          "4": 16
+        },
+        "d_SensorID": {
+          "Pleiades": 128
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/PHR_20230913_FloodExtent_Al_Tamimi.shp",
+      "name": "PHR_20230913_FloodExtent_Al_Tamimi",
+      "size_bytes": 29797884,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        23.022546,
+        32.311578,
+        23.141617,
+        32.449047
+      ],
+      "bbox_wgs84": [
+        23.022546,
+        32.311578,
+        23.141617,
+        32.449047
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "1": 1
+        },
+        "Sensor_ID": {
+          "35": 1
+        },
+        "Sensor_Dat": {
+          "20230913": 1
+        },
+        "Water_Stat": {
+          "1": 1
+        },
+        "Area_m2": {
+          "1.90559759831e+07": 1
+        },
+        "Area_ha": {
+          "1.90559759831e+03": 1
+        },
+        "SHAPE_Area": {
+          "1.82614995926e-03": 1
+        },
+        "d_Water_Cl": {
+          "Flood Water": 1
+        },
+        "d_Sensor_I": {
+          "Pleiades": 1
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/PHR_20230913_FloodExtent_Derna.shp",
+      "name": "PHR_20230913_FloodExtent_Derna",
+      "size_bytes": 15740,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.576261,
+        32.659028,
+        22.654384,
+        32.774756
+      ],
+      "bbox_wgs84": [
+        22.576261,
+        32.659028,
+        22.654384,
+        32.774756
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "1": 1
+        },
+        "Sensor_ID": {
+          "44": 1
+        },
+        "Sensor_Dat": {
+          "20230912": 1
+        },
+        "Water_Stat": {
+          "1": 1
+        },
+        "Area_m2": {
+          "4.96311036745e+06": 1
+        },
+        "Area_ha": {
+          "4.96311036745e+02": 1
+        },
+        "SHAPE_Area": {
+          "4.77496275708e-04": 1
+        }
+      },
+      "recommended_gee_asset": "FL20230912LBY_derna_phr_flood"
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/PT_20230914_AnalysisExtent_Bujarrar.shp",
+      "name": "PT_20230914_AnalysisExtent_Bujarrar",
+      "size_bytes": 236,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.514612,
+        32.474375,
+        20.563473,
+        32.502937
+      ],
+      "bbox_wgs84": [
+        20.514612,
+        32.474375,
+        20.563473,
+        32.502937
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_SensorID",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230914": 1
+        },
+        "SensorID": {
+          "49": 1
+        },
+        "Area_m2": {
+          "1.18395318848e+07": 1
+        },
+        "GlobalID": {
+          "{98327A0F-D7A3-4358-B699-EC1030A48024}": 1
+        },
+        "StaffID": {
+          "55": 1
+        },
+        "EventCode": {
+          "FL20230912LBY": 1
+        },
+        "Area_ha": {
+          "1.18395e+03": 1
+        },
+        "Shape_Leng": {
+          "1.41614213695e-01": 1
+        },
+        "Shape_Area": {
+          "1.13589067725e-03": 1
+        },
+        "d_SensorID": {
+          "PlanetLabs": 1
+        },
+        "d_StaffID": {
+          "VG": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/PT_20230914_CloudObstruction_Bujarrar.shp",
+      "name": "PT_20230914_CloudObstruction_Bujarrar",
+      "size_bytes": 15268,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 12,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.516719,
+        32.47609,
+        20.553863,
+        32.499249
+      ],
+      "bbox_wgs84": [
+        20.516719,
+        32.47609,
+        20.553863,
+        32.499249
+      ],
+      "dbf_num_records": 12,
+      "fields": [
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "Staff_ID",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_Confiden",
+        "d_SensorID",
+        "d_FieldVal",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorID": {
+          "0": 12
+        },
+        "Area_m2": {
+          "1.14908072014e+05": 1,
+          "2.35271119341e+05": 1,
+          "1.81423300080e+05": 1,
+          "3.83726564997e+04": 1,
+          "8.22600752060e+04": 1,
+          "1.80293897273e+05": 1,
+          "5.41940066439e+03": 1,
+          "2.64346557464e+04": 1,
+          "7.98668441847e+03": 1,
+          "4.43850051110e+03": 1,
+          "1.94589300987e+03": 1,
+          "2.39093169807e+04": 1
+        },
+        "Area_ha": {
+          "1.14908e+01": 1,
+          "2.35271e+01": 1,
+          "1.81423e+01": 1,
+          "3.83727e+00": 1,
+          "8.22601e+00": 1,
+          "1.80294e+01": 1,
+          "5.41940e-01": 1,
+          "2.64347e+00": 1,
+          "7.98668e-01": 1,
+          "4.43850e-01": 1,
+          "1.94589e-01": 1,
+          "2.39093e+00": 1
+        },
+        "Shape_Area": {
+          "1.10256130090e-05": 1,
+          "2.25740991531e-05": 1,
+          "1.74062664029e-05": 1,
+          "3.68180889769e-06": 1,
+          "7.89289169859e-06": 1,
+          "1.72981770480e-05": 1,
+          "5.19966629281e-07": 1,
+          "2.53614739921e-06": 1,
+          "7.66253346737e-07": 1,
+          "4.25835928905e-07": 1,
+          "1.86674968525e-07": 1,
+          "2.29363009141e-06": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/PT_20230914_FloodWater_Bujarrar.shp",
+      "name": "PT_20230914_FloodWater_Bujarrar",
+      "size_bytes": 18292,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 34,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.508459,
+        32.491183,
+        20.577557,
+        32.522178
+      ],
+      "bbox_wgs84": [
+        20.508459,
+        32.491183,
+        20.577557,
+        32.522178
+      ],
+      "dbf_num_records": 34,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "2": 34
+        },
+        "Sensor_ID": {
+          "49": 34
+        },
+        "Sensor_Dat": {
+          "20230914": 34
+        },
+        "Water_Stat": {
+          "1": 34
+        },
+        "Area_m2": {
+          "2.34952146583e+04": 1,
+          "2.53861516391e+03": 1,
+          "2.58992960465e+03": 1,
+          "3.12094127311e+03": 1,
+          "3.74663233414e+03": 1,
+          "1.09751837837e+04": 1,
+          "7.88912157106e+02": 1,
+          "2.34815393802e+05": 1,
+          "5.11527706347e+02": 1,
+          "2.55798878855e+03": 1,
+          "3.46380290354e+03": 1,
+          "6.12937428364e+02": 1
+        },
+        "Area_ha": {
+          "2.34952146583e+00": 1,
+          "2.53861516391e-01": 1,
+          "2.58992960465e-01": 1,
+          "3.12094127311e-01": 1,
+          "3.74663233414e-01": 1,
+          "1.09751837837e+00": 1,
+          "7.88912157106e-02": 1,
+          "2.34815393802e+01": 1,
+          "5.11527706347e-02": 1,
+          "2.55798878855e-01": 1,
+          "3.46380290354e-01": 1,
+          "6.12937428364e-02": 1
+        },
+        "Shape_Area": {
+          "2.25455448600e-06": 1,
+          "2.43604581267e-07": 1,
+          "2.48534041450e-07": 1,
+          "2.99491757428e-07": 1,
+          "3.59536215670e-07": 1,
+          "1.05318306316e-06": 1,
+          "7.56999468495e-08": 1,
+          "2.25316679509e-05": 1,
+          "4.90847783767e-08": 1,
+          "2.45457387988e-07": 1,
+          "3.32381163939e-07": 1,
+          "5.88129270559e-08": 1
+        },
+        "d_Water_Cl": {
+          "Satellite Detected Water / Possible Saturated Soil": 34
+        },
+        "d_Sensor_I": {
+          "PlanetLabs": 34
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 34
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/PT_20230917_AnalysisExtent_AlMabni.shp",
+      "name": "PT_20230917_AnalysisExtent_AlMabni",
+      "size_bytes": 236,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.430666,
+        32.420108,
+        20.524105,
+        32.511564
+      ],
+      "bbox_wgs84": [
+        20.430666,
+        32.420108,
+        20.524105,
+        32.511564
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_SensorID",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230917": 1
+        },
+        "SensorID": {
+          "49": 1
+        },
+        "Area_m2": {
+          "4.30740752394e+07": 1
+        },
+        "GlobalID": {
+          "{CE750E0C-0B03-4166-82CC-E6C624E49826}": 1
+        },
+        "StaffID": {
+          "55": 1
+        },
+        "EventCode": {
+          "FL20230912LBY": 1
+        },
+        "Area_ha": {
+          "4.30741e+03": 1
+        },
+        "SHAPE_Leng": {
+          "2.91468363558e-01": 1
+        },
+        "SHAPE_Area": {
+          "4.13119910890e-03": 1
+        },
+        "d_SensorID": {
+          "PlanetLabs": 1
+        },
+        "d_StaffID": {
+          "VG": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/PT_20230917_AnalysisExtent_Tocra.shp",
+      "name": "PT_20230917_AnalysisExtent_Tocra",
+      "size_bytes": 268,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.513223,
+        32.485357,
+        20.624848,
+        32.553034
+      ],
+      "bbox_wgs84": [
+        20.513223,
+        32.485357,
+        20.624848,
+        32.553034
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_SensorID",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230917": 1
+        },
+        "SensorID": {
+          "49": 1
+        },
+        "Area_m2": {
+          "4.41476133778e+07": 1
+        },
+        "GlobalID": {
+          "{7830BEE1-70D5-4609-ACD0-F6586B103A58}": 1
+        },
+        "StaffID": {
+          "55": 1
+        },
+        "EventCode": {
+          "FL20230912LBY": 1
+        },
+        "Area_ha": {
+          "4.41476e+03": 1
+        },
+        "SHAPE_Leng": {
+          "2.88785675413e-01": 1
+        },
+        "SHAPE_Area": {
+          "4.23688830923e-03": 1
+        },
+        "d_SensorID": {
+          "PlanetLabs": 1
+        },
+        "d_StaffID": {
+          "VG": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/PT_20230917_CloudObstruction_AlMabni.shp",
+      "name": "PT_20230917_CloudObstruction_AlMabni",
+      "size_bytes": 100,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 0,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        0.0,
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "bbox_wgs84": [
+        0.0,
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "dbf_num_records": 0,
+      "fields": [
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "Staff_ID",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_Confiden",
+        "d_SensorID",
+        "d_FieldVal",
+        "d_StaffID"
+      ],
+      "value_counts": {},
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/PT_20230917_CloudObstruction_Tocra.shp",
+      "name": "PT_20230917_CloudObstruction_Tocra",
+      "size_bytes": 100,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 0,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        0.0,
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "bbox_wgs84": [
+        0.0,
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "dbf_num_records": 0,
+      "fields": [
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "Staff_ID",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_Confiden",
+        "d_SensorID",
+        "d_FieldVal",
+        "d_StaffID"
+      ],
+      "value_counts": {},
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/PT_20230917_DamageSites_Tocra.shp",
+      "name": "PT_20230917_DamageSites_Tocra",
+      "size_bytes": 212,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 4,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.557678,
+        32.530312,
+        20.559332,
+        32.530598
+      ],
+      "bbox_wgs84": [
+        20.557678,
+        32.530312,
+        20.559332,
+        32.530598
+      ],
+      "dbf_num_records": 4,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu",
+        "d_SiteID",
+        "d_SensorID",
+        "d_Confiden",
+        "d_FieldVal",
+        "d_Main_Dam",
+        "d_Grouped_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230917": 4
+        },
+        "SensorID": {
+          "49": 4
+        },
+        "Main_Damag": {
+          "4": 4
+        },
+        "d_SensorID": {
+          "PlanetLabs": 4
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/PT_20230917_FloodWater_AlMabni.shp",
+      "name": "PT_20230917_FloodWater_AlMabni",
+      "size_bytes": 39244,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 77,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.437838,
+        32.430309,
+        20.519922,
+        32.508214
+      ],
+      "bbox_wgs84": [
+        20.437838,
+        32.430309,
+        20.519922,
+        32.508214
+      ],
+      "dbf_num_records": 77,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "2": 77
+        },
+        "Sensor_ID": {
+          "49": 77
+        },
+        "Sensor_Dat": {
+          "20230917": 77
+        },
+        "Water_Stat": {
+          "1": 77
+        },
+        "Area_m2": {
+          "1.26610461602e+03": 1,
+          "4.25471907266e+03": 1,
+          "4.97020547290e+03": 1,
+          "9.57204437797e+02": 1,
+          "1.28463866694e+03": 1,
+          "2.54069632159e+02": 1,
+          "1.79161512202e+02": 1,
+          "8.29563350868e+02": 1,
+          "6.70312503837e+02": 1,
+          "2.81789620411e+04": 1,
+          "1.00990362143e+03": 1,
+          "3.70891329088e+02": 1
+        },
+        "Area_ha": {
+          "1.26610461602e-01": 1,
+          "4.25471907266e-01": 1,
+          "4.97020547290e-01": 1,
+          "9.57204437797e-02": 1,
+          "1.28463866694e-01": 1,
+          "2.54069632159e-02": 1,
+          "1.79161512202e-02": 1,
+          "8.29563350868e-02": 1,
+          "6.70312503837e-02": 1,
+          "2.81789620411e+00": 1,
+          "1.00990362143e-01": 1,
+          "3.70891329088e-02": 1
+        },
+        "SHAPE_Area": {
+          "1.21434899681e-07": 1,
+          "4.08090191017e-07": 1,
+          "4.76753892527e-07": 1,
+          "9.18150819168e-08": 1,
+          "1.23221845233e-07": 1,
+          "2.43682828642e-08": 1,
+          "1.71837475810e-08": 1,
+          "7.95692712210e-08": 1,
+          "6.42867784027e-08": 1,
+          "2.70217652066e-06": 1,
+          "9.68455838067e-08": 1,
+          "3.55691640071e-08": 1
+        },
+        "d_Water_Cl": {
+          "Satellite Detected Water / Possible Saturated Soil": 77
+        },
+        "d_Sensor_I": {
+          "PlanetLabs": 77
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 77
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/PT_20230917_FloodWater_Tocra.shp",
+      "name": "PT_20230917_FloodWater_Tocra",
+      "size_bytes": 3756,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 11,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.529728,
+        32.510623,
+        20.591589,
+        32.545865
+      ],
+      "bbox_wgs84": [
+        20.529728,
+        32.510623,
+        20.591589,
+        32.545865
+      ],
+      "dbf_num_records": 11,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "2": 11
+        },
+        "Sensor_ID": {
+          "49": 11
+        },
+        "Sensor_Dat": {
+          "20230917": 11
+        },
+        "Water_Stat": {
+          "1": 11
+        },
+        "Area_m2": {
+          "4.50520204306e+04": 1,
+          "1.18217358049e+03": 1,
+          "6.31672681073e+03": 1,
+          "4.66373403777e+02": 1,
+          "8.27776351646e+02": 1,
+          "2.12641921082e+03": 1,
+          "5.84858859120e+02": 1,
+          "6.20421323368e+02": 1,
+          "1.32646326861e+04": 1,
+          "4.06860970102e+03": 1,
+          "5.67501170562e+02": 1
+        },
+        "Area_ha": {
+          "4.50520204306e+00": 1,
+          "1.18217358049e-01": 1,
+          "6.31672681073e-01": 1,
+          "4.66373403777e-02": 1,
+          "8.27776351646e-02": 1,
+          "2.12641921082e-01": 1,
+          "5.84858859120e-02": 1,
+          "6.20421323368e-02": 1,
+          "1.32646326861e+00": 1,
+          "4.06860970102e-01": 1,
+          "5.67501170562e-02": 1
+        },
+        "SHAPE_Area": {
+          "4.32437081076e-06": 1,
+          "1.13475781466e-07": 1,
+          "6.06191808783e-07": 1,
+          "4.47720459563e-08": 1,
+          "7.94671845599e-08": 1,
+          "2.04138518666e-07": 1,
+          "5.61478351966e-08": 1,
+          "5.95433676976e-08": 1,
+          "1.27300671480e-06": 1,
+          "3.90470773399e-07": 1,
+          "5.44814202165e-08": 1
+        },
+        "d_Water_Cl": {
+          "Satellite Detected Water / Possible Saturated Soil": 11
+        },
+        "d_Sensor_I": {
+          "PlanetLabs": 11
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 11
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/S2_20230912_AffectedInfrastructure_Derna.shp",
+      "name": "S2_20230912_AffectedInfrastructure_Derna",
+      "size_bytes": 324,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 8,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.577038,
+        32.659456,
+        22.652217,
+        32.766848
+      ],
+      "bbox_wgs84": [
+        22.577038,
+        32.659456,
+        22.652217,
+        32.766848
+      ],
+      "dbf_num_records": 8,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu"
+      ],
+      "value_counts": {
+        "SiteID": {
+          "22": 5,
+          "48": 2,
+          "49": 1
+        },
+        "SensorDate": {
+          "20230912": 8
+        },
+        "SensorID": {
+          "44": 8
+        },
+        "Confidence": {
+          "4": 8
+        },
+        "FieldValid": {
+          "0": 8
+        },
+        "Main_Damag": {
+          "13": 8
+        },
+        "Grouped_Da": {
+          "1": 8
+        },
+        "StaffID": {
+          "18": 8
+        },
+        "EventCode": {
+          "FL20230912LBY": 8
+        },
+        "ImageID_Nu": {
+          "0": 8
+        }
+      },
+      "recommended_gee_asset": "FL20230912LBY_derna_s2_infra"
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/S2_20230912_AffectedStructure_Derna.shp",
+      "name": "S2_20230912_AffectedStructure_Derna",
+      "size_bytes": 61140,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 2180,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.626468,
+        32.751865,
+        22.653667,
+        32.773737
+      ],
+      "bbox_wgs84": [
+        22.626468,
+        32.751865,
+        22.653667,
+        32.773737
+      ],
+      "dbf_num_records": 2180,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu",
+        "d_SiteID",
+        "d_SensorID",
+        "d_Confiden",
+        "d_FieldVal",
+        "d_Main_Dam",
+        "d_Grouped_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230912": 2180
+        },
+        "SensorID": {
+          "44": 2180
+        },
+        "Main_Damag": {
+          "13": 2180
+        },
+        "d_SensorID": {
+          "Sentinel-2": 2180
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/S2_20230912_AnalysisExtent_Derna.shp",
+      "name": "S2_20230912_AnalysisExtent_Derna",
+      "size_bytes": 236,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.622385,
+        32.744461,
+        22.6598,
+        32.778413
+      ],
+      "bbox_wgs84": [
+        22.622385,
+        32.744461,
+        22.6598,
+        32.778413
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "Area_ha"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230912": 1
+        },
+        "SensorID": {
+          "44": 1
+        },
+        "Area_m2": {
+          "1.19081663310e+07": 1
+        },
+        "GlobalID": {
+          "{69C98F8F-D656-46B8-A759-1D3FC4F46058}": 1
+        },
+        "StaffID": {
+          "18": 1
+        },
+        "EventCode": {
+          "Fl20230912LBY": 1
+        },
+        "SHAPE_Leng": {
+          "1.35548117013e-01": 1
+        },
+        "SHAPE_Area": {
+          "1.14592135006e-03": 1
+        },
+        "Area_ha": {
+          "1.19082e+01": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/S2_20230912_CloudObstruction_Derna.shp",
+      "name": "S2_20230912_CloudObstruction_Derna",
+      "size_bytes": 343124,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.56467,
+        32.690966,
+        22.725467,
+        32.803811
+      ],
+      "bbox_wgs84": [
+        22.56467,
+        32.690966,
+        22.725467,
+        32.803811
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Shape_Leng",
+        "Shape_Area",
+        "Area_ha",
+        "Staff_ID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230912": 1
+        },
+        "SensorID": {
+          "44": 1
+        },
+        "Area_m2": {
+          "2.78274375021e+07": 1
+        },
+        "Shape_Area": {
+          "2.67748869872e-03": 1
+        },
+        "Area_ha": {
+          "2.78274e+03": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_derna_city/FL20230912LBY_SHP/S2_20230912_FloodExtent_Derna.shp",
+      "name": "S2_20230912_FloodExtent_Derna",
+      "size_bytes": 10188,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.626344,
+        32.749977,
+        22.654384,
+        32.774756
+      ],
+      "bbox_wgs84": [
+        22.626344,
+        32.749977,
+        22.654384,
+        32.774756
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "1": 1
+        },
+        "Sensor_ID": {
+          "44": 1
+        },
+        "Sensor_Dat": {
+          "20230912": 1
+        },
+        "Water_Stat": {
+          "1": 1
+        },
+        "Area_m2": {
+          "3.15219392215e+06": 1
+        },
+        "Area_ha": {
+          "3.15219392215e+02": 1
+        },
+        "SHAPE_Area": {
+          "3.03347260192e-04": 1
+        },
+        "d_Water_Cl": {
+          "Flood Water": 1
+        },
+        "d_Sensor_I": {
+          "Sentinel-2": 1
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 1
+        }
+      },
+      "recommended_gee_asset": "FL20230912LBY_derna_s2_flood"
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/PHR_20230913_AffectedStructure_Derna.shp",
+      "name": "PHR_20230913_AffectedStructure_Derna",
+      "size_bytes": 62176,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 2217,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.622788,
+        32.751865,
+        22.653667,
+        32.773737
+      ],
+      "bbox_wgs84": [
+        22.622788,
+        32.751865,
+        22.653667,
+        32.773737
+      ],
+      "dbf_num_records": 2217,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu",
+        "d_SiteID",
+        "d_SensorID",
+        "d_Confiden",
+        "d_FieldVal",
+        "d_Main_Dam",
+        "d_Grouped_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230913": 2217
+        },
+        "SensorID": {
+          "35": 2217
+        },
+        "Main_Damag": {
+          "13": 2217
+        },
+        "d_SensorID": {
+          "Pleiades": 2217
+        }
+      },
+      "recommended_gee_asset": "FL20230912LBY_derna_phr_structures"
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/PHR_20230913_AnalysisExtent_Al_Tamimi.shp",
+      "name": "PHR_20230913_AnalysisExtent_Al_Tamimi",
+      "size_bytes": 332,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        23.01973,
+        32.304061,
+        23.141618,
+        32.472386
+      ],
+      "bbox_wgs84": [
+        23.01973,
+        32.304061,
+        23.141618,
+        32.472386
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_SensorID",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230913": 1
+        },
+        "SensorID": {
+          "35": 1
+        },
+        "Area_m2": {
+          "1.46713223317e+08": 1
+        },
+        "GlobalID": {
+          "{4BF776C3-4CC6-4B41-BA9C-73FEA285398A}": 1
+        },
+        "StaffID": {
+          "219": 1
+        },
+        "EventCode": {
+          "FL20230912LBY": 1
+        },
+        "Area_ha": {
+          "1.46713e+04": 1
+        },
+        "SHAPE_Leng": {
+          "4.54143082122e-01": 1
+        },
+        "SHAPE_Area": {
+          "1.40606013378e-02": 1
+        },
+        "d_SensorID": {
+          "Pleiades": 1
+        },
+        "d_StaffID": {
+          "SS": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/PHR_20230913_DamagedStructure_Al_Tamimi.shp",
+      "name": "PHR_20230913_DamagedStructure_Al_Tamimi",
+      "size_bytes": 3684,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 128,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        23.050874,
+        32.323127,
+        23.100592,
+        32.447172
+      ],
+      "bbox_wgs84": [
+        23.050874,
+        32.323127,
+        23.100592,
+        32.447172
+      ],
+      "dbf_num_records": 128,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu",
+        "d_SiteID",
+        "d_SensorID",
+        "d_Confiden",
+        "d_FieldVal",
+        "d_Main_Dam",
+        "d_Grouped_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230913": 128
+        },
+        "SensorID": {
+          "35": 128
+        },
+        "Main_Damag": {
+          "13": 112,
+          "4": 16
+        },
+        "d_SensorID": {
+          "Pleiades": 128
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/PHR_20230913_FloodExtent_Al_Tamimi.shp",
+      "name": "PHR_20230913_FloodExtent_Al_Tamimi",
+      "size_bytes": 29797884,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        23.022546,
+        32.311578,
+        23.141617,
+        32.449047
+      ],
+      "bbox_wgs84": [
+        23.022546,
+        32.311578,
+        23.141617,
+        32.449047
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "1": 1
+        },
+        "Sensor_ID": {
+          "35": 1
+        },
+        "Sensor_Dat": {
+          "20230913": 1
+        },
+        "Water_Stat": {
+          "1": 1
+        },
+        "Area_m2": {
+          "1.90559759831e+07": 1
+        },
+        "Area_ha": {
+          "1.90559759831e+03": 1
+        },
+        "SHAPE_Area": {
+          "1.82614995926e-03": 1
+        },
+        "d_Water_Cl": {
+          "Flood Water": 1
+        },
+        "d_Sensor_I": {
+          "Pleiades": 1
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/PHR_20230913_FloodExtent_Derna.shp",
+      "name": "PHR_20230913_FloodExtent_Derna",
+      "size_bytes": 15740,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.576261,
+        32.659028,
+        22.654384,
+        32.774756
+      ],
+      "bbox_wgs84": [
+        22.576261,
+        32.659028,
+        22.654384,
+        32.774756
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "1": 1
+        },
+        "Sensor_ID": {
+          "44": 1
+        },
+        "Sensor_Dat": {
+          "20230912": 1
+        },
+        "Water_Stat": {
+          "1": 1
+        },
+        "Area_m2": {
+          "4.96311036745e+06": 1
+        },
+        "Area_ha": {
+          "4.96311036745e+02": 1
+        },
+        "SHAPE_Area": {
+          "4.77496275708e-04": 1
+        }
+      },
+      "recommended_gee_asset": "FL20230912LBY_derna_phr_flood"
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/PT_20230914_AnalysisExtent_Bujarrar.shp",
+      "name": "PT_20230914_AnalysisExtent_Bujarrar",
+      "size_bytes": 236,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.514612,
+        32.474375,
+        20.563473,
+        32.502937
+      ],
+      "bbox_wgs84": [
+        20.514612,
+        32.474375,
+        20.563473,
+        32.502937
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_SensorID",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230914": 1
+        },
+        "SensorID": {
+          "49": 1
+        },
+        "Area_m2": {
+          "1.18395318848e+07": 1
+        },
+        "GlobalID": {
+          "{98327A0F-D7A3-4358-B699-EC1030A48024}": 1
+        },
+        "StaffID": {
+          "55": 1
+        },
+        "EventCode": {
+          "FL20230912LBY": 1
+        },
+        "Area_ha": {
+          "1.18395e+03": 1
+        },
+        "Shape_Leng": {
+          "1.41614213695e-01": 1
+        },
+        "Shape_Area": {
+          "1.13589067725e-03": 1
+        },
+        "d_SensorID": {
+          "PlanetLabs": 1
+        },
+        "d_StaffID": {
+          "VG": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/PT_20230914_CloudObstruction_Bujarrar.shp",
+      "name": "PT_20230914_CloudObstruction_Bujarrar",
+      "size_bytes": 15268,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 12,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.516719,
+        32.47609,
+        20.553863,
+        32.499249
+      ],
+      "bbox_wgs84": [
+        20.516719,
+        32.47609,
+        20.553863,
+        32.499249
+      ],
+      "dbf_num_records": 12,
+      "fields": [
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "Staff_ID",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_Confiden",
+        "d_SensorID",
+        "d_FieldVal",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorID": {
+          "0": 12
+        },
+        "Area_m2": {
+          "1.14908072014e+05": 1,
+          "2.35271119341e+05": 1,
+          "1.81423300080e+05": 1,
+          "3.83726564997e+04": 1,
+          "8.22600752060e+04": 1,
+          "1.80293897273e+05": 1,
+          "5.41940066439e+03": 1,
+          "2.64346557464e+04": 1,
+          "7.98668441847e+03": 1,
+          "4.43850051110e+03": 1,
+          "1.94589300987e+03": 1,
+          "2.39093169807e+04": 1
+        },
+        "Area_ha": {
+          "1.14908e+01": 1,
+          "2.35271e+01": 1,
+          "1.81423e+01": 1,
+          "3.83727e+00": 1,
+          "8.22601e+00": 1,
+          "1.80294e+01": 1,
+          "5.41940e-01": 1,
+          "2.64347e+00": 1,
+          "7.98668e-01": 1,
+          "4.43850e-01": 1,
+          "1.94589e-01": 1,
+          "2.39093e+00": 1
+        },
+        "Shape_Area": {
+          "1.10256130090e-05": 1,
+          "2.25740991531e-05": 1,
+          "1.74062664029e-05": 1,
+          "3.68180889769e-06": 1,
+          "7.89289169859e-06": 1,
+          "1.72981770480e-05": 1,
+          "5.19966629281e-07": 1,
+          "2.53614739921e-06": 1,
+          "7.66253346737e-07": 1,
+          "4.25835928905e-07": 1,
+          "1.86674968525e-07": 1,
+          "2.29363009141e-06": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/PT_20230914_FloodWater_Bujarrar.shp",
+      "name": "PT_20230914_FloodWater_Bujarrar",
+      "size_bytes": 18292,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 34,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.508459,
+        32.491183,
+        20.577557,
+        32.522178
+      ],
+      "bbox_wgs84": [
+        20.508459,
+        32.491183,
+        20.577557,
+        32.522178
+      ],
+      "dbf_num_records": 34,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "2": 34
+        },
+        "Sensor_ID": {
+          "49": 34
+        },
+        "Sensor_Dat": {
+          "20230914": 34
+        },
+        "Water_Stat": {
+          "1": 34
+        },
+        "Area_m2": {
+          "2.34952146583e+04": 1,
+          "2.53861516391e+03": 1,
+          "2.58992960465e+03": 1,
+          "3.12094127311e+03": 1,
+          "3.74663233414e+03": 1,
+          "1.09751837837e+04": 1,
+          "7.88912157106e+02": 1,
+          "2.34815393802e+05": 1,
+          "5.11527706347e+02": 1,
+          "2.55798878855e+03": 1,
+          "3.46380290354e+03": 1,
+          "6.12937428364e+02": 1
+        },
+        "Area_ha": {
+          "2.34952146583e+00": 1,
+          "2.53861516391e-01": 1,
+          "2.58992960465e-01": 1,
+          "3.12094127311e-01": 1,
+          "3.74663233414e-01": 1,
+          "1.09751837837e+00": 1,
+          "7.88912157106e-02": 1,
+          "2.34815393802e+01": 1,
+          "5.11527706347e-02": 1,
+          "2.55798878855e-01": 1,
+          "3.46380290354e-01": 1,
+          "6.12937428364e-02": 1
+        },
+        "Shape_Area": {
+          "2.25455448600e-06": 1,
+          "2.43604581267e-07": 1,
+          "2.48534041450e-07": 1,
+          "2.99491757428e-07": 1,
+          "3.59536215670e-07": 1,
+          "1.05318306316e-06": 1,
+          "7.56999468495e-08": 1,
+          "2.25316679509e-05": 1,
+          "4.90847783767e-08": 1,
+          "2.45457387988e-07": 1,
+          "3.32381163939e-07": 1,
+          "5.88129270559e-08": 1
+        },
+        "d_Water_Cl": {
+          "Satellite Detected Water / Possible Saturated Soil": 34
+        },
+        "d_Sensor_I": {
+          "PlanetLabs": 34
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 34
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/PT_20230917_AnalysisExtent_AlMabni.shp",
+      "name": "PT_20230917_AnalysisExtent_AlMabni",
+      "size_bytes": 236,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.430666,
+        32.420108,
+        20.524105,
+        32.511564
+      ],
+      "bbox_wgs84": [
+        20.430666,
+        32.420108,
+        20.524105,
+        32.511564
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_SensorID",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230917": 1
+        },
+        "SensorID": {
+          "49": 1
+        },
+        "Area_m2": {
+          "4.30740752394e+07": 1
+        },
+        "GlobalID": {
+          "{CE750E0C-0B03-4166-82CC-E6C624E49826}": 1
+        },
+        "StaffID": {
+          "55": 1
+        },
+        "EventCode": {
+          "FL20230912LBY": 1
+        },
+        "Area_ha": {
+          "4.30741e+03": 1
+        },
+        "SHAPE_Leng": {
+          "2.91468363558e-01": 1
+        },
+        "SHAPE_Area": {
+          "4.13119910890e-03": 1
+        },
+        "d_SensorID": {
+          "PlanetLabs": 1
+        },
+        "d_StaffID": {
+          "VG": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/PT_20230917_AnalysisExtent_Tocra.shp",
+      "name": "PT_20230917_AnalysisExtent_Tocra",
+      "size_bytes": 268,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.513223,
+        32.485357,
+        20.624848,
+        32.553034
+      ],
+      "bbox_wgs84": [
+        20.513223,
+        32.485357,
+        20.624848,
+        32.553034
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_SensorID",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230917": 1
+        },
+        "SensorID": {
+          "49": 1
+        },
+        "Area_m2": {
+          "4.41476133778e+07": 1
+        },
+        "GlobalID": {
+          "{7830BEE1-70D5-4609-ACD0-F6586B103A58}": 1
+        },
+        "StaffID": {
+          "55": 1
+        },
+        "EventCode": {
+          "FL20230912LBY": 1
+        },
+        "Area_ha": {
+          "4.41476e+03": 1
+        },
+        "SHAPE_Leng": {
+          "2.88785675413e-01": 1
+        },
+        "SHAPE_Area": {
+          "4.23688830923e-03": 1
+        },
+        "d_SensorID": {
+          "PlanetLabs": 1
+        },
+        "d_StaffID": {
+          "VG": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/PT_20230917_CloudObstruction_AlMabni.shp",
+      "name": "PT_20230917_CloudObstruction_AlMabni",
+      "size_bytes": 100,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 0,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        0.0,
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "bbox_wgs84": [
+        0.0,
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "dbf_num_records": 0,
+      "fields": [
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "Staff_ID",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_Confiden",
+        "d_SensorID",
+        "d_FieldVal",
+        "d_StaffID"
+      ],
+      "value_counts": {},
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/PT_20230917_CloudObstruction_Tocra.shp",
+      "name": "PT_20230917_CloudObstruction_Tocra",
+      "size_bytes": 100,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 0,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        0.0,
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "bbox_wgs84": [
+        0.0,
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "dbf_num_records": 0,
+      "fields": [
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "Staff_ID",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_Confiden",
+        "d_SensorID",
+        "d_FieldVal",
+        "d_StaffID"
+      ],
+      "value_counts": {},
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/PT_20230917_DamageSites_Tocra.shp",
+      "name": "PT_20230917_DamageSites_Tocra",
+      "size_bytes": 212,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 4,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.557678,
+        32.530312,
+        20.559332,
+        32.530598
+      ],
+      "bbox_wgs84": [
+        20.557678,
+        32.530312,
+        20.559332,
+        32.530598
+      ],
+      "dbf_num_records": 4,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu",
+        "d_SiteID",
+        "d_SensorID",
+        "d_Confiden",
+        "d_FieldVal",
+        "d_Main_Dam",
+        "d_Grouped_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230917": 4
+        },
+        "SensorID": {
+          "49": 4
+        },
+        "Main_Damag": {
+          "4": 4
+        },
+        "d_SensorID": {
+          "PlanetLabs": 4
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/PT_20230917_FloodWater_AlMabni.shp",
+      "name": "PT_20230917_FloodWater_AlMabni",
+      "size_bytes": 39244,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 77,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.437838,
+        32.430309,
+        20.519922,
+        32.508214
+      ],
+      "bbox_wgs84": [
+        20.437838,
+        32.430309,
+        20.519922,
+        32.508214
+      ],
+      "dbf_num_records": 77,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "2": 77
+        },
+        "Sensor_ID": {
+          "49": 77
+        },
+        "Sensor_Dat": {
+          "20230917": 77
+        },
+        "Water_Stat": {
+          "1": 77
+        },
+        "Area_m2": {
+          "1.26610461602e+03": 1,
+          "4.25471907266e+03": 1,
+          "4.97020547290e+03": 1,
+          "9.57204437797e+02": 1,
+          "1.28463866694e+03": 1,
+          "2.54069632159e+02": 1,
+          "1.79161512202e+02": 1,
+          "8.29563350868e+02": 1,
+          "6.70312503837e+02": 1,
+          "2.81789620411e+04": 1,
+          "1.00990362143e+03": 1,
+          "3.70891329088e+02": 1
+        },
+        "Area_ha": {
+          "1.26610461602e-01": 1,
+          "4.25471907266e-01": 1,
+          "4.97020547290e-01": 1,
+          "9.57204437797e-02": 1,
+          "1.28463866694e-01": 1,
+          "2.54069632159e-02": 1,
+          "1.79161512202e-02": 1,
+          "8.29563350868e-02": 1,
+          "6.70312503837e-02": 1,
+          "2.81789620411e+00": 1,
+          "1.00990362143e-01": 1,
+          "3.70891329088e-02": 1
+        },
+        "SHAPE_Area": {
+          "1.21434899681e-07": 1,
+          "4.08090191017e-07": 1,
+          "4.76753892527e-07": 1,
+          "9.18150819168e-08": 1,
+          "1.23221845233e-07": 1,
+          "2.43682828642e-08": 1,
+          "1.71837475810e-08": 1,
+          "7.95692712210e-08": 1,
+          "6.42867784027e-08": 1,
+          "2.70217652066e-06": 1,
+          "9.68455838067e-08": 1,
+          "3.55691640071e-08": 1
+        },
+        "d_Water_Cl": {
+          "Satellite Detected Water / Possible Saturated Soil": 77
+        },
+        "d_Sensor_I": {
+          "PlanetLabs": 77
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 77
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/PT_20230917_FloodWater_Tocra.shp",
+      "name": "PT_20230917_FloodWater_Tocra",
+      "size_bytes": 3756,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 11,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.529728,
+        32.510623,
+        20.591589,
+        32.545865
+      ],
+      "bbox_wgs84": [
+        20.529728,
+        32.510623,
+        20.591589,
+        32.545865
+      ],
+      "dbf_num_records": 11,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "2": 11
+        },
+        "Sensor_ID": {
+          "49": 11
+        },
+        "Sensor_Dat": {
+          "20230917": 11
+        },
+        "Water_Stat": {
+          "1": 11
+        },
+        "Area_m2": {
+          "4.50520204306e+04": 1,
+          "1.18217358049e+03": 1,
+          "6.31672681073e+03": 1,
+          "4.66373403777e+02": 1,
+          "8.27776351646e+02": 1,
+          "2.12641921082e+03": 1,
+          "5.84858859120e+02": 1,
+          "6.20421323368e+02": 1,
+          "1.32646326861e+04": 1,
+          "4.06860970102e+03": 1,
+          "5.67501170562e+02": 1
+        },
+        "Area_ha": {
+          "4.50520204306e+00": 1,
+          "1.18217358049e-01": 1,
+          "6.31672681073e-01": 1,
+          "4.66373403777e-02": 1,
+          "8.27776351646e-02": 1,
+          "2.12641921082e-01": 1,
+          "5.84858859120e-02": 1,
+          "6.20421323368e-02": 1,
+          "1.32646326861e+00": 1,
+          "4.06860970102e-01": 1,
+          "5.67501170562e-02": 1
+        },
+        "SHAPE_Area": {
+          "4.32437081076e-06": 1,
+          "1.13475781466e-07": 1,
+          "6.06191808783e-07": 1,
+          "4.47720459563e-08": 1,
+          "7.94671845599e-08": 1,
+          "2.04138518666e-07": 1,
+          "5.61478351966e-08": 1,
+          "5.95433676976e-08": 1,
+          "1.27300671480e-06": 1,
+          "3.90470773399e-07": 1,
+          "5.44814202165e-08": 1
+        },
+        "d_Water_Cl": {
+          "Satellite Detected Water / Possible Saturated Soil": 11
+        },
+        "d_Sensor_I": {
+          "PlanetLabs": 11
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 11
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/S2_20230912_AffectedInfrastructure_Derna.shp",
+      "name": "S2_20230912_AffectedInfrastructure_Derna",
+      "size_bytes": 324,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 8,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.577038,
+        32.659456,
+        22.652217,
+        32.766848
+      ],
+      "bbox_wgs84": [
+        22.577038,
+        32.659456,
+        22.652217,
+        32.766848
+      ],
+      "dbf_num_records": 8,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu"
+      ],
+      "value_counts": {
+        "SiteID": {
+          "22": 5,
+          "48": 2,
+          "49": 1
+        },
+        "SensorDate": {
+          "20230912": 8
+        },
+        "SensorID": {
+          "44": 8
+        },
+        "Confidence": {
+          "4": 8
+        },
+        "FieldValid": {
+          "0": 8
+        },
+        "Main_Damag": {
+          "13": 8
+        },
+        "Grouped_Da": {
+          "1": 8
+        },
+        "StaffID": {
+          "18": 8
+        },
+        "EventCode": {
+          "FL20230912LBY": 8
+        },
+        "ImageID_Nu": {
+          "0": 8
+        }
+      },
+      "recommended_gee_asset": "FL20230912LBY_derna_s2_infra"
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/S2_20230912_AffectedStructure_Derna.shp",
+      "name": "S2_20230912_AffectedStructure_Derna",
+      "size_bytes": 61140,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 2180,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.626468,
+        32.751865,
+        22.653667,
+        32.773737
+      ],
+      "bbox_wgs84": [
+        22.626468,
+        32.751865,
+        22.653667,
+        32.773737
+      ],
+      "dbf_num_records": 2180,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu",
+        "d_SiteID",
+        "d_SensorID",
+        "d_Confiden",
+        "d_FieldVal",
+        "d_Main_Dam",
+        "d_Grouped_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230912": 2180
+        },
+        "SensorID": {
+          "44": 2180
+        },
+        "Main_Damag": {
+          "13": 2180
+        },
+        "d_SensorID": {
+          "Sentinel-2": 2180
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/S2_20230912_AnalysisExtent_Derna.shp",
+      "name": "S2_20230912_AnalysisExtent_Derna",
+      "size_bytes": 236,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.622385,
+        32.744461,
+        22.6598,
+        32.778413
+      ],
+      "bbox_wgs84": [
+        22.622385,
+        32.744461,
+        22.6598,
+        32.778413
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "Area_ha"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230912": 1
+        },
+        "SensorID": {
+          "44": 1
+        },
+        "Area_m2": {
+          "1.19081663310e+07": 1
+        },
+        "GlobalID": {
+          "{69C98F8F-D656-46B8-A759-1D3FC4F46058}": 1
+        },
+        "StaffID": {
+          "18": 1
+        },
+        "EventCode": {
+          "Fl20230912LBY": 1
+        },
+        "SHAPE_Leng": {
+          "1.35548117013e-01": 1
+        },
+        "SHAPE_Area": {
+          "1.14592135006e-03": 1
+        },
+        "Area_ha": {
+          "1.19082e+01": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/S2_20230912_CloudObstruction_Derna.shp",
+      "name": "S2_20230912_CloudObstruction_Derna",
+      "size_bytes": 343124,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.56467,
+        32.690966,
+        22.725467,
+        32.803811
+      ],
+      "bbox_wgs84": [
+        22.56467,
+        32.690966,
+        22.725467,
+        32.803811
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Shape_Leng",
+        "Shape_Area",
+        "Area_ha",
+        "Staff_ID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230912": 1
+        },
+        "SensorID": {
+          "44": 1
+        },
+        "Area_m2": {
+          "2.78274375021e+07": 1
+        },
+        "Shape_Area": {
+          "2.67748869872e-03": 1
+        },
+        "Area_ha": {
+          "2.78274e+03": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-centre-east-province-libya/FL20230912LBY_SHP/S2_20230912_FloodExtent_Derna.shp",
+      "name": "S2_20230912_FloodExtent_Derna",
+      "size_bytes": 10188,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.626344,
+        32.749977,
+        22.654384,
+        32.774756
+      ],
+      "bbox_wgs84": [
+        22.626344,
+        32.749977,
+        22.654384,
+        32.774756
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "1": 1
+        },
+        "Sensor_ID": {
+          "44": 1
+        },
+        "Sensor_Dat": {
+          "20230912": 1
+        },
+        "Water_Stat": {
+          "1": 1
+        },
+        "Area_m2": {
+          "3.15219392215e+06": 1
+        },
+        "Area_ha": {
+          "3.15219392215e+02": 1
+        },
+        "SHAPE_Area": {
+          "3.03347260192e-04": 1
+        },
+        "d_Water_Cl": {
+          "Flood Water": 1
+        },
+        "d_Sensor_I": {
+          "Sentinel-2": 1
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 1
+        }
+      },
+      "recommended_gee_asset": "FL20230912LBY_derna_s2_flood"
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/PHR_20230913_AffectedStructure_Derna.shp",
+      "name": "PHR_20230913_AffectedStructure_Derna",
+      "size_bytes": 62176,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 2217,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.622788,
+        32.751865,
+        22.653667,
+        32.773737
+      ],
+      "bbox_wgs84": [
+        22.622788,
+        32.751865,
+        22.653667,
+        32.773737
+      ],
+      "dbf_num_records": 2217,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu",
+        "d_SiteID",
+        "d_SensorID",
+        "d_Confiden",
+        "d_FieldVal",
+        "d_Main_Dam",
+        "d_Grouped_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230913": 2217
+        },
+        "SensorID": {
+          "35": 2217
+        },
+        "Main_Damag": {
+          "13": 2217
+        },
+        "d_SensorID": {
+          "Pleiades": 2217
+        }
+      },
+      "recommended_gee_asset": "FL20230912LBY_derna_phr_structures"
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/PHR_20230913_AnalysisExtent_Al_Tamimi.shp",
+      "name": "PHR_20230913_AnalysisExtent_Al_Tamimi",
+      "size_bytes": 332,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        23.01973,
+        32.304061,
+        23.141618,
+        32.472386
+      ],
+      "bbox_wgs84": [
+        23.01973,
+        32.304061,
+        23.141618,
+        32.472386
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_SensorID",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230913": 1
+        },
+        "SensorID": {
+          "35": 1
+        },
+        "Area_m2": {
+          "1.46713223317e+08": 1
+        },
+        "GlobalID": {
+          "{4BF776C3-4CC6-4B41-BA9C-73FEA285398A}": 1
+        },
+        "StaffID": {
+          "219": 1
+        },
+        "EventCode": {
+          "FL20230912LBY": 1
+        },
+        "Area_ha": {
+          "1.46713e+04": 1
+        },
+        "SHAPE_Leng": {
+          "4.54143082122e-01": 1
+        },
+        "SHAPE_Area": {
+          "1.40606013378e-02": 1
+        },
+        "d_SensorID": {
+          "Pleiades": 1
+        },
+        "d_StaffID": {
+          "SS": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/PHR_20230913_DamagedStructure_Al_Tamimi.shp",
+      "name": "PHR_20230913_DamagedStructure_Al_Tamimi",
+      "size_bytes": 3684,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 128,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        23.050874,
+        32.323127,
+        23.100592,
+        32.447172
+      ],
+      "bbox_wgs84": [
+        23.050874,
+        32.323127,
+        23.100592,
+        32.447172
+      ],
+      "dbf_num_records": 128,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu",
+        "d_SiteID",
+        "d_SensorID",
+        "d_Confiden",
+        "d_FieldVal",
+        "d_Main_Dam",
+        "d_Grouped_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230913": 128
+        },
+        "SensorID": {
+          "35": 128
+        },
+        "Main_Damag": {
+          "13": 112,
+          "4": 16
+        },
+        "d_SensorID": {
+          "Pleiades": 128
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/PHR_20230913_FloodExtent_Al_Tamimi.shp",
+      "name": "PHR_20230913_FloodExtent_Al_Tamimi",
+      "size_bytes": 29797884,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        23.022546,
+        32.311578,
+        23.141617,
+        32.449047
+      ],
+      "bbox_wgs84": [
+        23.022546,
+        32.311578,
+        23.141617,
+        32.449047
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "1": 1
+        },
+        "Sensor_ID": {
+          "35": 1
+        },
+        "Sensor_Dat": {
+          "20230913": 1
+        },
+        "Water_Stat": {
+          "1": 1
+        },
+        "Area_m2": {
+          "1.90559759831e+07": 1
+        },
+        "Area_ha": {
+          "1.90559759831e+03": 1
+        },
+        "SHAPE_Area": {
+          "1.82614995926e-03": 1
+        },
+        "d_Water_Cl": {
+          "Flood Water": 1
+        },
+        "d_Sensor_I": {
+          "Pleiades": 1
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/PHR_20230913_FloodExtent_Derna.shp",
+      "name": "PHR_20230913_FloodExtent_Derna",
+      "size_bytes": 15740,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.576261,
+        32.659028,
+        22.654384,
+        32.774756
+      ],
+      "bbox_wgs84": [
+        22.576261,
+        32.659028,
+        22.654384,
+        32.774756
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "1": 1
+        },
+        "Sensor_ID": {
+          "44": 1
+        },
+        "Sensor_Dat": {
+          "20230912": 1
+        },
+        "Water_Stat": {
+          "1": 1
+        },
+        "Area_m2": {
+          "4.96311036745e+06": 1
+        },
+        "Area_ha": {
+          "4.96311036745e+02": 1
+        },
+        "SHAPE_Area": {
+          "4.77496275708e-04": 1
+        }
+      },
+      "recommended_gee_asset": "FL20230912LBY_derna_phr_flood"
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/PT_20230914_AnalysisExtent_Bujarrar.shp",
+      "name": "PT_20230914_AnalysisExtent_Bujarrar",
+      "size_bytes": 236,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.514612,
+        32.474375,
+        20.563473,
+        32.502937
+      ],
+      "bbox_wgs84": [
+        20.514612,
+        32.474375,
+        20.563473,
+        32.502937
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_SensorID",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230914": 1
+        },
+        "SensorID": {
+          "49": 1
+        },
+        "Area_m2": {
+          "1.18395318848e+07": 1
+        },
+        "GlobalID": {
+          "{98327A0F-D7A3-4358-B699-EC1030A48024}": 1
+        },
+        "StaffID": {
+          "55": 1
+        },
+        "EventCode": {
+          "FL20230912LBY": 1
+        },
+        "Area_ha": {
+          "1.18395e+03": 1
+        },
+        "Shape_Leng": {
+          "1.41614213695e-01": 1
+        },
+        "Shape_Area": {
+          "1.13589067725e-03": 1
+        },
+        "d_SensorID": {
+          "PlanetLabs": 1
+        },
+        "d_StaffID": {
+          "VG": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/PT_20230914_CloudObstruction_Bujarrar.shp",
+      "name": "PT_20230914_CloudObstruction_Bujarrar",
+      "size_bytes": 15268,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 12,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.516719,
+        32.47609,
+        20.553863,
+        32.499249
+      ],
+      "bbox_wgs84": [
+        20.516719,
+        32.47609,
+        20.553863,
+        32.499249
+      ],
+      "dbf_num_records": 12,
+      "fields": [
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "Staff_ID",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_Confiden",
+        "d_SensorID",
+        "d_FieldVal",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorID": {
+          "0": 12
+        },
+        "Area_m2": {
+          "1.14908072014e+05": 1,
+          "2.35271119341e+05": 1,
+          "1.81423300080e+05": 1,
+          "3.83726564997e+04": 1,
+          "8.22600752060e+04": 1,
+          "1.80293897273e+05": 1,
+          "5.41940066439e+03": 1,
+          "2.64346557464e+04": 1,
+          "7.98668441847e+03": 1,
+          "4.43850051110e+03": 1,
+          "1.94589300987e+03": 1,
+          "2.39093169807e+04": 1
+        },
+        "Area_ha": {
+          "1.14908e+01": 1,
+          "2.35271e+01": 1,
+          "1.81423e+01": 1,
+          "3.83727e+00": 1,
+          "8.22601e+00": 1,
+          "1.80294e+01": 1,
+          "5.41940e-01": 1,
+          "2.64347e+00": 1,
+          "7.98668e-01": 1,
+          "4.43850e-01": 1,
+          "1.94589e-01": 1,
+          "2.39093e+00": 1
+        },
+        "Shape_Area": {
+          "1.10256130090e-05": 1,
+          "2.25740991531e-05": 1,
+          "1.74062664029e-05": 1,
+          "3.68180889769e-06": 1,
+          "7.89289169859e-06": 1,
+          "1.72981770480e-05": 1,
+          "5.19966629281e-07": 1,
+          "2.53614739921e-06": 1,
+          "7.66253346737e-07": 1,
+          "4.25835928905e-07": 1,
+          "1.86674968525e-07": 1,
+          "2.29363009141e-06": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/PT_20230914_FloodWater_Bujarrar.shp",
+      "name": "PT_20230914_FloodWater_Bujarrar",
+      "size_bytes": 18292,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 34,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.508459,
+        32.491183,
+        20.577557,
+        32.522178
+      ],
+      "bbox_wgs84": [
+        20.508459,
+        32.491183,
+        20.577557,
+        32.522178
+      ],
+      "dbf_num_records": 34,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "2": 34
+        },
+        "Sensor_ID": {
+          "49": 34
+        },
+        "Sensor_Dat": {
+          "20230914": 34
+        },
+        "Water_Stat": {
+          "1": 34
+        },
+        "Area_m2": {
+          "2.34952146583e+04": 1,
+          "2.53861516391e+03": 1,
+          "2.58992960465e+03": 1,
+          "3.12094127311e+03": 1,
+          "3.74663233414e+03": 1,
+          "1.09751837837e+04": 1,
+          "7.88912157106e+02": 1,
+          "2.34815393802e+05": 1,
+          "5.11527706347e+02": 1,
+          "2.55798878855e+03": 1,
+          "3.46380290354e+03": 1,
+          "6.12937428364e+02": 1
+        },
+        "Area_ha": {
+          "2.34952146583e+00": 1,
+          "2.53861516391e-01": 1,
+          "2.58992960465e-01": 1,
+          "3.12094127311e-01": 1,
+          "3.74663233414e-01": 1,
+          "1.09751837837e+00": 1,
+          "7.88912157106e-02": 1,
+          "2.34815393802e+01": 1,
+          "5.11527706347e-02": 1,
+          "2.55798878855e-01": 1,
+          "3.46380290354e-01": 1,
+          "6.12937428364e-02": 1
+        },
+        "Shape_Area": {
+          "2.25455448600e-06": 1,
+          "2.43604581267e-07": 1,
+          "2.48534041450e-07": 1,
+          "2.99491757428e-07": 1,
+          "3.59536215670e-07": 1,
+          "1.05318306316e-06": 1,
+          "7.56999468495e-08": 1,
+          "2.25316679509e-05": 1,
+          "4.90847783767e-08": 1,
+          "2.45457387988e-07": 1,
+          "3.32381163939e-07": 1,
+          "5.88129270559e-08": 1
+        },
+        "d_Water_Cl": {
+          "Satellite Detected Water / Possible Saturated Soil": 34
+        },
+        "d_Sensor_I": {
+          "PlanetLabs": 34
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 34
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/PT_20230917_AnalysisExtent_AlMabni.shp",
+      "name": "PT_20230917_AnalysisExtent_AlMabni",
+      "size_bytes": 236,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.430666,
+        32.420108,
+        20.524105,
+        32.511564
+      ],
+      "bbox_wgs84": [
+        20.430666,
+        32.420108,
+        20.524105,
+        32.511564
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_SensorID",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230917": 1
+        },
+        "SensorID": {
+          "49": 1
+        },
+        "Area_m2": {
+          "4.30740752394e+07": 1
+        },
+        "GlobalID": {
+          "{CE750E0C-0B03-4166-82CC-E6C624E49826}": 1
+        },
+        "StaffID": {
+          "55": 1
+        },
+        "EventCode": {
+          "FL20230912LBY": 1
+        },
+        "Area_ha": {
+          "4.30741e+03": 1
+        },
+        "SHAPE_Leng": {
+          "2.91468363558e-01": 1
+        },
+        "SHAPE_Area": {
+          "4.13119910890e-03": 1
+        },
+        "d_SensorID": {
+          "PlanetLabs": 1
+        },
+        "d_StaffID": {
+          "VG": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/PT_20230917_AnalysisExtent_Tocra.shp",
+      "name": "PT_20230917_AnalysisExtent_Tocra",
+      "size_bytes": 268,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.513223,
+        32.485357,
+        20.624848,
+        32.553034
+      ],
+      "bbox_wgs84": [
+        20.513223,
+        32.485357,
+        20.624848,
+        32.553034
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_SensorID",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230917": 1
+        },
+        "SensorID": {
+          "49": 1
+        },
+        "Area_m2": {
+          "4.41476133778e+07": 1
+        },
+        "GlobalID": {
+          "{7830BEE1-70D5-4609-ACD0-F6586B103A58}": 1
+        },
+        "StaffID": {
+          "55": 1
+        },
+        "EventCode": {
+          "FL20230912LBY": 1
+        },
+        "Area_ha": {
+          "4.41476e+03": 1
+        },
+        "SHAPE_Leng": {
+          "2.88785675413e-01": 1
+        },
+        "SHAPE_Area": {
+          "4.23688830923e-03": 1
+        },
+        "d_SensorID": {
+          "PlanetLabs": 1
+        },
+        "d_StaffID": {
+          "VG": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/PT_20230917_CloudObstruction_AlMabni.shp",
+      "name": "PT_20230917_CloudObstruction_AlMabni",
+      "size_bytes": 100,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 0,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        0.0,
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "bbox_wgs84": [
+        0.0,
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "dbf_num_records": 0,
+      "fields": [
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "Staff_ID",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_Confiden",
+        "d_SensorID",
+        "d_FieldVal",
+        "d_StaffID"
+      ],
+      "value_counts": {},
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/PT_20230917_CloudObstruction_Tocra.shp",
+      "name": "PT_20230917_CloudObstruction_Tocra",
+      "size_bytes": 100,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 0,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        0.0,
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "bbox_wgs84": [
+        0.0,
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "dbf_num_records": 0,
+      "fields": [
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "Staff_ID",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_Confiden",
+        "d_SensorID",
+        "d_FieldVal",
+        "d_StaffID"
+      ],
+      "value_counts": {},
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/PT_20230917_DamageSites_Tocra.shp",
+      "name": "PT_20230917_DamageSites_Tocra",
+      "size_bytes": 212,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 4,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.557678,
+        32.530312,
+        20.559332,
+        32.530598
+      ],
+      "bbox_wgs84": [
+        20.557678,
+        32.530312,
+        20.559332,
+        32.530598
+      ],
+      "dbf_num_records": 4,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu",
+        "d_SiteID",
+        "d_SensorID",
+        "d_Confiden",
+        "d_FieldVal",
+        "d_Main_Dam",
+        "d_Grouped_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230917": 4
+        },
+        "SensorID": {
+          "49": 4
+        },
+        "Main_Damag": {
+          "4": 4
+        },
+        "d_SensorID": {
+          "PlanetLabs": 4
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/PT_20230917_FloodWater_AlMabni.shp",
+      "name": "PT_20230917_FloodWater_AlMabni",
+      "size_bytes": 39244,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 77,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.437838,
+        32.430309,
+        20.519922,
+        32.508214
+      ],
+      "bbox_wgs84": [
+        20.437838,
+        32.430309,
+        20.519922,
+        32.508214
+      ],
+      "dbf_num_records": 77,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "2": 77
+        },
+        "Sensor_ID": {
+          "49": 77
+        },
+        "Sensor_Dat": {
+          "20230917": 77
+        },
+        "Water_Stat": {
+          "1": 77
+        },
+        "Area_m2": {
+          "1.26610461602e+03": 1,
+          "4.25471907266e+03": 1,
+          "4.97020547290e+03": 1,
+          "9.57204437797e+02": 1,
+          "1.28463866694e+03": 1,
+          "2.54069632159e+02": 1,
+          "1.79161512202e+02": 1,
+          "8.29563350868e+02": 1,
+          "6.70312503837e+02": 1,
+          "2.81789620411e+04": 1,
+          "1.00990362143e+03": 1,
+          "3.70891329088e+02": 1
+        },
+        "Area_ha": {
+          "1.26610461602e-01": 1,
+          "4.25471907266e-01": 1,
+          "4.97020547290e-01": 1,
+          "9.57204437797e-02": 1,
+          "1.28463866694e-01": 1,
+          "2.54069632159e-02": 1,
+          "1.79161512202e-02": 1,
+          "8.29563350868e-02": 1,
+          "6.70312503837e-02": 1,
+          "2.81789620411e+00": 1,
+          "1.00990362143e-01": 1,
+          "3.70891329088e-02": 1
+        },
+        "SHAPE_Area": {
+          "1.21434899681e-07": 1,
+          "4.08090191017e-07": 1,
+          "4.76753892527e-07": 1,
+          "9.18150819168e-08": 1,
+          "1.23221845233e-07": 1,
+          "2.43682828642e-08": 1,
+          "1.71837475810e-08": 1,
+          "7.95692712210e-08": 1,
+          "6.42867784027e-08": 1,
+          "2.70217652066e-06": 1,
+          "9.68455838067e-08": 1,
+          "3.55691640071e-08": 1
+        },
+        "d_Water_Cl": {
+          "Satellite Detected Water / Possible Saturated Soil": 77
+        },
+        "d_Sensor_I": {
+          "PlanetLabs": 77
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 77
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/PT_20230917_FloodWater_Tocra.shp",
+      "name": "PT_20230917_FloodWater_Tocra",
+      "size_bytes": 3756,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 11,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.529728,
+        32.510623,
+        20.591589,
+        32.545865
+      ],
+      "bbox_wgs84": [
+        20.529728,
+        32.510623,
+        20.591589,
+        32.545865
+      ],
+      "dbf_num_records": 11,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "2": 11
+        },
+        "Sensor_ID": {
+          "49": 11
+        },
+        "Sensor_Dat": {
+          "20230917": 11
+        },
+        "Water_Stat": {
+          "1": 11
+        },
+        "Area_m2": {
+          "4.50520204306e+04": 1,
+          "1.18217358049e+03": 1,
+          "6.31672681073e+03": 1,
+          "4.66373403777e+02": 1,
+          "8.27776351646e+02": 1,
+          "2.12641921082e+03": 1,
+          "5.84858859120e+02": 1,
+          "6.20421323368e+02": 1,
+          "1.32646326861e+04": 1,
+          "4.06860970102e+03": 1,
+          "5.67501170562e+02": 1
+        },
+        "Area_ha": {
+          "4.50520204306e+00": 1,
+          "1.18217358049e-01": 1,
+          "6.31672681073e-01": 1,
+          "4.66373403777e-02": 1,
+          "8.27776351646e-02": 1,
+          "2.12641921082e-01": 1,
+          "5.84858859120e-02": 1,
+          "6.20421323368e-02": 1,
+          "1.32646326861e+00": 1,
+          "4.06860970102e-01": 1,
+          "5.67501170562e-02": 1
+        },
+        "SHAPE_Area": {
+          "4.32437081076e-06": 1,
+          "1.13475781466e-07": 1,
+          "6.06191808783e-07": 1,
+          "4.47720459563e-08": 1,
+          "7.94671845599e-08": 1,
+          "2.04138518666e-07": 1,
+          "5.61478351966e-08": 1,
+          "5.95433676976e-08": 1,
+          "1.27300671480e-06": 1,
+          "3.90470773399e-07": 1,
+          "5.44814202165e-08": 1
+        },
+        "d_Water_Cl": {
+          "Satellite Detected Water / Possible Saturated Soil": 11
+        },
+        "d_Sensor_I": {
+          "PlanetLabs": 11
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 11
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/S2_20230912_AffectedInfrastructure_Derna.shp",
+      "name": "S2_20230912_AffectedInfrastructure_Derna",
+      "size_bytes": 324,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 8,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.577038,
+        32.659456,
+        22.652217,
+        32.766848
+      ],
+      "bbox_wgs84": [
+        22.577038,
+        32.659456,
+        22.652217,
+        32.766848
+      ],
+      "dbf_num_records": 8,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu"
+      ],
+      "value_counts": {
+        "SiteID": {
+          "22": 5,
+          "48": 2,
+          "49": 1
+        },
+        "SensorDate": {
+          "20230912": 8
+        },
+        "SensorID": {
+          "44": 8
+        },
+        "Confidence": {
+          "4": 8
+        },
+        "FieldValid": {
+          "0": 8
+        },
+        "Main_Damag": {
+          "13": 8
+        },
+        "Grouped_Da": {
+          "1": 8
+        },
+        "StaffID": {
+          "18": 8
+        },
+        "EventCode": {
+          "FL20230912LBY": 8
+        },
+        "ImageID_Nu": {
+          "0": 8
+        }
+      },
+      "recommended_gee_asset": "FL20230912LBY_derna_s2_infra"
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/S2_20230912_AffectedStructure_Derna.shp",
+      "name": "S2_20230912_AffectedStructure_Derna",
+      "size_bytes": 61140,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 2180,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.626468,
+        32.751865,
+        22.653667,
+        32.773737
+      ],
+      "bbox_wgs84": [
+        22.626468,
+        32.751865,
+        22.653667,
+        32.773737
+      ],
+      "dbf_num_records": 2180,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu",
+        "d_SiteID",
+        "d_SensorID",
+        "d_Confiden",
+        "d_FieldVal",
+        "d_Main_Dam",
+        "d_Grouped_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230912": 2180
+        },
+        "SensorID": {
+          "44": 2180
+        },
+        "Main_Damag": {
+          "13": 2180
+        },
+        "d_SensorID": {
+          "Sentinel-2": 2180
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/S2_20230912_AnalysisExtent_Derna.shp",
+      "name": "S2_20230912_AnalysisExtent_Derna",
+      "size_bytes": 236,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.622385,
+        32.744461,
+        22.6598,
+        32.778413
+      ],
+      "bbox_wgs84": [
+        22.622385,
+        32.744461,
+        22.6598,
+        32.778413
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "Area_ha"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230912": 1
+        },
+        "SensorID": {
+          "44": 1
+        },
+        "Area_m2": {
+          "1.19081663310e+07": 1
+        },
+        "GlobalID": {
+          "{69C98F8F-D656-46B8-A759-1D3FC4F46058}": 1
+        },
+        "StaffID": {
+          "18": 1
+        },
+        "EventCode": {
+          "Fl20230912LBY": 1
+        },
+        "SHAPE_Leng": {
+          "1.35548117013e-01": 1
+        },
+        "SHAPE_Area": {
+          "1.14592135006e-03": 1
+        },
+        "Area_ha": {
+          "1.19082e+01": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/S2_20230912_CloudObstruction_Derna.shp",
+      "name": "S2_20230912_CloudObstruction_Derna",
+      "size_bytes": 343124,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.56467,
+        32.690966,
+        22.725467,
+        32.803811
+      ],
+      "bbox_wgs84": [
+        22.56467,
+        32.690966,
+        22.725467,
+        32.803811
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Shape_Leng",
+        "Shape_Area",
+        "Area_ha",
+        "Staff_ID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230912": 1
+        },
+        "SensorID": {
+          "44": 1
+        },
+        "Area_m2": {
+          "2.78274375021e+07": 1
+        },
+        "Shape_Area": {
+          "2.67748869872e-03": 1
+        },
+        "Area_ha": {
+          "2.78274e+03": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-city-east-province-libya/FL20230912LBY_SHP/S2_20230912_FloodExtent_Derna.shp",
+      "name": "S2_20230912_FloodExtent_Derna",
+      "size_bytes": 10188,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.626344,
+        32.749977,
+        22.654384,
+        32.774756
+      ],
+      "bbox_wgs84": [
+        22.626344,
+        32.749977,
+        22.654384,
+        32.774756
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "1": 1
+        },
+        "Sensor_ID": {
+          "44": 1
+        },
+        "Sensor_Dat": {
+          "20230912": 1
+        },
+        "Water_Stat": {
+          "1": 1
+        },
+        "Area_m2": {
+          "3.15219392215e+06": 1
+        },
+        "Area_ha": {
+          "3.15219392215e+02": 1
+        },
+        "SHAPE_Area": {
+          "3.03347260192e-04": 1
+        },
+        "d_Water_Cl": {
+          "Flood Water": 1
+        },
+        "d_Sensor_I": {
+          "Sentinel-2": 1
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 1
+        }
+      },
+      "recommended_gee_asset": "FL20230912LBY_derna_s2_flood"
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/PHR_20230913_AffectedStructure_Derna.shp",
+      "name": "PHR_20230913_AffectedStructure_Derna",
+      "size_bytes": 62176,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 2217,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.622788,
+        32.751865,
+        22.653667,
+        32.773737
+      ],
+      "bbox_wgs84": [
+        22.622788,
+        32.751865,
+        22.653667,
+        32.773737
+      ],
+      "dbf_num_records": 2217,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu",
+        "d_SiteID",
+        "d_SensorID",
+        "d_Confiden",
+        "d_FieldVal",
+        "d_Main_Dam",
+        "d_Grouped_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230913": 2217
+        },
+        "SensorID": {
+          "35": 2217
+        },
+        "Main_Damag": {
+          "13": 2217
+        },
+        "d_SensorID": {
+          "Pleiades": 2217
+        }
+      },
+      "recommended_gee_asset": "FL20230912LBY_derna_phr_structures"
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/PHR_20230913_AnalysisExtent_Al_Tamimi.shp",
+      "name": "PHR_20230913_AnalysisExtent_Al_Tamimi",
+      "size_bytes": 332,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        23.01973,
+        32.304061,
+        23.141618,
+        32.472386
+      ],
+      "bbox_wgs84": [
+        23.01973,
+        32.304061,
+        23.141618,
+        32.472386
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_SensorID",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230913": 1
+        },
+        "SensorID": {
+          "35": 1
+        },
+        "Area_m2": {
+          "1.46713223317e+08": 1
+        },
+        "GlobalID": {
+          "{4BF776C3-4CC6-4B41-BA9C-73FEA285398A}": 1
+        },
+        "StaffID": {
+          "219": 1
+        },
+        "EventCode": {
+          "FL20230912LBY": 1
+        },
+        "Area_ha": {
+          "1.46713e+04": 1
+        },
+        "SHAPE_Leng": {
+          "4.54143082122e-01": 1
+        },
+        "SHAPE_Area": {
+          "1.40606013378e-02": 1
+        },
+        "d_SensorID": {
+          "Pleiades": 1
+        },
+        "d_StaffID": {
+          "SS": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/PHR_20230913_DamagedStructure_Al_Tamimi.shp",
+      "name": "PHR_20230913_DamagedStructure_Al_Tamimi",
+      "size_bytes": 3684,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 128,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        23.050874,
+        32.323127,
+        23.100592,
+        32.447172
+      ],
+      "bbox_wgs84": [
+        23.050874,
+        32.323127,
+        23.100592,
+        32.447172
+      ],
+      "dbf_num_records": 128,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu",
+        "d_SiteID",
+        "d_SensorID",
+        "d_Confiden",
+        "d_FieldVal",
+        "d_Main_Dam",
+        "d_Grouped_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230913": 128
+        },
+        "SensorID": {
+          "35": 128
+        },
+        "Main_Damag": {
+          "13": 112,
+          "4": 16
+        },
+        "d_SensorID": {
+          "Pleiades": 128
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/PHR_20230913_FloodExtent_Al_Tamimi.shp",
+      "name": "PHR_20230913_FloodExtent_Al_Tamimi",
+      "size_bytes": 29797884,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        23.022546,
+        32.311578,
+        23.141617,
+        32.449047
+      ],
+      "bbox_wgs84": [
+        23.022546,
+        32.311578,
+        23.141617,
+        32.449047
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "1": 1
+        },
+        "Sensor_ID": {
+          "35": 1
+        },
+        "Sensor_Dat": {
+          "20230913": 1
+        },
+        "Water_Stat": {
+          "1": 1
+        },
+        "Area_m2": {
+          "1.90559759831e+07": 1
+        },
+        "Area_ha": {
+          "1.90559759831e+03": 1
+        },
+        "SHAPE_Area": {
+          "1.82614995926e-03": 1
+        },
+        "d_Water_Cl": {
+          "Flood Water": 1
+        },
+        "d_Sensor_I": {
+          "Pleiades": 1
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/PHR_20230913_FloodExtent_Derna.shp",
+      "name": "PHR_20230913_FloodExtent_Derna",
+      "size_bytes": 15740,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.576261,
+        32.659028,
+        22.654384,
+        32.774756
+      ],
+      "bbox_wgs84": [
+        22.576261,
+        32.659028,
+        22.654384,
+        32.774756
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "1": 1
+        },
+        "Sensor_ID": {
+          "44": 1
+        },
+        "Sensor_Dat": {
+          "20230912": 1
+        },
+        "Water_Stat": {
+          "1": 1
+        },
+        "Area_m2": {
+          "4.96311036745e+06": 1
+        },
+        "Area_ha": {
+          "4.96311036745e+02": 1
+        },
+        "SHAPE_Area": {
+          "4.77496275708e-04": 1
+        }
+      },
+      "recommended_gee_asset": "FL20230912LBY_derna_phr_flood"
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/PT_20230914_AnalysisExtent_Bujarrar.shp",
+      "name": "PT_20230914_AnalysisExtent_Bujarrar",
+      "size_bytes": 236,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.514612,
+        32.474375,
+        20.563473,
+        32.502937
+      ],
+      "bbox_wgs84": [
+        20.514612,
+        32.474375,
+        20.563473,
+        32.502937
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_SensorID",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230914": 1
+        },
+        "SensorID": {
+          "49": 1
+        },
+        "Area_m2": {
+          "1.18395318848e+07": 1
+        },
+        "GlobalID": {
+          "{98327A0F-D7A3-4358-B699-EC1030A48024}": 1
+        },
+        "StaffID": {
+          "55": 1
+        },
+        "EventCode": {
+          "FL20230912LBY": 1
+        },
+        "Area_ha": {
+          "1.18395e+03": 1
+        },
+        "Shape_Leng": {
+          "1.41614213695e-01": 1
+        },
+        "Shape_Area": {
+          "1.13589067725e-03": 1
+        },
+        "d_SensorID": {
+          "PlanetLabs": 1
+        },
+        "d_StaffID": {
+          "VG": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/PT_20230914_CloudObstruction_Bujarrar.shp",
+      "name": "PT_20230914_CloudObstruction_Bujarrar",
+      "size_bytes": 15268,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 12,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.516719,
+        32.47609,
+        20.553863,
+        32.499249
+      ],
+      "bbox_wgs84": [
+        20.516719,
+        32.47609,
+        20.553863,
+        32.499249
+      ],
+      "dbf_num_records": 12,
+      "fields": [
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "Staff_ID",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_Confiden",
+        "d_SensorID",
+        "d_FieldVal",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorID": {
+          "0": 12
+        },
+        "Area_m2": {
+          "1.14908072014e+05": 1,
+          "2.35271119341e+05": 1,
+          "1.81423300080e+05": 1,
+          "3.83726564997e+04": 1,
+          "8.22600752060e+04": 1,
+          "1.80293897273e+05": 1,
+          "5.41940066439e+03": 1,
+          "2.64346557464e+04": 1,
+          "7.98668441847e+03": 1,
+          "4.43850051110e+03": 1,
+          "1.94589300987e+03": 1,
+          "2.39093169807e+04": 1
+        },
+        "Area_ha": {
+          "1.14908e+01": 1,
+          "2.35271e+01": 1,
+          "1.81423e+01": 1,
+          "3.83727e+00": 1,
+          "8.22601e+00": 1,
+          "1.80294e+01": 1,
+          "5.41940e-01": 1,
+          "2.64347e+00": 1,
+          "7.98668e-01": 1,
+          "4.43850e-01": 1,
+          "1.94589e-01": 1,
+          "2.39093e+00": 1
+        },
+        "Shape_Area": {
+          "1.10256130090e-05": 1,
+          "2.25740991531e-05": 1,
+          "1.74062664029e-05": 1,
+          "3.68180889769e-06": 1,
+          "7.89289169859e-06": 1,
+          "1.72981770480e-05": 1,
+          "5.19966629281e-07": 1,
+          "2.53614739921e-06": 1,
+          "7.66253346737e-07": 1,
+          "4.25835928905e-07": 1,
+          "1.86674968525e-07": 1,
+          "2.29363009141e-06": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/PT_20230914_FloodWater_Bujarrar.shp",
+      "name": "PT_20230914_FloodWater_Bujarrar",
+      "size_bytes": 18292,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 34,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.508459,
+        32.491183,
+        20.577557,
+        32.522178
+      ],
+      "bbox_wgs84": [
+        20.508459,
+        32.491183,
+        20.577557,
+        32.522178
+      ],
+      "dbf_num_records": 34,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "2": 34
+        },
+        "Sensor_ID": {
+          "49": 34
+        },
+        "Sensor_Dat": {
+          "20230914": 34
+        },
+        "Water_Stat": {
+          "1": 34
+        },
+        "Area_m2": {
+          "2.34952146583e+04": 1,
+          "2.53861516391e+03": 1,
+          "2.58992960465e+03": 1,
+          "3.12094127311e+03": 1,
+          "3.74663233414e+03": 1,
+          "1.09751837837e+04": 1,
+          "7.88912157106e+02": 1,
+          "2.34815393802e+05": 1,
+          "5.11527706347e+02": 1,
+          "2.55798878855e+03": 1,
+          "3.46380290354e+03": 1,
+          "6.12937428364e+02": 1
+        },
+        "Area_ha": {
+          "2.34952146583e+00": 1,
+          "2.53861516391e-01": 1,
+          "2.58992960465e-01": 1,
+          "3.12094127311e-01": 1,
+          "3.74663233414e-01": 1,
+          "1.09751837837e+00": 1,
+          "7.88912157106e-02": 1,
+          "2.34815393802e+01": 1,
+          "5.11527706347e-02": 1,
+          "2.55798878855e-01": 1,
+          "3.46380290354e-01": 1,
+          "6.12937428364e-02": 1
+        },
+        "Shape_Area": {
+          "2.25455448600e-06": 1,
+          "2.43604581267e-07": 1,
+          "2.48534041450e-07": 1,
+          "2.99491757428e-07": 1,
+          "3.59536215670e-07": 1,
+          "1.05318306316e-06": 1,
+          "7.56999468495e-08": 1,
+          "2.25316679509e-05": 1,
+          "4.90847783767e-08": 1,
+          "2.45457387988e-07": 1,
+          "3.32381163939e-07": 1,
+          "5.88129270559e-08": 1
+        },
+        "d_Water_Cl": {
+          "Satellite Detected Water / Possible Saturated Soil": 34
+        },
+        "d_Sensor_I": {
+          "PlanetLabs": 34
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 34
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/PT_20230917_AnalysisExtent_AlMabni.shp",
+      "name": "PT_20230917_AnalysisExtent_AlMabni",
+      "size_bytes": 236,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.430666,
+        32.420108,
+        20.524105,
+        32.511564
+      ],
+      "bbox_wgs84": [
+        20.430666,
+        32.420108,
+        20.524105,
+        32.511564
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_SensorID",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230917": 1
+        },
+        "SensorID": {
+          "49": 1
+        },
+        "Area_m2": {
+          "4.30740752394e+07": 1
+        },
+        "GlobalID": {
+          "{CE750E0C-0B03-4166-82CC-E6C624E49826}": 1
+        },
+        "StaffID": {
+          "55": 1
+        },
+        "EventCode": {
+          "FL20230912LBY": 1
+        },
+        "Area_ha": {
+          "4.30741e+03": 1
+        },
+        "SHAPE_Leng": {
+          "2.91468363558e-01": 1
+        },
+        "SHAPE_Area": {
+          "4.13119910890e-03": 1
+        },
+        "d_SensorID": {
+          "PlanetLabs": 1
+        },
+        "d_StaffID": {
+          "VG": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/PT_20230917_AnalysisExtent_Tocra.shp",
+      "name": "PT_20230917_AnalysisExtent_Tocra",
+      "size_bytes": 268,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.513223,
+        32.485357,
+        20.624848,
+        32.553034
+      ],
+      "bbox_wgs84": [
+        20.513223,
+        32.485357,
+        20.624848,
+        32.553034
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_SensorID",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230917": 1
+        },
+        "SensorID": {
+          "49": 1
+        },
+        "Area_m2": {
+          "4.41476133778e+07": 1
+        },
+        "GlobalID": {
+          "{7830BEE1-70D5-4609-ACD0-F6586B103A58}": 1
+        },
+        "StaffID": {
+          "55": 1
+        },
+        "EventCode": {
+          "FL20230912LBY": 1
+        },
+        "Area_ha": {
+          "4.41476e+03": 1
+        },
+        "SHAPE_Leng": {
+          "2.88785675413e-01": 1
+        },
+        "SHAPE_Area": {
+          "4.23688830923e-03": 1
+        },
+        "d_SensorID": {
+          "PlanetLabs": 1
+        },
+        "d_StaffID": {
+          "VG": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/PT_20230917_CloudObstruction_AlMabni.shp",
+      "name": "PT_20230917_CloudObstruction_AlMabni",
+      "size_bytes": 100,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 0,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        0.0,
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "bbox_wgs84": [
+        0.0,
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "dbf_num_records": 0,
+      "fields": [
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "Staff_ID",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_Confiden",
+        "d_SensorID",
+        "d_FieldVal",
+        "d_StaffID"
+      ],
+      "value_counts": {},
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/PT_20230917_CloudObstruction_Tocra.shp",
+      "name": "PT_20230917_CloudObstruction_Tocra",
+      "size_bytes": 100,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 0,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        0.0,
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "bbox_wgs84": [
+        0.0,
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      "dbf_num_records": 0,
+      "fields": [
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Area_ha",
+        "Staff_ID",
+        "Shape_Leng",
+        "Shape_Area",
+        "d_Confiden",
+        "d_SensorID",
+        "d_FieldVal",
+        "d_StaffID"
+      ],
+      "value_counts": {},
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/PT_20230917_DamageSites_Tocra.shp",
+      "name": "PT_20230917_DamageSites_Tocra",
+      "size_bytes": 212,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 4,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.557678,
+        32.530312,
+        20.559332,
+        32.530598
+      ],
+      "bbox_wgs84": [
+        20.557678,
+        32.530312,
+        20.559332,
+        32.530598
+      ],
+      "dbf_num_records": 4,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu",
+        "d_SiteID",
+        "d_SensorID",
+        "d_Confiden",
+        "d_FieldVal",
+        "d_Main_Dam",
+        "d_Grouped_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230917": 4
+        },
+        "SensorID": {
+          "49": 4
+        },
+        "Main_Damag": {
+          "4": 4
+        },
+        "d_SensorID": {
+          "PlanetLabs": 4
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/PT_20230917_FloodWater_AlMabni.shp",
+      "name": "PT_20230917_FloodWater_AlMabni",
+      "size_bytes": 39244,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 77,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.437838,
+        32.430309,
+        20.519922,
+        32.508214
+      ],
+      "bbox_wgs84": [
+        20.437838,
+        32.430309,
+        20.519922,
+        32.508214
+      ],
+      "dbf_num_records": 77,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "2": 77
+        },
+        "Sensor_ID": {
+          "49": 77
+        },
+        "Sensor_Dat": {
+          "20230917": 77
+        },
+        "Water_Stat": {
+          "1": 77
+        },
+        "Area_m2": {
+          "1.26610461602e+03": 1,
+          "4.25471907266e+03": 1,
+          "4.97020547290e+03": 1,
+          "9.57204437797e+02": 1,
+          "1.28463866694e+03": 1,
+          "2.54069632159e+02": 1,
+          "1.79161512202e+02": 1,
+          "8.29563350868e+02": 1,
+          "6.70312503837e+02": 1,
+          "2.81789620411e+04": 1,
+          "1.00990362143e+03": 1,
+          "3.70891329088e+02": 1
+        },
+        "Area_ha": {
+          "1.26610461602e-01": 1,
+          "4.25471907266e-01": 1,
+          "4.97020547290e-01": 1,
+          "9.57204437797e-02": 1,
+          "1.28463866694e-01": 1,
+          "2.54069632159e-02": 1,
+          "1.79161512202e-02": 1,
+          "8.29563350868e-02": 1,
+          "6.70312503837e-02": 1,
+          "2.81789620411e+00": 1,
+          "1.00990362143e-01": 1,
+          "3.70891329088e-02": 1
+        },
+        "SHAPE_Area": {
+          "1.21434899681e-07": 1,
+          "4.08090191017e-07": 1,
+          "4.76753892527e-07": 1,
+          "9.18150819168e-08": 1,
+          "1.23221845233e-07": 1,
+          "2.43682828642e-08": 1,
+          "1.71837475810e-08": 1,
+          "7.95692712210e-08": 1,
+          "6.42867784027e-08": 1,
+          "2.70217652066e-06": 1,
+          "9.68455838067e-08": 1,
+          "3.55691640071e-08": 1
+        },
+        "d_Water_Cl": {
+          "Satellite Detected Water / Possible Saturated Soil": 77
+        },
+        "d_Sensor_I": {
+          "PlanetLabs": 77
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 77
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/PT_20230917_FloodWater_Tocra.shp",
+      "name": "PT_20230917_FloodWater_Tocra",
+      "size_bytes": 3756,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 11,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        20.529728,
+        32.510623,
+        20.591589,
+        32.545865
+      ],
+      "bbox_wgs84": [
+        20.529728,
+        32.510623,
+        20.591589,
+        32.545865
+      ],
+      "dbf_num_records": 11,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "2": 11
+        },
+        "Sensor_ID": {
+          "49": 11
+        },
+        "Sensor_Dat": {
+          "20230917": 11
+        },
+        "Water_Stat": {
+          "1": 11
+        },
+        "Area_m2": {
+          "4.50520204306e+04": 1,
+          "1.18217358049e+03": 1,
+          "6.31672681073e+03": 1,
+          "4.66373403777e+02": 1,
+          "8.27776351646e+02": 1,
+          "2.12641921082e+03": 1,
+          "5.84858859120e+02": 1,
+          "6.20421323368e+02": 1,
+          "1.32646326861e+04": 1,
+          "4.06860970102e+03": 1,
+          "5.67501170562e+02": 1
+        },
+        "Area_ha": {
+          "4.50520204306e+00": 1,
+          "1.18217358049e-01": 1,
+          "6.31672681073e-01": 1,
+          "4.66373403777e-02": 1,
+          "8.27776351646e-02": 1,
+          "2.12641921082e-01": 1,
+          "5.84858859120e-02": 1,
+          "6.20421323368e-02": 1,
+          "1.32646326861e+00": 1,
+          "4.06860970102e-01": 1,
+          "5.67501170562e-02": 1
+        },
+        "SHAPE_Area": {
+          "4.32437081076e-06": 1,
+          "1.13475781466e-07": 1,
+          "6.06191808783e-07": 1,
+          "4.47720459563e-08": 1,
+          "7.94671845599e-08": 1,
+          "2.04138518666e-07": 1,
+          "5.61478351966e-08": 1,
+          "5.95433676976e-08": 1,
+          "1.27300671480e-06": 1,
+          "3.90470773399e-07": 1,
+          "5.44814202165e-08": 1
+        },
+        "d_Water_Cl": {
+          "Satellite Detected Water / Possible Saturated Soil": 11
+        },
+        "d_Sensor_I": {
+          "PlanetLabs": 11
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 11
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/S2_20230912_AffectedInfrastructure_Derna.shp",
+      "name": "S2_20230912_AffectedInfrastructure_Derna",
+      "size_bytes": 324,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 8,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.577038,
+        32.659456,
+        22.652217,
+        32.766848
+      ],
+      "bbox_wgs84": [
+        22.577038,
+        32.659456,
+        22.652217,
+        32.766848
+      ],
+      "dbf_num_records": 8,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu"
+      ],
+      "value_counts": {
+        "SiteID": {
+          "22": 5,
+          "48": 2,
+          "49": 1
+        },
+        "SensorDate": {
+          "20230912": 8
+        },
+        "SensorID": {
+          "44": 8
+        },
+        "Confidence": {
+          "4": 8
+        },
+        "FieldValid": {
+          "0": 8
+        },
+        "Main_Damag": {
+          "13": 8
+        },
+        "Grouped_Da": {
+          "1": 8
+        },
+        "StaffID": {
+          "18": 8
+        },
+        "EventCode": {
+          "FL20230912LBY": 8
+        },
+        "ImageID_Nu": {
+          "0": 8
+        }
+      },
+      "recommended_gee_asset": "FL20230912LBY_derna_s2_infra"
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/S2_20230912_AffectedStructure_Derna.shp",
+      "name": "S2_20230912_AffectedStructure_Derna",
+      "size_bytes": 61140,
+      "shape_type_code": 1,
+      "shape_type": "Point",
+      "num_shapes": 2180,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.626468,
+        32.751865,
+        22.653667,
+        32.773737
+      ],
+      "bbox_wgs84": [
+        22.626468,
+        32.751865,
+        22.653667,
+        32.773737
+      ],
+      "dbf_num_records": 2180,
+      "fields": [
+        "SiteID",
+        "SensorDate",
+        "SensorID",
+        "Confidence",
+        "FieldValid",
+        "Settlement",
+        "Notes",
+        "Main_Damag",
+        "Grouped_Da",
+        "StaffID",
+        "EventCode",
+        "ImageID_Nu",
+        "d_SiteID",
+        "d_SensorID",
+        "d_Confiden",
+        "d_FieldVal",
+        "d_Main_Dam",
+        "d_Grouped_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230912": 2180
+        },
+        "SensorID": {
+          "44": 2180
+        },
+        "Main_Damag": {
+          "13": 2180
+        },
+        "d_SensorID": {
+          "Sentinel-2": 2180
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/S2_20230912_AnalysisExtent_Derna.shp",
+      "name": "S2_20230912_AnalysisExtent_Derna",
+      "size_bytes": 236,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.622385,
+        32.744461,
+        22.6598,
+        32.778413
+      ],
+      "bbox_wgs84": [
+        22.622385,
+        32.744461,
+        22.6598,
+        32.778413
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "SensorID",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "Area_ha"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230912": 1
+        },
+        "SensorID": {
+          "44": 1
+        },
+        "Area_m2": {
+          "1.19081663310e+07": 1
+        },
+        "GlobalID": {
+          "{69C98F8F-D656-46B8-A759-1D3FC4F46058}": 1
+        },
+        "StaffID": {
+          "18": 1
+        },
+        "EventCode": {
+          "Fl20230912LBY": 1
+        },
+        "SHAPE_Leng": {
+          "1.35548117013e-01": 1
+        },
+        "SHAPE_Area": {
+          "1.14592135006e-03": 1
+        },
+        "Area_ha": {
+          "1.19082e+01": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/S2_20230912_CloudObstruction_Derna.shp",
+      "name": "S2_20230912_CloudObstruction_Derna",
+      "size_bytes": 343124,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.56467,
+        32.690966,
+        22.725467,
+        32.803811
+      ],
+      "bbox_wgs84": [
+        22.56467,
+        32.690966,
+        22.725467,
+        32.803811
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "StaffID",
+        "EventCode",
+        "Shape_Leng",
+        "Shape_Area",
+        "Area_ha",
+        "Staff_ID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20230912": 1
+        },
+        "SensorID": {
+          "44": 1
+        },
+        "Area_m2": {
+          "2.78274375021e+07": 1
+        },
+        "Shape_Area": {
+          "2.67748869872e-03": 1
+        },
+        "Area_ha": {
+          "2.78274e+03": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20230912LBY_flood-impact-assessment-in-derna-dams-east-province-libya/FL20230912LBY_SHP/S2_20230912_FloodExtent_Derna.shp",
+      "name": "S2_20230912_FloodExtent_Derna",
+      "size_bytes": 10188,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        22.626344,
+        32.749977,
+        22.654384,
+        32.774756
+      ],
+      "bbox_wgs84": [
+        22.626344,
+        32.749977,
+        22.654384,
+        32.774756
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "d_Water_Cl",
+        "d_Sensor_I",
+        "d_Confiden",
+        "d_Field_Va",
+        "d_Water_St",
+        "d_SenorID_",
+        "d_StaffID"
+      ],
+      "value_counts": {
+        "Water_Clas": {
+          "1": 1
+        },
+        "Sensor_ID": {
+          "44": 1
+        },
+        "Sensor_Dat": {
+          "20230912": 1
+        },
+        "Water_Stat": {
+          "1": 1
+        },
+        "Area_m2": {
+          "3.15219392215e+06": 1
+        },
+        "Area_ha": {
+          "3.15219392215e+02": 1
+        },
+        "SHAPE_Area": {
+          "3.03347260192e-04": 1
+        },
+        "d_Water_Cl": {
+          "Flood Water": 1
+        },
+        "d_Sensor_I": {
+          "Sentinel-2": 1
+        },
+        "d_Water_St": {
+          "New Water / Water Increase": 1
+        }
+      },
+      "recommended_gee_asset": "FL20230912LBY_derna_s2_flood"
+    },
+    {
+      "path": "data/extracted/FL20240902NGA_satellite-detected-water-extents-from-5-to-9-september-2024-over-nigeria/FL20240902NGA_SHP/VIIRS_20240905_20240909_AnalysisExtent_NGA.shp",
+      "name": "VIIRS_20240905_20240909_AnalysisExtent_NGA",
+      "size_bytes": 103004,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        2.668534,
+        4.273007,
+        14.678816,
+        13.894419
+      ],
+      "bbox_wgs84": [
+        2.668534,
+        4.273007,
+        14.678816,
+        13.894419
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "Area_ha",
+        "Sensor_ID",
+        "StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20240909": 1
+        },
+        "Area_m2": {
+          "9.09972011615e+05": 1
+        },
+        "GlobalID": {
+          "{790EB544-725C-46A5-B3B5-B0C9FD75513E}": 1
+        },
+        "EventCode": {
+          "FL20240902NGA": 1
+        },
+        "SHAPE_Leng": {
+          "4.79591642905e+01": 1
+        },
+        "SHAPE_Area": {
+          "7.50021234675e+01": 1
+        },
+        "Area_ha": {
+          "9.09972e+07": 1
+        },
+        "Sensor_ID": {
+          "NOAA-VIIRS": 1
+        },
+        "StaffID": {
+          "SS": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20240902NGA_satellite-detected-water-extents-from-5-to-9-september-2024-over-nigeria/FL20240902NGA_SHP/VIIRS_20240905_20240909_CloudObstruction_NGA.shp",
+      "name": "VIIRS_20240905_20240909_CloudObstruction_NGA",
+      "size_bytes": 8614660,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        2.694228,
+        4.273668,
+        14.671572,
+        13.742244
+      ],
+      "bbox_wgs84": [
+        2.694228,
+        4.273668,
+        14.671572,
+        13.742244
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Notes",
+        "GlobalID",
+        "Shape_Leng",
+        "Shape_Area",
+        "Staff_ID",
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Area_m2",
+        "StaffID",
+        "EventCod",
+        "Area_ha"
+      ],
+      "value_counts": {
+        "Shape_Area": {
+          "7.81327336933e+00": 1
+        },
+        "SensorDate": {
+          "20240909": 1
+        },
+        "SensorID": {
+          "NOAA-VIIRS": 1
+        },
+        "Area_m2": {
+          "9.52336e+10": 1
+        },
+        "Area_ha": {
+          "9.52336e+06": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20240902NGA_satellite-detected-water-extents-from-5-to-9-september-2024-over-nigeria/FL20240902NGA_SHP/VIIRS_20240905_20240909_MaximumFloodExtent_NGA.shp",
+      "name": "VIIRS_20240905_20240909_MaximumFloodExtent_NGA",
+      "size_bytes": 1806356,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        2.707716,
+        4.452384,
+        14.674944,
+        13.893984
+      ],
+      "bbox_wgs84": [
+        2.707716,
+        4.452384,
+        14.674944,
+        13.893984
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode"
+      ],
+      "value_counts": {
+        "SHAPE_Area": {
+          "1.15138786826e+00": 1
+        },
+        "Water_Clas": {
+          "Flood Water": 1
+        },
+        "Sensor_ID": {
+          "NOAA-VIIRS": 1
+        },
+        "Sensor_Dat": {
+          "20240909": 1
+        },
+        "Water_Stat": {
+          "New Water / Water Increase": 1
+        },
+        "Area_m2": {
+          "1.39241e+10": 1
+        },
+        "Area_ha": {
+          "1.39241e+06": 1
+        }
+      },
+      "recommended_gee_asset": "FL20240902NGA_nigeria_viirs_prebreach_flood"
+    },
+    {
+      "path": "data/extracted/FL20240902NGA_unosat-live-web-map-floods-in-nigeria-2024/FL20240902NGA_SHP/VIIRS_20240905_20240909_AnalysisExtent_NGA.shp",
+      "name": "VIIRS_20240905_20240909_AnalysisExtent_NGA",
+      "size_bytes": 103004,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        2.668534,
+        4.273007,
+        14.678816,
+        13.894419
+      ],
+      "bbox_wgs84": [
+        2.668534,
+        4.273007,
+        14.678816,
+        13.894419
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SensorDate",
+        "Notes",
+        "Area_m2",
+        "GlobalID",
+        "EventCode",
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "Area_ha",
+        "Sensor_ID",
+        "StaffID"
+      ],
+      "value_counts": {
+        "SensorDate": {
+          "20240909": 1
+        },
+        "Area_m2": {
+          "9.09972011615e+05": 1
+        },
+        "GlobalID": {
+          "{790EB544-725C-46A5-B3B5-B0C9FD75513E}": 1
+        },
+        "EventCode": {
+          "FL20240902NGA": 1
+        },
+        "SHAPE_Leng": {
+          "4.79591642905e+01": 1
+        },
+        "SHAPE_Area": {
+          "7.50021234675e+01": 1
+        },
+        "Area_ha": {
+          "9.09972e+07": 1
+        },
+        "Sensor_ID": {
+          "NOAA-VIIRS": 1
+        },
+        "StaffID": {
+          "SS": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20240902NGA_unosat-live-web-map-floods-in-nigeria-2024/FL20240902NGA_SHP/VIIRS_20240905_20240909_CloudObstruction_NGA.shp",
+      "name": "VIIRS_20240905_20240909_CloudObstruction_NGA",
+      "size_bytes": 8614660,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        2.694228,
+        4.273668,
+        14.671572,
+        13.742244
+      ],
+      "bbox_wgs84": [
+        2.694228,
+        4.273668,
+        14.671572,
+        13.742244
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "Notes",
+        "GlobalID",
+        "Shape_Leng",
+        "Shape_Area",
+        "Staff_ID",
+        "Confidence",
+        "SensorDate",
+        "SensorID",
+        "FieldValid",
+        "Area_m2",
+        "StaffID",
+        "EventCod",
+        "Area_ha"
+      ],
+      "value_counts": {
+        "Shape_Area": {
+          "7.81327336933e+00": 1
+        },
+        "SensorDate": {
+          "20240909": 1
+        },
+        "SensorID": {
+          "NOAA-VIIRS": 1
+        },
+        "Area_m2": {
+          "9.52336e+10": 1
+        },
+        "Area_ha": {
+          "9.52336e+06": 1
+        }
+      },
+      "recommended_gee_asset": null
+    },
+    {
+      "path": "data/extracted/FL20240902NGA_unosat-live-web-map-floods-in-nigeria-2024/FL20240902NGA_SHP/VIIRS_20240905_20240909_MaximumFloodExtent_NGA.shp",
+      "name": "VIIRS_20240905_20240909_MaximumFloodExtent_NGA",
+      "size_bytes": 1806356,
+      "shape_type_code": 5,
+      "shape_type": "Polygon",
+      "num_shapes": 1,
+      "crs": {
+        "kind": "wgs84",
+        "label": "EPSG:4326 (WGS 84)"
+      },
+      "bbox_native": [
+        2.707716,
+        4.452384,
+        14.674944,
+        13.893984
+      ],
+      "bbox_wgs84": [
+        2.707716,
+        4.452384,
+        14.674944,
+        13.893984
+      ],
+      "dbf_num_records": 1,
+      "fields": [
+        "SHAPE_Leng",
+        "SHAPE_Area",
+        "Water_Clas",
+        "Sensor_ID",
+        "Sensor_Dat",
+        "Confidence",
+        "Field_Vali",
+        "Water_Stat",
+        "Notes",
+        "Area_m2",
+        "Area_ha",
+        "SenorID_ol",
+        "StaffID",
+        "EventCode"
+      ],
+      "value_counts": {
+        "SHAPE_Area": {
+          "1.15138786826e+00": 1
+        },
+        "Water_Clas": {
+          "Flood Water": 1
+        },
+        "Sensor_ID": {
+          "NOAA-VIIRS": 1
+        },
+        "Sensor_Dat": {
+          "20240909": 1
+        },
+        "Water_Stat": {
+          "New Water / Water Increase": 1
+        },
+        "Area_m2": {
+          "1.39241e+10": 1
+        },
+        "Area_ha": {
+          "1.39241e+06": 1
+        }
+      },
+      "recommended_gee_asset": "FL20240902NGA_nigeria_viirs_prebreach_flood"
+    }
+  ]
+}

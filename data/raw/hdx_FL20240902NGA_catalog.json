@@ -1,0 +1,57 @@
+[
+  {
+    "name": "unosat-live-web-map-floods-in-nigeria-2024",
+    "title": "UNOSAT Live Web map - Floods in Nigeria, 2024",
+    "shp_resources": [
+      {
+        "name": "FL20240902NGA_SHP.zip",
+        "format": "SHP",
+        "url": "https://unosat.org/static/unosat_filesystem/3961/FL20240902NGA_SHP.zip"
+      }
+    ]
+  },
+  {
+    "name": "satellite-detected-water-extents-from-9-to-13-november-2024-over-nigeria",
+    "title": "Satellite detected water extents from 9 to 13 November 2024 over Nigeria",
+    "shp_resources": [
+      {
+        "name": "FL20240902NGA_SHP.zip",
+        "format": "SHP",
+        "url": "https://unosat.org/static/unosat_filesystem/4021/FL20240902NGA_SHP.zip"
+      }
+    ]
+  },
+  {
+    "name": "water-extent-in-dikwa-town-dikwa-local-government-area-borno-state-nigeria-as-of-9-and-19-",
+    "title": "Satellite detected water extent in Dikwa Town, Dikwa Local Government Area, Borno state, Nigeria as of 9 and 19 September 2024",
+    "shp_resources": [
+      {
+        "name": "FL20240902NGA_SHP.zip",
+        "format": "SHP",
+        "url": "https://unosat.org/static/unosat_filesystem/3980/FL20240902NGA_SHP.zip"
+      }
+    ]
+  },
+  {
+    "name": "water-extent-along-the-komadugu-gana-river-bursari-tarmua-local-government-area-nigeria-as",
+    "title": "Satellite detected water extent along the Komadugu Gana River, Bursari & Tarmua Local Government Area, Nigeria as of 15 September 2024",
+    "shp_resources": [
+      {
+        "name": "FL20240902NGA_SHP.zip",
+        "format": "SHP",
+        "url": "https://unosat.org/static/unosat_filesystem/3970/FL20240902NGA_SHP.zip"
+      }
+    ]
+  },
+  {
+    "name": "satellite-detected-water-extents-from-5-to-9-september-2024-over-nigeria",
+    "title": "Satellite detected water extents from 5 to 9 September 2024 over Nigeria",
+    "shp_resources": [
+      {
+        "name": "FL20240902NGA_SHP.zip",
+        "format": "SHP",
+        "url": "https://unosat.org/static/unosat_filesystem/3963/FL20240902NGA_SHP.zip"
+      }
+    ]
+  }
+]

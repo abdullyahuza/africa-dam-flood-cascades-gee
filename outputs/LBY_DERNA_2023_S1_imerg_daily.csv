@@ -1,0 +1,5 @@
+system:index,date,imerg_max_mm,imerg_mean_mm,imerg_peak_rate_mmhr,study_area,.geo
+0,2023-09-09,3.7249999344348907,0.03161651178918504,3.2899999618530273,LBY_DERNA_2023,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,2023-09-10,173.83499678969383,90.63595853094732,61.63999938964844,LBY_DERNA_2023,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,2023-09-11,68.60499787330627,30.297461949861827,39.54999923706055,LBY_DERNA_2023,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,2023-09-12,0.0,0.0,0.0,LBY_DERNA_2023,"{""type"":""MultiPoint"",""coordinates"":[]}"

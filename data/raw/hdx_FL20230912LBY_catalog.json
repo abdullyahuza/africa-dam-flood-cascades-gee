@@ -1,0 +1,123 @@
+[
+  {
+    "name": "storm-daniel-in-libya-september-2023-unosat-live-web-map",
+    "title": "Storm Daniel in Libya, September 2023 - UNOSAT Live Web Map",
+    "shp_resources": [
+      {
+        "name": "FL20230912LBY_SHP.zip",
+        "format": "SHP",
+        "url": "https://unosat.org/static/unosat_filesystem/3670/FL20230912LBY_SHP.zip"
+      }
+    ]
+  },
+  {
+    "name": "power-supply-assessment-in-benghazi-libya-using-night-time-light-imagery",
+    "title": "Power Supply Assessment in Benghazi (Libya) using Night-time Light Imagery",
+    "shp_resources": [
+      {
+        "name": "FL20230912LBY_SHP.zip",
+        "format": "SHP",
+        "url": "https://unosat.org/static/unosat_filesystem/3680/FL20230912LBY_SHP.zip"
+      }
+    ]
+  },
+  {
+    "name": "flood-impact-assessment-in-derna-dams-east-province-libya",
+    "title": "Flood impact assessment in Derna dams, East Province, Libya",
+    "shp_resources": [
+      {
+        "name": "FL20230912LBY_SHP.zip",
+        "format": "SHP",
+        "url": "https://unosat.org/static/unosat_filesystem/3677/FL20230912LBY_SHP.zip"
+      }
+    ]
+  },
+  {
+    "name": "preliminary-satellite-derived-reservoir-assessment-benghazi-almarj-derna-governorates-east",
+    "title": "Preliminary satellite-derived reservoir assessment, Benghazi, Almarj & Derna governorates, East province, Libya - 19 September 2023",
+    "shp_resources": [
+      {
+        "name": "FL20230912LBY_SHP.zip",
+        "format": "SHP",
+        "url": "https://unosat.org/static/unosat_filesystem/3675/FL20230912LBY_SHP.zip"
+      }
+    ]
+  },
+  {
+    "name": "flood-impact-assessment-in-dams-over-benghazi-and-almarj-governorates-east-province-libya",
+    "title": "Flood impact assessment in Dams over Benghazi and Almarj Governorates, East Province, Libya",
+    "shp_resources": [
+      {
+        "name": "FL20230912LBY_SHP.zip",
+        "format": "SHP",
+        "url": "https://unosat.org/static/unosat_filesystem/3676/FL20230912LBY_SHP.zip"
+      }
+    ]
+  },
+  {
+    "name": "flood-impact-assessment-in-al-tamimi-town-derna-governorate-east-province-libya",
+    "title": "Flood impact assessment in Al Tamimi Town, Derna Governorate, East Province, Libya",
+    "shp_resources": [
+      {
+        "name": "FL20230912LBY_SHP.zip",
+        "format": "SHP",
+        "url": "https://unosat.org/static/unosat_filesystem/3673/FL20230912LBY_SHP.zip"
+      }
+    ]
+  },
+  {
+    "name": "flood-impact-assessment-in-derna-city-east-province-libya",
+    "title": "Flood impact assessment in Derna City, East Province, Libya",
+    "shp_resources": [
+      {
+        "name": "FL20230912LBY_SHP.zip",
+        "format": "SHP",
+        "url": "https://unosat.org/static/unosat_filesystem/3671/FL20230912LBY_SHP.zip"
+      }
+    ]
+  },
+  {
+    "name": "night-time-light-loss-assessment-in-derna-al-bayda-libya-using-night-time-light-imagery",
+    "title": "Night-Time Light Loss Assessment in Derna & Al Bayda (Libya) using Night-time Light Imagery",
+    "shp_resources": [
+      {
+        "name": "FL20230912LBY_SHP.zip",
+        "format": "SHP",
+        "url": "https://unosat.org/static/unosat_filesystem/3678/FL20230912LBY_SHP.zip"
+      }
+    ]
+  },
+  {
+    "name": "flood-impact-assessment-in-derna-city-centre-east-province-libya",
+    "title": "Flood impact assessment in Derna City centre, East Province, Libya",
+    "shp_resources": [
+      {
+        "name": "FL20230912LBY_SHP.zip",
+        "format": "SHP",
+        "url": "https://unosat.org/static/unosat_filesystem/3672/FL20230912LBY_SHP.zip"
+      }
+    ]
+  },
+  {
+    "name": "10-september-2023-mediterranean-sea-storm-daniel-in-libya-preliminary-satellite-based-comp",
+    "title": "10 September 2023 Mediterranean Sea Storm Daniel in Libya, Preliminary Satellite-Based Comprehensive Damage Assessment Report",
+    "shp_resources": [
+      {
+        "name": "FL20230912LBY_SHP.zip",
+        "format": "SHP",
+        "url": "https://unosat.org/static/unosat_filesystem/3687/FL20230912LBY_SHP.zip"
+      }
+    ]
+  },
+  {
+    "name": "power-supply-assessment-in-derna-al-bayda-libya-using-night-time-light-imagery",
+    "title": "Power Supply Assessment in Derna & Al Bayda (Libya) using Night-time Light Imagery",
+    "shp_resources": [
+      {
+        "name": "FL20230912LBY_SHP.zip",
+        "format": "SHP",
+        "url": "https://unosat.org/static/unosat_filesystem/3681/FL20230912LBY_SHP.zip"
+      }
+    ]
+  }
+]
